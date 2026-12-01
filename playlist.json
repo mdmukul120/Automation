@@ -2,19 +2,19 @@
     "channels": [
         {
             "id": 1,
-            "title": "Cruz Azul Vs Club León - TUDN MEXICO FHD",
-            "category": "football",
+            "title": "SPORTS LIVE Vs SPORTS LIVE - NFL SERVER FHD",
+            "category": "other",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cruz_Azul_Vs_Club_León_-_TUDN_MEXICO_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cruz%20Azul%20Vs%20Club%20Le%C3%B3n.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SPORTS_LIVE_Vs_SPORTS_LIVE_-_NFL_SERVER_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg"
         },
         {
             "id": 2,
-            "title": "Cruz Azul Vs Club León - LOW QUALITY (USE VPN)",
-            "category": "football",
+            "title": "SPORTS LIVE Vs SPORTS LIVE - NFL NETWORK HD",
+            "category": "other",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cruz_Azul_Vs_Club_León_-_LOW_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cruz%20Azul%20Vs%20Club%20Le%C3%B3n.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SPORTS_LIVE_Vs_SPORTS_LIVE_-_NFL_NETWORK_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg"
         },
         {
             "id": 3,
@@ -50,22 +50,6 @@
         },
         {
             "id": 7,
-            "title": "SPORTS LIVE Vs SPORTS LIVE - NFL SERVER FHD",
-            "category": "other",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SPORTS_LIVE_Vs_SPORTS_LIVE_-_NFL_SERVER_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg"
-        },
-        {
-            "id": 8,
-            "title": "SPORTS LIVE Vs SPORTS LIVE - NFL NETWORK HD",
-            "category": "other",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SPORTS_LIVE_Vs_SPORTS_LIVE_-_NFL_NETWORK_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SPORTS%20LIVE%20Vs%20SPORTS%20LIVE.jpg"
-        },
-        {
-            "id": 9,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TSN5 SPORTS FHD",
             "category": "other",
             "stream_url": "",
@@ -73,7 +57,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 10,
+            "id": 8,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - BeIN1 SPORTSFHD",
             "category": "other",
             "stream_url": "",
@@ -81,7 +65,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 11,
+            "id": 9,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - SKY SPORT TENNIS FHD",
             "category": "other",
             "stream_url": "",
@@ -89,7 +73,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 12,
+            "id": 10,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - SKY TOP EVENT FHD",
             "category": "other",
             "stream_url": "",
@@ -97,7 +81,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 13,
+            "id": 11,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TSN2 SPORTS FHD",
             "category": "other",
             "stream_url": "",
@@ -105,7 +89,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 14,
+            "id": 12,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TENNIS + HD",
             "category": "other",
             "stream_url": "",
@@ -113,7 +97,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 15,
+            "id": 13,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - SPOTV FHD",
             "category": "other",
             "stream_url": "",
@@ -121,7 +105,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 16,
+            "id": 14,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TSN4 SPORTS FHD",
             "category": "other",
             "stream_url": "",
@@ -129,7 +113,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 17,
+            "id": 15,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - BeIN2 SPORTS FHD",
             "category": "other",
             "stream_url": "",
@@ -137,7 +121,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 18,
+            "id": 16,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TENNIS + SPORTS",
             "category": "other",
             "stream_url": "",
@@ -145,7 +129,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 19,
+            "id": 17,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TENNIS PLUS",
             "category": "other",
             "stream_url": "https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8",
@@ -153,7 +137,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 20,
+            "id": 18,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - LOW QUALITY (USE VPN)",
             "category": "other",
             "stream_url": "",
@@ -161,7 +145,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 21,
+            "id": 19,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - BEIN3 SPORTS FHD",
             "category": "other",
             "stream_url": "",
@@ -169,7 +153,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 22,
+            "id": 20,
             "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TSN3 SPORTS FHD",
             "category": "other",
             "stream_url": "",
@@ -177,260 +161,596 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
-            "id": 23,
-            "title": "New Zealand Vs India - SonyLiv FHD (ENG)",
+            "id": 21,
+            "title": "South Africa Vs Bangladesh - WILLOW SPORTS FHD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SonyLiv_FHD_(ENG).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_WILLOW_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
+        },
+        {
+            "id": 22,
+            "title": "South Africa Vs Bangladesh - FANCODE FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_FANCODE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
+        },
+        {
+            "id": 23,
+            "title": "South Africa Vs Bangladesh - SKY SPORTS CRICKET",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_SKY_SPORTS_CRICKET.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 24,
-            "title": "New Zealand Vs India - TNT1UK SPORTS FHD",
+            "title": "South Africa Vs Bangladesh - WILLOW ALT",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_TNT1UK_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_WILLOW_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 25,
-            "title": "New Zealand Vs India - WILLOW SPORTS FHD.",
+            "title": "South Africa Vs Bangladesh - FANCODE SD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_WILLOW_SPORTS_FHD..jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_FANCODE_SD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 26,
-            "title": "New Zealand Vs India - SonyLiv - ALT",
+            "title": "South Africa Vs Bangladesh - FANCODE FHD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SonyLiv_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_FANCODE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 27,
-            "title": "New Zealand Vs India - WILLOW ALT",
+            "title": "South Africa Vs Bangladesh - WILLOW - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_WILLOW_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 28,
-            "title": "New Zealand Vs India - TNT4UK SPORTS FHD",
+            "title": "South Africa Vs Bangladesh - TAPMAD - AQ",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_TNT4UK_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_TAPMAD_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 29,
-            "title": "New Zealand Vs India - TNT2UK SPORTS FHD",
+            "title": "South Africa Vs Bangladesh - EURO SPORTS - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_TNT2UK_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_EURO_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 30,
-            "title": "New Zealand Vs India - LOW QUALITY (USE VPN)",
+            "title": "South Africa Vs Bangladesh - FANCODE - SD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_LOW_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_FANCODE_-_SD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 31,
-            "title": "New Zealand Vs India - WILLOW - AQ",
+            "title": "South Africa Vs Bangladesh - WILLOW SPORTS",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_WILLOW_SPORTS.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 32,
-            "title": "New Zealand Vs India - SONYLIV ENG - AQ",
+            "title": "South Africa Vs Bangladesh - A SPORTS - AQ",
             "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SONYLIV_ENG_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_A_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 33,
-            "title": "New Zealand Vs India - SONYLIV HIN - AQ",
+            "title": "South Africa Vs Bangladesh - A SPORTS HD",
             "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SONYLIV_HIN_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_A_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 34,
-            "title": "New Zealand Vs India - WILLOW S2 - AQ",
+            "title": "South Africa Vs Bangladesh - TAMASHA PRO AQ",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_WILLOW_S2_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_TAMASHA_PRO_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 35,
-            "title": "New Zealand Vs India - TAPMAD - AQ",
+            "title": "South Africa Vs Bangladesh - FANCODE [IND]",
             "category": "cricket",
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_TAPMAD_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250652_english_hls_f13b811eed34290_1ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Vs_Bangladesh_-_FANCODE_[IND].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20Bangladesh.jpg"
         },
         {
             "id": 36,
-            "title": "New Zealand Vs India - SONYLIV TAM - AQ",
+            "title": "BBL Women's Vs BBL Women's - WILLOW - FHD",
             "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SONYLIV_TAM_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/BBL_Women's_Vs_BBL_Women's_-_WILLOW_-_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg"
         },
         {
             "id": 37,
-            "title": "New Zealand Vs India - SONYLIV TEL - AQ",
+            "title": "BBL Women's Vs BBL Women's - SKY CRICKET - FHD",
             "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SONYLIV_TEL_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/BBL_Women's_Vs_BBL_Women's_-_SKY_CRICKET_-_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg"
         },
         {
             "id": 38,
-            "title": "New Zealand Vs India - SONYLIV KAN - AQ",
+            "title": "BBL Women's Vs BBL Women's - FANCODE2 FHD",
             "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796030985~acl=/*~id=17417006822285409128635005486235~hmac=877dfc0ef47b9ebace13dddb648bcd0da2d822b4ba51388d8379b97884acf71a",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Vs_India_-_SONYLIV_KAN_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Vs%20India.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/BBL_Women's_Vs_BBL_Women's_-_FANCODE2_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg"
         },
         {
             "id": 39,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - TSN1 SPORTS FHD",
-            "category": "american football",
+            "title": "BBL Women's Vs BBL Women's - WILLOW - ALT",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_TSN1_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/BBL_Women's_Vs_BBL_Women's_-_WILLOW_-_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg"
         },
         {
             "id": 40,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - TSN3 SPORTS FHD",
-            "category": "american football",
+            "title": "BBL Women's Vs BBL Women's - WILLOW HD",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_TSN3_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/BBL_Women's_Vs_BBL_Women's_-_WILLOW_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BBL%20Women%27s%20Vs%20BBL%20Women%27s.jpg"
         },
         {
             "id": 41,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - TSN5 SPORTS FHD",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - TNT2UK SPORTS FHD",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_TSN5_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_TNT2UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 42,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - TOP EVENT FHD",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - FANCODE1 FHD",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_TOP_EVENT_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_FANCODE1_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 43,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - NFL SERVER+ HD",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - SKY SPORT MIX FHD",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_NFL_SERVER+_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_SKY_SPORT_MIX_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 44,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - NFL SERVER+ HD 2",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - MotoGP FHD",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_NFL_SERVER+_HD_2.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_MotoGP_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 45,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - NFL SERVER+ HD 3",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - SP0TV FHD",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_NFL_SERVER+_HD_3.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_SP0TV_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 46,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - NFL SERVER+ HD 4",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - SKY TOP EVENT FHD",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_NFL_SERVER+_HD_4.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_SKY_TOP_EVENT_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 47,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - NFL SERVER+ HD 5",
-            "category": "american football",
+            "title": "MotorGP Vs MotorGP - LOW QUALITY (USE VPN)",
+            "category": "motorsports",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_NFL_SERVER+_HD_5.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotorGP_Vs_MotorGP_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotorGP%20Vs%20MotorGP.jpg"
         },
         {
             "id": 48,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - LOW QUALITY (USE VPN)",
-            "category": "american football",
+            "title": "Tanzania W Vs Kenya W - Link 1",
+            "category": "football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_LOW_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Tanzania_W_Vs_Kenya_W_-_Link_1.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tanzania%20W%20Vs%20Kenya%20W.jpg"
         },
         {
             "id": 49,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - QUALITY (USE VPN)",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "title": "Beijing Guoan Vs Ratchaburi - SERVER+ HD",
+            "category": "football",
+            "stream_url": "https://www.rtmpcdn.com/live/067bedc3-5789-4557-af74-fdc191870f66.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Beijing_Guoan_Vs_Ratchaburi_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg"
         },
         {
             "id": 50,
-            "title": "Cleveland Browns Vs Las Vegas Raiders - SM IPTV Live",
-            "category": "american football",
-            "stream_url": "Ok",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Cleveland_Browns_Vs_Las_Vegas_Raiders_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Cleveland%20Browns%20Vs%20Las%20Vegas%20Raiders.jpg"
+            "title": "Beijing Guoan Vs Ratchaburi - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Beijing_Guoan_Vs_Ratchaburi_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg"
         },
         {
             "id": 51,
-            "title": "Sacramento Kings Vs Minnesota Timberwolves - SERVER TV+ HD",
-            "category": "basketball",
+            "title": "Beijing Guoan Vs Ratchaburi - LOW QUALITY (USE VPN)",
+            "category": "football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sacramento_Kings_Vs_Minnesota_Timberwolves_-_SERVER_TV+_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacramento%20Kings%20Vs%20Minnesota%20Timberwolves.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Beijing_Guoan_Vs_Ratchaburi_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg"
         },
         {
             "id": 52,
-            "title": "Sacramento Kings Vs Minnesota Timberwolves - HD QUALITY",
-            "category": "basketball",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sacramento_Kings_Vs_Minnesota_Timberwolves_-_HD_QUALITY.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacramento%20Kings%20Vs%20Minnesota%20Timberwolves.jpg"
+            "title": "Beijing Guoan Vs Ratchaburi - TAPMAD - AQ",
+            "category": "football",
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Beijing_Guoan_Vs_Ratchaburi_-_TAPMAD_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg"
         },
         {
             "id": 53,
-            "title": "Sacramento Kings Vs Minnesota Timberwolves - LOW QUALITY (USE VPN)",
-            "category": "basketball",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sacramento_Kings_Vs_Minnesota_Timberwolves_-_LOW_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacramento%20Kings%20Vs%20Minnesota%20Timberwolves.jpg"
+            "title": "Beijing Guoan Vs Ratchaburi - FANCODE [IND]",
+            "category": "football",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4248772_english_hls_cb206aebcb49308_1ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Beijing_Guoan_Vs_Ratchaburi_-_FANCODE_[IND].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Beijing%20Guoan%20Vs%20Ratchaburi.jpg"
         },
         {
             "id": 54,
-            "title": "Sacramento Kings Vs Minnesota Timberwolves - SM IPTV Live",
-            "category": "basketball",
+            "title": "Buriram United Vs Kyoto Sanga FC - SERVER+ HD",
+            "category": "football",
+            "stream_url": "https://www.rtmpcdn.com/live/98f42424-bf15-4ac0-8055-1d51100c0196.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buriram_United_Vs_Kyoto_Sanga_FC_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg"
+        },
+        {
+            "id": 55,
+            "title": "Buriram United Vs Kyoto Sanga FC - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buriram_United_Vs_Kyoto_Sanga_FC_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg"
+        },
+        {
+            "id": 56,
+            "title": "Buriram United Vs Kyoto Sanga FC - LOW QUALITY (USE VPN)",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buriram_United_Vs_Kyoto_Sanga_FC_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg"
+        },
+        {
+            "id": 57,
+            "title": "Buriram United Vs Kyoto Sanga FC - TAPMAD - AQ",
+            "category": "football",
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buriram_United_Vs_Kyoto_Sanga_FC_-_TAPMAD_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg"
+        },
+        {
+            "id": 58,
+            "title": "Buriram United Vs Kyoto Sanga FC - FANCODE [IND]",
+            "category": "football",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4248773_english_hls_c84a78e38095848_1ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buriram_United_Vs_Kyoto_Sanga_FC_-_FANCODE_[IND].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buriram%20United%20Vs%20Kyoto%20Sanga%20FC.jpg"
+        },
+        {
+            "id": 59,
+            "title": "Johor Darul Ta'zim Vs Daejeon Hana Citizen - SERVER+ HD",
+            "category": "football",
+            "stream_url": "https://www.rtmpcdn.com/live/0c0c0650-6124-4edd-bf4f-c00033183206.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Johor_Darul_Ta'zim_Vs_Daejeon_Hana_Citizen_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg"
+        },
+        {
+            "id": 60,
+            "title": "Johor Darul Ta'zim Vs Daejeon Hana Citizen - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Johor_Darul_Ta'zim_Vs_Daejeon_Hana_Citizen_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg"
+        },
+        {
+            "id": 61,
+            "title": "Johor Darul Ta'zim Vs Daejeon Hana Citizen - LOW QUALITY (USE VPN)",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Johor_Darul_Ta'zim_Vs_Daejeon_Hana_Citizen_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg"
+        },
+        {
+            "id": 62,
+            "title": "Johor Darul Ta'zim Vs Daejeon Hana Citizen - TAPMAD - AQ",
+            "category": "football",
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Johor_Darul_Ta'zim_Vs_Daejeon_Hana_Citizen_-_TAPMAD_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg"
+        },
+        {
+            "id": 63,
+            "title": "Johor Darul Ta'zim Vs Daejeon Hana Citizen - FANCODE [IND]",
+            "category": "football",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4248771_english_hls_5bae6b25d533491_1ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Johor_Darul_Ta'zim_Vs_Daejeon_Hana_Citizen_-_FANCODE_[IND].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Johor%20Darul%20Ta%27zim%20Vs%20Daejeon%20Hana%20Citizen.jpg"
+        },
+        {
+            "id": 64,
+            "title": "Mali U17 Vs Dominican Republic U17 - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Mali_U17_Vs_Dominican_Republic_U17_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mali%20U17%20Vs%20Dominican%20Republic%20U17.jpg"
+        },
+        {
+            "id": 65,
+            "title": "Mali U17 Vs Dominican Republic U17 - LOW QUALITY (USE VPN)",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Mali_U17_Vs_Dominican_Republic_U17_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mali%20U17%20Vs%20Dominican%20Republic%20U17.jpg"
+        },
+        {
+            "id": 66,
+            "title": "Australia U17 Vs Senegal U17 - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_U17_Vs_Senegal_U17_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20U17%20Vs%20Senegal%20U17.jpg"
+        },
+        {
+            "id": 67,
+            "title": "Australia U17 Vs Senegal U17 - LOW QUALITY (USE VPN)",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_U17_Vs_Senegal_U17_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20U17%20Vs%20Senegal%20U17.jpg"
+        },
+        {
+            "id": 68,
+            "title": "Snooker Vs Snooker - TNT1UK SPORTS FHD",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_TNT1UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 69,
+            "title": "Snooker Vs Snooker - TNT3UK SPORTS FHD",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_TNT3UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 70,
+            "title": "Snooker Vs Snooker - TNT2UK SPORTS FHD",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_TNT2UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 71,
+            "title": "Snooker Vs Snooker - ITV4 (SD USE VPN)",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_ITV4_(SD_USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 72,
+            "title": "Snooker Vs Snooker - Pool Mosconi Cup 2026",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_Pool_Mosconi_Cup_2026.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 73,
+            "title": "Snooker Vs Snooker - EUROSPORT EN - AQ",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_EUROSPORT_EN_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 74,
+            "title": "Snooker Vs Snooker - EUROSPORT CZ - AQ",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_EUROSPORT_CZ_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 75,
+            "title": "Snooker Vs Snooker - EUROSPORT RU - AQ",
+            "category": "other",
+            "stream_url": "https://spovt.ru/bpk-tv/000002478/tve/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_EUROSPORT_RU_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 76,
+            "title": "Snooker Vs Snooker - SD STREAM",
+            "category": "other",
+            "stream_url": "http://193.47.62.41/hls/SASASAAQQ.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Snooker_Vs_Snooker_-_SD_STREAM.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Snooker%20Vs%20Snooker.jpg"
+        },
+        {
+            "id": 77,
+            "title": "South Korea U17 Vs Japan U17 - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Korea_U17_Vs_Japan_U17_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Korea%20U17%20Vs%20Japan%20U17.jpg"
+        },
+        {
+            "id": 78,
+            "title": "South Korea U17 Vs Japan U17 - LOW QUALITY (USE VPN)",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Korea_U17_Vs_Japan_U17_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Korea%20U17%20Vs%20Japan%20U17.jpg"
+        },
+        {
+            "id": 79,
+            "title": "MotoGP Vs MotoGP - TNT SPORTS - AQ",
+            "category": "motorsport",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_TNT_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 80,
+            "title": "MotoGP Vs MotoGP - FANCODE - AQ",
+            "category": "motorsport",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_FANCODE_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 81,
+            "title": "MotoGP Vs MotoGP - SKY SPORTS MIX",
+            "category": "motorsport",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_SKY_SPORTS_MIX.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 82,
+            "title": "MotoGP Vs MotoGP - MotoGP - AQ",
+            "category": "motorsport",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_MotoGP_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 83,
+            "title": "MotoGP Vs MotoGP - AUVIO SPORTS - AQ",
+            "category": "motorsport",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_AUVIO_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 84,
+            "title": "MotoGP Vs MotoGP - SD STREAM",
+            "category": "motorsport",
+            "stream_url": "http://193.47.62.41/hls/FRFRFRV.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_SD_STREAM.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 85,
+            "title": "MotoGP Vs MotoGP - FANCODE [IND]",
+            "category": "motorsport",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251332_english_hls_0c3421d8cf1652_1ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/MotoGP_Vs_MotoGP_-_FANCODE_[IND].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/MotoGP%20Vs%20MotoGP.jpg"
+        },
+        {
+            "id": 86,
+            "title": "Al-Taawoun Vs Al Wehda - SM IPTV Live",
+            "category": "football",
             "stream_url": "Ok",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sacramento_Kings_Vs_Minnesota_Timberwolves_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacramento%20Kings%20Vs%20Minnesota%20Timberwolves.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Al-Taawoun_Vs_Al_Wehda_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Taawoun%20Vs%20Al%20Wehda.jpg"
+        },
+        {
+            "id": 87,
+            "title": "Serbia U17 Vs China U17 - FOX2 SPORTS FHD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Serbia_U17_Vs_China_U17_-_FOX2_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20China%20U17.jpg"
+        },
+        {
+            "id": 88,
+            "title": "Serbia U17 Vs China U17 - LOW QUALITY (USE VPN)",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Serbia_U17_Vs_China_U17_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Serbia%20U17%20Vs%20China%20U17.jpg"
+        },
+        {
+            "id": 89,
+            "title": "ILT20 Vs ILT20 - TNT2UK SPORTS FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ILT20_Vs_ILT20_-_TNT2UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg"
+        },
+        {
+            "id": 90,
+            "title": "ILT20 Vs ILT20 - FANCODE FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ILT20_Vs_ILT20_-_FANCODE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg"
+        },
+        {
+            "id": 91,
+            "title": "ILT20 Vs ILT20 - UNITE8 HIN HD",
+            "category": "cricket",
+            "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ILT20_Vs_ILT20_-_UNITE8_HIN_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg"
+        },
+        {
+            "id": 92,
+            "title": "ILT20 Vs ILT20 - FANCODE2 FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ILT20_Vs_ILT20_-_FANCODE2_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20Vs%20ILT20.jpg"
+        },
+        {
+            "id": 93,
+            "title": "Greece U17 Vs Ecuador U17 - TSN3 SPORTS FHD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Greece_U17_Vs_Ecuador_U17_-_TSN3_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Greece%20U17%20Vs%20Ecuador%20U17.jpg"
+        },
+        {
+            "id": 94,
+            "title": "Greece U17 Vs Ecuador U17 - DSPORTS2 ARG+ FHD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Greece_U17_Vs_Ecuador_U17_-_DSPORTS2_ARG+_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Greece%20U17%20Vs%20Ecuador%20U17.jpg"
         }
     ]
 }
