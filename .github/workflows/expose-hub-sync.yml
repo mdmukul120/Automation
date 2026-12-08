@@ -1,0 +1,33 @@
+name: Expose Hub sync
+
+# Keeps the deployed site in step with the database even when nobody visits it.
+# Each run calls POST /api/sync, which drops the cache and rebuilds from Supabase.
+#
+# Note: scheduled workflows only run from the repository's default branch (main).
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: expose-hub-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping /api/sync
+        env:
+          SITE_URL: ${{ vars.EXPOSE_HUB_URL || 'https://expose-hub-mdmukul120s-projects.vercel.app' }}
+          SYNC_SECRET: ${{ secrets.EXPOSE_HUB_SYNC_SECRET }}
+        run: |
+          set -euo pipefail
+          echo "Syncing $SITE_URL"
+          if [ -n "${SYNC_SECRET:-}" ]; then
+            curl -fsS -X POST "$SITE_URL/api/sync" -H "x-sync-token: $SYNC_SECRET" --max-time 45
+          else
+            curl -fsS -X POST "$SITE_URL/api/sync" --max-time 45
+          fi
+          echo
