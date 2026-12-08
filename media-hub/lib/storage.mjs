@@ -316,6 +316,7 @@ function rowToSection(r) {
   return {
     slug: r.slug,
     name: r.name,
+    source: r.source || null,
     url: r.url,
     item_count: r.item_count || 0,
     with_links: r.with_links || 0,

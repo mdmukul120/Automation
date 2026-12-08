@@ -37,7 +37,7 @@ export async function GET(request) {
   }
 
   return Response.json(body, {
-    headers: { 'cache-control': full ? 'no-store' : 'public, s-maxage=60, stale-while-revalidate=300' },
+    headers: { 'cache-control': full ? 'no-store' : 'public, s-maxage=30, stale-while-revalidate=120' },
   });
 }
 

@@ -206,10 +206,24 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
   };
 }
 
+/** How many movie items a collection exposes (used by /api/crawl?probe=). */
+export async function probeCollection(collection) {
+  const url =
+    `${apiBase()}/advancedsearch.php?q=` +
+    encodeURIComponent(`collection:(${collection}) AND -mediatype:(collection)`) +
+    '&fl[]=identifier&rows=1&page=1&output=json';
+  try {
+    const json = JSON.parse(await fetchText(url, { timeout: 20000 }));
+    return { collection, found: json?.response?.numFound ?? 0 };
+  } catch (err) {
+    return { collection, found: 0, error: err.message };
+  }
+}
+
 export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   const collection = section.collection || section.slug;
-  const rows = Math.min(Number(process.env.ARCHIVE_ROWS || 30), 100);
-  const maxItems = Number(process.env.ARCHIVE_ITEMS_PER_RUN || 30);
+  const rows = Math.min(Number(process.env.ARCHIVE_ROWS || 50), 100);
+  const maxItems = Number(process.env.ARCHIVE_ITEMS_PER_RUN || 60);
   const maxPages = Math.max(1, Number(process.env.CRAWLER_MAX_PAGES || 3));
   const seen = ctx.seenUrls instanceof Set ? ctx.seenUrls : new Set();
   const sectionUrl = section.url || `${apiBase()}/details/${collection}`;
@@ -219,12 +233,12 @@ export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   let skipped = 0;
 
   for (let page = 1; page <= maxPages && items < maxItems; page++) {
-    const query = `collection:(${collection}) AND mediatype:(movies)`;
+    const query = `collection:(${collection}) AND -mediatype:(collection)`;
     const url =
       `${apiBase()}/advancedsearch.php?q=` +
       encodeURIComponent(query) +
       '&fl[]=identifier&fl[]=title&fl[]=year&fl[]=description&fl[]=downloads' +
-      `&sort[]=downloads+desc&rows=${rows}&page=${page}&output=json`;
+      `&sort[]=addeddate+desc&rows=${rows}&page=${page}&output=json`;
     let docs = [];
     try {
       const json = JSON.parse(await fetchText(url, { timeout: 30000 }));
