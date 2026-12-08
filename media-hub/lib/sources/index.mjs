@@ -15,6 +15,7 @@ export async function getSource() {
       discoverSections: mod.discoverSections,
       crawlSection: mod.crawlSection,
       probe: mod.probeCollection,
+      sortFor: mod.sortFor,
       collections: mod.collectionList,
     };
   }

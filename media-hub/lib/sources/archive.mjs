@@ -244,8 +244,8 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
 
 const sortCache = new Map();
 
-async function searchUrl(collection, rows, page, sort) {
-  const query = `collection:(${collection}) AND -mediatype:(collection)`;
+async function searchUrl(collection, rows, page, sort, customQuery) {
+  const query = customQuery || `collection:(${collection}) AND -mediatype:(collection)`;
   return (
     `${apiBase()}/advancedsearch.php?q=` +
     encodeURIComponent(query) +
@@ -260,7 +260,7 @@ async function countItems(collection) {
 }
 
 /** Pick a sort field the collection actually has (addeddate > rank > identifier). */
-async function sortFor(collection) {
+export async function sortFor(collection) {
   if (sortCache.has(collection)) return sortCache.get(collection);
   for (const field of ['addeddate desc', 'rank desc', 'identifier desc']) {
     try {
@@ -302,6 +302,10 @@ export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   const maxPages = Math.max(1, Number(process.env.CRAWLER_MAX_PAGES || 3));
   const seen = ctx.seenUrls instanceof Set ? ctx.seenUrls : new Set();
   const sectionUrl = section.url || `${apiBase()}/details/${collection}`;
+  const knownCount = ctx.knownCount ?? seen.size;
+  // Big umbrella collections mostly contain sub-collections; crawl their direct
+  // members first, then fall through to a collection-scoped query for the rest.
+  const directFirst = knownCount < maxItems && !process.env.ARCHIVE_DEEP;
 
   let items = 0;
   let pages = 0;
@@ -309,8 +313,12 @@ export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
 
   for (let page = 1; page <= maxPages && items < maxItems; page++) {
     let docs = [];
+    const query =
+      page === 1 && directFirst ? `collection:(${collection})` : `collection:(${collection}) AND -mediatype:(collection)`;
     try {
-      const json = JSON.parse(await fetchText(await searchUrl(collection, rows, page, sort), { timeout: 30000 }));
+      const json = JSON.parse(
+        await fetchText(await searchUrl(collection, rows, page, sort, query), { timeout: 30000 }),
+      );
       docs = json?.response?.docs || [];
     } catch (err) {
       log(`  search failed (${collection} page ${page}): ${err.message}`);
