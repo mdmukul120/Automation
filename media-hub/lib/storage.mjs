@@ -188,6 +188,25 @@ class SupabaseStore {
 
   async putItems(items) {
     if (!items.length) return 0;
+    // items reference mh_sections(slug), so the section row must exist first
+    const sectionRows = new Map();
+    for (const i of items) {
+      if (!i.section || sectionRows.has(i.section)) continue;
+      sectionRows.set(i.section, {
+        slug: i.section,
+        name: i.section_name || i.section,
+        source: i.source || null,
+        url: i.collection
+          ? `https://archive.org/details/${i.collection}`
+          : i.section_url || null,
+      });
+    }
+    if (sectionRows.size) {
+      const { error } = await this.client
+        .from('mh_sections')
+        .upsert([...sectionRows.values()], { onConflict: 'slug' });
+      if (error) throw new Error(`mh_sections upsert: ${error.message}`);
+    }
     const rows = items.map(itemToRow);
     for (let i = 0; i < rows.length; i += 100) {
       const chunk = rows.slice(i, i + 100);
