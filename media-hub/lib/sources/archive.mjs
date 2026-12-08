@@ -154,7 +154,7 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
   const assetBase = `${apiBase()}/download/${encodeURIComponent(identifier)}`;
 
   // drop tiny uploads (fan clips, thumbnails, previews) — real films are big
-  const minBytes = Number(process.env.ARCHIVE_MIN_MB || 15) * 1024 * 1024;
+  const minBytes = Number(process.env.ARCHIVE_MIN_MB || 4) * 1024 * 1024;
   const videos = files
     .filter((f) => VIDEO_EXT.test(f.name || '') && !/thumb/i.test(f.name))
     .filter((f) => (Number(f.size) || 0) >= minBytes)
