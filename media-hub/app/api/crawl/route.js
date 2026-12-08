@@ -103,7 +103,12 @@ async function handle(request) {
           if (buffer.length >= 20) await store.putItems(buffer.splice(0, buffer.length));
         },
         collect,
-        { seenUrls: new Set(existing.map((i) => i.url)), knownCount: existing.length },
+        {
+          seenUrls: new Set(existing.map((i) => i.url)),
+          knownCount: existing.length,
+          // start after what we already have so repeated runs keep discovering
+          startPage: Math.max(1, Math.floor(existing.length / Math.max(1, Number(process.env.ARCHIVE_ROWS || 50)))),
+        },
       );
       await store.putItems(buffer.splice(0, buffer.length));
       const all = [...byId.values()];
