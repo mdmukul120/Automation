@@ -60,9 +60,11 @@ jobs:
 
           du -sh "$OUT"/* | sort -h | tail -20
 
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: src-data
-          path: .snapshot/api
-          retention-days: 1
+      - name: Commit
+        run: |
+          git config user.name "snapshot-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -f .snapshot/api
+          git commit -m "chore: temporary data snapshot [skip ci]" || echo "nothing to commit"
+          git pull --rebase origin arena/254420db-automation || true
+          git push origin HEAD:arena/254420db-automation || echo "push failed"
