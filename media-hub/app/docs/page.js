@@ -48,9 +48,15 @@ const ENDPOINTS = [
     example: 'curl https://YOUR-APP.vercel.app/api/stats',
   },
   {
+    method: 'GET',
+    path: '/api/crawl?probe=1',
+    desc: 'Health probe: how many items every configured archive collection exposes (no writes).',
+    example: 'curl "https://YOUR-APP.vercel.app/api/crawl?probe=1&token=$CRAWL_SECRET"',
+  },
+  {
     method: 'GET|POST',
     path: '/api/crawl',
-    desc: 'Run a crawl slice now. Needs X-Crawl-Token (or the Vercel cron header).',
+    desc: 'Run a crawl now. Needs X-Crawl-Token (or the Vercel cron header). Filters: section=<slug>, fresh=1 (skip edge cache), debug=1 (return the crawler log).',
     example: 'curl -X POST -H "X-Crawl-Token: $CRAWL_SECRET" https://YOUR-APP.vercel.app/api/crawl',
   },
   {
@@ -83,6 +89,19 @@ export default function DocsPage() {
           <pre>{e.example}</pre>
         </div>
       ))}
+
+      <h2>Posters</h2>
+      <p className="sub">
+        Posters are proxied through <code>/api/img</code> and cached, so a poster host that blocks hot-linking still
+        renders. Every item keeps its original <code>poster</code> URL in the JSON as well.
+      </p>
+
+      <h2>Automatic refresh</h2>
+      <p className="sub">
+        A Vercel cron calls <code>/api/crawl</code> daily and the GitHub Actions workflow sweeps every section every 30
+        minutes. Each run advances the catalogue: items are upserted by id, so nothing duplicates and{' '}
+        <code>first_seen</code> is kept.
+      </p>
 
       <h2>Link kinds</h2>
       <table>
