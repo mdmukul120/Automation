@@ -1,0 +1,123 @@
+import { crawlSection, discoverSections, itemHash, itemKey } from '@/lib/crawler.mjs';
+import { normalizeItem, openStore } from '@/lib/storage.mjs';
+
+export const runtime = 'nodejs';
+export const maxDuration = 60;
+
+function authorized(request) {
+  const secret = process.env.CRAWL_SECRET;
+  if (!secret) return true; // no secret configured → rely on Vercel cron header / same-origin
+  const header = request.headers.get('x-crawl-token') || '';
+  const bearer = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+  const { searchParams } = new URL(request.url);
+  return header === secret || bearer === secret || searchParams.get('token') === secret;
+}
+
+/**
+ * On-demand crawl endpoint, used by:
+ *   - Vercel Cron (GET with x-vercel-cron: 1)
+ *   - GitHub Actions (POST with X-Crawl-Token)
+ *   - manual POST from the dashboard
+ *
+ * GET  /api/crawl            crawl one slice (best for the 60s function limit)
+ * POST /api/crawl {section}  body may select a section
+ *
+ * Each call advances a rotating cursor, so repeated invocations cover every
+ * section without ever timing out.
+ */
+export async function GET(request) {
+  return handle(request);
+}
+
+export async function POST(request) {
+  let body = {};
+  try {
+    body = await request.json();
+  } catch {
+    body = {};
+  }
+  const { searchParams } = new URL(request.url);
+  if (body.section) searchParams.set('section', body.section);
+  return handle(request);
+}
+
+async function handle(request) {
+  const isCron = request.headers.get('x-vercel-cron') === '1' || request.headers.get('x-vercel-cron');
+  if (!isCron && !authorized(request)) {
+    return Response.json({ ok: false, error: 'unauthorized' }, { status: 401 });
+  }
+
+  const { searchParams } = new URL(request.url);
+  const startedAt = new Date();
+  const store = await openStore();
+  const index = (await store.getIndex()) || { sections: [], runs: [] };
+
+  let sections = await discoverSections().catch(() => []);
+  if (!sections.length) sections = index.sections || [];
+
+  const explicit = searchParams.get('section');
+  const perRun = Math.max(1, Number(process.env.CRAWL_SECTIONS_PER_RUN || 1));
+
+  let picked;
+  if (explicit) {
+    picked = sections.filter((s) => s.slug === explicit);
+  } else {
+    // rotate through sections using the previous run's cursor
+    const cursor = Number(index.cursor || 0) % Math.max(1, sections.length);
+    picked = sections.slice(cursor, cursor + perRun);
+    if (!picked.length) picked = sections.slice(0, perRun);
+    index.cursor = (cursor + picked.length) % Math.max(1, sections.length);
+  }
+
+  const results = [];
+  for (const section of picked) {
+    const existing = await store.getSectionItems(section.slug);
+    const byId = new Map(existing.map((i) => [i.id, i]));
+    const buffer = [];
+    try {
+      const { pages, items } = await crawlSection(section, async (item) => {
+        const id = itemKey(section.slug, item.url);
+        const prev = byId.get(id);
+        const normalized = normalizeItem({ ...item, id, hash: itemHash(item) }, prev);
+        byId.set(id, normalized);
+        buffer.push(normalized);
+        if (buffer.length >= 20) await store.putItems(buffer.splice(0, buffer.length));
+      });
+      await store.putItems(buffer.splice(0, buffer.length));
+      const all = [...byId.values()];
+      const meta = (index.sections || []).find((s) => s.slug === section.slug) || { slug: section.slug };
+      Object.assign(meta, {
+        slug: section.slug,
+        name: section.name || meta.name || section.slug,
+        url: section.url,
+        item_count: all.length,
+        with_links: all.filter((i) => i.has_media).length,
+        last_crawled: new Date().toISOString(),
+      });
+      index.sections = [...(index.sections || []).filter((s) => s.slug !== section.slug), meta];
+      results.push({ section: section.slug, ok: true, pages, items });
+    } catch (err) {
+      results.push({ section: section.slug, ok: false, error: err.message });
+    }
+  }
+
+  index.generated_at = new Date().toISOString();
+  index.totals = {
+    sections: index.sections?.length || 0,
+    items: (index.sections || []).reduce((n, s) => n + (s.item_count || 0), 0),
+    with_links: (index.sections || []).reduce((n, s) => n + (s.with_links || 0), 0),
+  };
+  const run = {
+    started_at: startedAt.toISOString(),
+    finished_at: new Date().toISOString(),
+    trigger: isCron ? 'cron' : 'manual',
+    sections_total: picked.length,
+    sections_ok: results.filter((r) => r.ok).length,
+    items_seen: results.reduce((n, r) => n + (r.items || 0), 0),
+    details: results,
+  };
+  await store.saveIndex(index);
+  await store.recordRun(run); // appends the run once (json) / inserts a row (supabase)
+
+  return Response.json({ ok: true, driver: store.driver, run, sections_remaining: (index.sections?.length || 0) - picked.length });
+}

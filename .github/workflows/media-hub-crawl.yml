@@ -1,0 +1,56 @@
+name: MediaHub crawl
+
+on:
+  schedule:
+    # every 30 minutes; GitHub may delay scheduled runs a few minutes
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+    inputs:
+      section:
+        description: 'Only crawl this section (optional)'
+        required: false
+        default: ''
+
+concurrency:
+  group: mediahub-crawl
+  cancel-in-progress: false
+
+env:
+  SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://chinfetcher.vercel.app' }}
+  SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+  SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+  CRAWLER_MAX_PAGES: ${{ vars.CRAWLER_MAX_PAGES || '40' }}
+  MEDIA_DATA_DIR: ${{ github.workspace }}/media-hub/data
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: media-hub
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm install --no-audit --no-fund
+
+      - name: Crawl
+        run: |
+          if [ -n "${{ github.event.inputs.section }}" ]; then
+            node scripts/crawl.mjs --section "${{ github.event.inputs.section }}"
+          else
+            node scripts/crawl.mjs
+          fi
+
+      - name: Commit JSON snapshot (only used when Supabase is not configured)
+        if: ${{ env.SUPABASE_URL == '' }}
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add media-hub/data
+          git diff --cached --quiet && echo "no changes" || (git commit -m "chore(mediahub): refresh crawl snapshot" && git push)
