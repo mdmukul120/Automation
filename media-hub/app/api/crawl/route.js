@@ -51,6 +51,7 @@ async function handle(request) {
   const { searchParams } = new URL(request.url);
   const startedAt = new Date();
   const store = await openStore();
+  const fresh = searchParams.get('fresh') === '1'; // ignore edge cache when testing manually
   const index = (await store.getIndex()) || { sections: [], runs: [] };
   const source = await getSource();
 
@@ -137,5 +138,8 @@ async function handle(request) {
   await store.saveIndex(index);
   await store.recordRun(run); // appends the run once (json) / inserts a row (supabase)
 
-  return Response.json({ ok: true, driver: store.driver, run, sections_remaining: (index.sections?.length || 0) - picked.length });
+  return Response.json(
+    { ok: true, driver: store.driver, run, sections_remaining: (index.sections?.length || 0) - picked.length },
+    { headers: fresh ? { 'cache-control': 'no-store' } : {} },
+  );
 }
