@@ -94,7 +94,7 @@ async function main() {
     'download urls carry ?download=1',
     (night?.links || []).filter((l) => l.kind === 'download').every((l) => l.url.endsWith('?download=1')),
   );
-  check('year captured', night?.year === '1968', night?.year);
+  check('year captured', Number(night?.year) === 1968, night?.year);
   check('quality inferred', (night?.quality || []).length > 0, JSON.stringify(night?.quality));
 
   console.log('\n3. second run is idempotent');

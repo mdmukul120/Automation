@@ -104,6 +104,15 @@ function fileUrl(identifier, name) {
     .join('/')}`;
 }
 
+/** archive metadata sometimes holds arrays or ranges ("1926-1927") — keep one year. */
+export function parseYear(value) {
+  const raw = Array.isArray(value) ? value[0] : String(value ?? '').trim();
+  const match = raw.match(/(1[6-9]\d{2}|20\d{2})/);
+  if (!match) return null;
+  const year = Number(match[1]);
+  return year >= 1880 && year <= 2100 ? year : null;
+}
+
 function bestQuality(text, sizeBytes, files = []) {
   const found = extractQuality(text);
   if (found.length) return found;
@@ -228,7 +237,7 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
     languages: [...new Set(languages.filter(Boolean))].slice(0, 6),
     episode: { season: null, episode: null },
     size: { raw: humanSize(biggest), bytes: biggest },
-    year: meta.year || doc.year || null,
+    year: parseYear(meta.year) ?? parseYear(doc.year),
     summary: {
       download: links.filter((l) => l.kind === 'download').length,
       stream: links.filter((l) => l.kind === 'stream').length,
