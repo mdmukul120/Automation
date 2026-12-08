@@ -103,7 +103,7 @@ async function handle(request) {
           if (buffer.length >= 20) await store.putItems(buffer.splice(0, buffer.length));
         },
         collect,
-        { seenUrls: new Set(existing.map((i) => i.url)) },
+        { seenUrls: new Set(existing.map((i) => i.url)), knownCount: existing.length },
       );
       await store.putItems(buffer.splice(0, buffer.length));
       const all = [...byId.values()];
