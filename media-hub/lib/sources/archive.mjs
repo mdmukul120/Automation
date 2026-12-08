@@ -32,6 +32,10 @@ const COLLECTION_NAMES = {
   librivoxaudio: 'Audiobooks',
   classic_tv: 'Classic TV',
   television: 'Classic TV',
+  more_animation: 'More Animation',
+  animation: 'Animation',
+  noir: 'Film Noir',
+  moviesandfilms: 'Movies & Films',
 };
 
 function apiBase() {
@@ -100,12 +104,28 @@ function fileUrl(identifier, name) {
     .join('/')}`;
 }
 
-function bestQuality(text, sizeBytes) {
+function bestQuality(text, sizeBytes, files = []) {
   const found = extractQuality(text);
   if (found.length) return found;
-  if (sizeBytes > 1.2e9) return ['1080p'];
-  if (sizeBytes > 4.5e8) return ['720p'];
-  if (sizeBytes > 1.2e8) return ['480p'];
+
+  // archive.org exposes height/width per derivative file
+  const heights = files
+    .map((f) => Number(f.height) || 0)
+    .filter((h) => h > 0)
+    .sort((a, b) => b - a);
+  const tallest = heights[0];
+  if (tallest) {
+    if (tallest >= 2000) return ['2160p'];
+    if (tallest >= 1000) return ['1080p'];
+    if (tallest >= 700) return ['720p'];
+    if (tallest >= 460) return ['480p'];
+    return ['360p'];
+  }
+
+  // otherwise infer from the bitrate-ish size, only for real features
+  if (sizeBytes > 3e9) return ['1080p'];
+  if (sizeBytes > 1.2e9) return ['720p'];
+  if (sizeBytes > 5e8) return ['480p'];
   return ['sd'];
 }
 
@@ -141,7 +161,7 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
   // playable files → stream entry, every file → download entry
   for (const [index, file] of videos.slice(0, 6).entries()) {
     const url = fileUrl(identifier, file.name);
-    const quality = bestQuality(`${title} ${file.name}`, file.sizeBytes);
+    const quality = bestQuality(`${title} ${file.name}`, file.sizeBytes, [file]);
     const label = `${quality.join('/')} · ${humanSize(file.sizeBytes) || 'size n/a'} · ${file.name}`;
     if (index < 3 && /\.(mp4|webm|ogv|m4v)$/i.test(file.name)) {
       links.push({
@@ -201,7 +221,7 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
     title,
     poster: `${apiBase()}/services/img/${encodeURIComponent(identifier)}`,
     description,
-    quality: bestQuality(title, biggest),
+    quality: bestQuality(title, biggest, videos),
     languages: [...new Set(languages.filter(Boolean))].slice(0, 6),
     episode: { season: null, episode: null },
     size: { raw: humanSize(biggest), bytes: biggest },
