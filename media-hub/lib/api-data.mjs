@@ -32,6 +32,7 @@ export async function readIndex() {
     const mapped = (sections || []).map((s) => ({
       slug: s.slug,
       name: s.name,
+      source: s.source || null,
       url: s.url,
       item_count: s.item_count || 0,
       with_links: s.with_links || 0,
@@ -39,9 +40,12 @@ export async function readIndex() {
     }));
     return {
       generated_at:
-        (sections || []).reduce((latest, s) => (s.updated_at && (!latest || s.updated_at > latest) ? s.updated_at : latest), null) ||
-        null,
-      base_url: process.env.SITE_BASE_URL || null,
+        (sections || []).reduce(
+          (latest, s) => (s.updated_at && (!latest || s.updated_at > latest) ? s.updated_at : latest),
+          null,
+        ) || null,
+      base_url:
+        (sections || []).find((s) => s.source === 'archive') ? 'https://archive.org' : process.env.SITE_BASE_URL || null,
       sections: mapped,
       totals: {
         sections: mapped.length,

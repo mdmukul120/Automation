@@ -4,6 +4,7 @@
 create table if not exists mh_sections (
   slug          text primary key,
   name          text not null,
+  source        text,
   url           text,
   item_count    integer not null default 0,
   with_links    integer not null default 0,
@@ -14,6 +15,10 @@ create table if not exists mh_sections (
 create table if not exists mh_items (
   id           text primary key,
   section      text not null references mh_sections(slug) on delete cascade,
+  source       text,
+  collection   text,
+  section_name text,
+  year         integer,
   url          text not null,
   slug         text,
   title        text not null,

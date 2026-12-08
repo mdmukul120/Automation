@@ -8,7 +8,17 @@ A small self-hosted system that walks **your own site**, section by section, and
 
 It is built for the `chinfetcher`-style layout (nav sections → listing pages → detail pages with poster + download / stream links), but every selector is generic, so it works on most listing sites.
 
-> Crawl only a site you own or are explicitly allowed to crawl. `SITE_BASE_URL` defaults to `https://chinfetcher.vercel.app`; point it at your own domain. The crawler honours `robots.txt`, sends an identifying user agent and rate limits itself.
+Two sources ship with it (`SOURCE`):
+
+* **`archive`** (default in the deployed project) — Internet Archive collections such as `feature_films`,
+  `classic_cartoons`, `film_noir`, `silent_films`, `SciFi_Horror`. Public-domain / openly licensed films with
+  thumbnails, playable files, download links and subtitles straight from the official JSON API. No scraping, nothing
+  to licence.
+* **`html`** — a generic crawler for **your own** site (`SITE_BASE_URL`). Point it at a domain you own or are allowed
+  to crawl; it honours `robots.txt`, sends an identifying user agent and rate limits itself.
+
+> Never point the `html` source at a piracy site: mirroring those download links is illegal and gets projects
+> suspended.
 
 ---
 
@@ -16,11 +26,11 @@ It is built for the `chinfetcher`-style layout (nav sections → listing pages �
 
 ```bash
 cd media-hub
-cp .env.example .env.local     # edit SITE_BASE_URL
+cp .env.example .env.local      # SOURCE=archive by default
 npm install
-npm run crawl -- --max-pages 3 # test crawl (JSON store in ./data)
-npm run dev                    # http://localhost:3000
-npm test                       # offline end-to-end test with a fixture site
+npm run crawl                   # fill ./data from Internet Archive
+npm run dev                     # http://localhost:3000
+npm test                        # offline end-to-end tests (html + archive fixtures)
 ```
 
 Without Supabase the crawler writes `data/index.json` + `data/items/<section>.json`, and the app reads those files. That is enough for local use and for the GitHub Action, which commits the snapshot.
@@ -33,7 +43,10 @@ Without Supabase the crawler writes `data/index.json` + `data/items/<section>.js
 
 | Variable | Required | Notes |
 |---|---|---|
-| `SITE_BASE_URL` | yes | the site you crawl |
+| `SOURCE` | yes | `archive` (Internet Archive) or `html` (your own site) |
+| `SITE_BASE_URL` | for `html` | the site you crawl |
+| `IA_COLLECTIONS` | no | comma separated archive.org collections |
+| `ARCHIVE_ITEMS_PER_RUN` | no | items per collection per run (default 30) |
 | `SUPABASE_URL` | recommended | storage for the deployed app |
 | `SUPABASE_SERVICE_ROLE_KEY` | recommended | server only, never exposed |
 | `CRAWL_SECRET` | yes | protects `/api/crawl` |
@@ -157,4 +170,6 @@ media-hub/
 * `npm run crawl -- --section uhd --max-pages 2` — targeted refresh.
 * `POST /api/crawl` with `X-Crawl-Token: $CRAWL_SECRET` — on-demand refresh from a phone or another service.
 * Add your own host patterns in `lib/classify.mjs` (`DOWNLOAD_HOSTS`, `STREAM_HOSTS`) when you introduce a new file host.
+* New sources: add a module under `lib/sources/` exporting `discoverSections()` and
+  `crawlSection(section, onItem, log, ctx)` and register it in `lib/sources/index.mjs`.
 * Poster proxy: keep `IMAGE_HOSTS` narrow in production so `/api/img` cannot be abused as an open proxy.

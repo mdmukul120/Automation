@@ -35,6 +35,10 @@ export function normalizeItem(item, existing) {
   return {
     id,
     section: item.section,
+    source: item.source || existing?.source || 'html',
+    collection: item.collection || existing?.collection || null,
+    section_name: item.section_name || existing?.section_name || null,
+    year: item.year ?? existing?.year ?? null,
     url: item.url,
     slug: item.slug || '',
     title: item.title || '',
@@ -204,6 +208,7 @@ class SupabaseStore {
     const rows = index.sections.map((s) => ({
       slug: s.slug,
       name: s.name,
+      source: s.source || null,
       url: s.url,
       item_count: s.item_count ?? 0,
       with_links: s.with_links ?? 0,
@@ -234,6 +239,10 @@ export function itemToRow(i) {
   return {
     id: i.id,
     section: i.section,
+    source: i.source || 'html',
+    collection: i.collection || null,
+    section_name: i.section_name || null,
+    year: i.year ?? null,
     url: i.url,
     slug: i.slug,
     title: i.title,
@@ -259,6 +268,10 @@ export function rowToItem(r) {
   return {
     id: r.id,
     section: r.section,
+    source: r.source || 'html',
+    collection: r.collection || null,
+    section_name: r.section_name || null,
+    year: r.year ?? null,
     url: r.url,
     slug: r.slug,
     title: r.title,

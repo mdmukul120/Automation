@@ -51,6 +51,7 @@ export default async function ItemPage(props) {
           </a>{' '}
           · section <a href={`/section/${item.section}`}>{item.section}</a>
           {item.size_raw ? ` · ${item.size_raw}` : ''}
+          {item.year ? ` · ${item.year}` : ''}
         </p>
 
         <div className="tags" style={{ marginBottom: 18 }}>

@@ -42,6 +42,7 @@ export async function GET(request) {
 
   try {
     const { buffer, contentType } = await fetchBuffer(url.href, { referer: process.env.SITE_BASE_URL || '' });
+    // archive.org thumbnails are always jpeg/svg-ish; keep whatever came back
     return new Response(buffer, {
       headers: {
         'content-type': contentType || 'image/jpeg',

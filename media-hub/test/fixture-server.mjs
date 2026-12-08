@@ -94,6 +94,7 @@ function card(slug, title) {
 
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, `http://127.0.0.1:${PORT}`);
+  if (/^\/(advancedsearch\.php|metadata\/)/.test(url.pathname) && iaRoute(url, res) !== false) return;
   const path = url.pathname.replace(/\/+$/, '') || '/';
 
   if (path === '/poster.svg') {
@@ -148,6 +149,47 @@ const server = http.createServer((req, res) => {
   res.writeHead(200, { 'content-type': 'text/html' });
   res.end(page(item.title, body));
 });
+
+// ---- minimal Internet Archive API emulation (used by test/archive-e2e.mjs) ----
+export const IA = {
+  collection: 'feature_films',
+  docs: [
+    { identifier: 'night-of-the-living-dead', title: 'Night of the Living Dead', year: '1968', description: 'Classic horror.' },
+    { identifier: 'plan-9', title: 'Plan 9 from Outer Space', year: '1959', description: 'Sci-fi cult movie.' },
+    { identifier: 'metropolis', title: 'Metropolis', year: '1927', description: 'Silent science fiction film.' },
+  ],
+  files: {
+    'night-of-the-living-dead': [
+      { name: 'night.mp4', size: '734003200', format: 'MPEG4' },
+      { name: 'night.ia.mp4', size: '900000000', format: 'MPEG4' },
+      { name: 'night.ogv', size: '400000000', format: 'Ogg Video' },
+      { name: 'night.srt', size: '41000', format: 'SubRip' },
+      { name: 'night_thumb.jpg', size: '9000', format: 'JPEG Thumb' },
+    ],
+    'plan-9': [{ name: 'plan9.mp4', size: '500000000', format: 'MPEG4' }],
+    metropolis: [{ name: 'metropolis.mp4', size: '1500000000', format: 'MPEG4' }],
+  },
+};
+
+function iaRoute(url, res) {
+  const json = (body) => {
+    res.writeHead(200, { 'content-type': 'application/json' });
+    res.end(JSON.stringify(body));
+  };
+  if (url.pathname === '/advancedsearch.php') {
+    return json({ response: { numFound: IA.docs.length, docs: IA.docs } });
+  }
+  if (url.pathname.startsWith('/metadata/')) {
+    const id = decodeURIComponent(url.pathname.split('/')[2] || '');
+    const doc = IA.docs.find((d) => d.identifier === id);
+    if (!doc) {
+      res.writeHead(404).end('{}');
+      return;
+    }
+    return json({ metadata: doc, files: IA.files[id] || [] });
+  }
+  return false;
+}
 
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`fixture site on http://127.0.0.1:${PORT}`);
