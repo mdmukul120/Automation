@@ -52,6 +52,11 @@ async function handle(request) {
   const startedAt = new Date();
   const store = await openStore();
   const fresh = searchParams.get('fresh') === '1'; // ignore edge cache when testing manually
+  const debug = searchParams.get('debug') === '1';
+  const debugLog = [];
+  const collect = (line) => {
+    if (debug && debugLog.length < 80) debugLog.push(String(line));
+  };
   const index = (await store.getIndex()) || { sections: [], runs: [] };
   const source = await getSource();
 
@@ -97,7 +102,7 @@ async function handle(request) {
           buffer.push(normalized);
           if (buffer.length >= 20) await store.putItems(buffer.splice(0, buffer.length));
         },
-        () => {},
+        collect,
         { seenUrls: new Set(existing.map((i) => i.url)) },
       );
       await store.putItems(buffer.splice(0, buffer.length));
@@ -139,7 +144,13 @@ async function handle(request) {
   await store.recordRun(run); // appends the run once (json) / inserts a row (supabase)
 
   return Response.json(
-    { ok: true, driver: store.driver, run, sections_remaining: (index.sections?.length || 0) - picked.length },
+    {
+      ok: true,
+      driver: store.driver,
+      run,
+      sections_remaining: (index.sections?.length || 0) - picked.length,
+      ...(debug ? { log: debugLog } : {}),
+    },
     { headers: fresh ? { 'cache-control': 'no-store' } : {} },
   );
 }
