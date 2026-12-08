@@ -4,6 +4,9 @@
 // Everything comes from the official JSON endpoints, so no HTML scraping:
 //
 //   https://archive.org/advancedsearch.php?q=collection:(feature_films)&output=json
+//
+// Older collections (e.g. prelinger) are stored with rank instead of addeddate,
+// so the sort field is chosen per collection and cached for the run.
 //   https://archive.org/metadata/<identifier>
 //
 // Produces the same item shape as the HTML crawler, so the store, API and
@@ -219,6 +222,42 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
   };
 }
 
+const sortCache = new Map();
+
+async function searchUrl(collection, rows, page, sort) {
+  const query = `collection:(${collection}) AND -mediatype:(collection)`;
+  return (
+    `${apiBase()}/advancedsearch.php?q=` +
+    encodeURIComponent(query) +
+    '&fl[]=identifier&fl[]=title&fl[]=year&fl[]=description&fl[]=downloads' +
+    `&sort[]=${encodeURIComponent(sort)}&rows=${rows}&page=${page}&output=json`
+  );
+}
+
+async function countItems(collection) {
+  const res = JSON.parse(await fetchText(await searchUrl(collection, 1, 1, 'identifier desc'), { timeout: 20000 }));
+  return res?.response?.numFound ?? 0;
+}
+
+/** Pick a sort field the collection actually has (addeddate > rank > identifier). */
+async function sortFor(collection) {
+  if (sortCache.has(collection)) return sortCache.get(collection);
+  for (const field of ['addeddate desc', 'rank desc', 'identifier desc']) {
+    try {
+      const res = JSON.parse(await fetchText(await searchUrl(collection, 3, 1, field), { timeout: 20000 }));
+      const docs = res?.response?.docs || [];
+      if (docs.length) {
+        sortCache.set(collection, field);
+        return field;
+      }
+    } catch {
+      /* try the next field */
+    }
+  }
+  sortCache.set(collection, 'identifier desc');
+  return 'identifier desc';
+}
+
 /** How many movie items a collection exposes (used by /api/crawl?probe=). */
 export async function probeCollection(collection) {
   const url =
@@ -236,6 +275,9 @@ export async function probeCollection(collection) {
 export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   const collection = section.collection || section.slug;
   const rows = Math.min(Number(process.env.ARCHIVE_ROWS || 50), 100);
+  const sort = await sortFor(collection);
+  const total = await countItems(collection).catch(() => 0);
+  log(`  collection ${collection}: ${total} item(s), sort=${sort}`);
   const maxItems = Number(process.env.ARCHIVE_ITEMS_PER_RUN || 60);
   const maxPages = Math.max(1, Number(process.env.CRAWLER_MAX_PAGES || 3));
   const seen = ctx.seenUrls instanceof Set ? ctx.seenUrls : new Set();
@@ -246,15 +288,9 @@ export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   let skipped = 0;
 
   for (let page = 1; page <= maxPages && items < maxItems; page++) {
-    const query = `collection:(${collection}) AND -mediatype:(collection)`;
-    const url =
-      `${apiBase()}/advancedsearch.php?q=` +
-      encodeURIComponent(query) +
-      '&fl[]=identifier&fl[]=title&fl[]=year&fl[]=description&fl[]=downloads' +
-      `&sort[]=addeddate+desc&rows=${rows}&page=${page}&output=json`;
     let docs = [];
     try {
-      const json = JSON.parse(await fetchText(url, { timeout: 30000 }));
+      const json = JSON.parse(await fetchText(await searchUrl(collection, rows, page, sort), { timeout: 30000 }));
       docs = json?.response?.docs || [];
     } catch (err) {
       log(`  search failed (${collection} page ${page}): ${err.message}`);
