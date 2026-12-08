@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { loadContent } from "@/lib/content";
 
-export const revalidate = 600;
+// Render on demand so an update is visible immediately after /api/sync.
+// The database read itself stays cached (tag: "content", 10 min).
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "সম্পর্কে",

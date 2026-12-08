@@ -6,7 +6,9 @@ import ShareRow from "@/components/ShareRow";
 import ViewPing from "@/components/ViewPing";
 import { categoryColor, embedOf, isDirectVideo, loadContent } from "@/lib/content";
 
-export const revalidate = 600;
+// Render on demand so an update is visible immediately after /api/sync.
+// The database read itself stays cached (tag: "content", 10 min).
+export const dynamic = "force-dynamic";
 
 type PageProps = { params: Promise<{ slug: string }> };
 
