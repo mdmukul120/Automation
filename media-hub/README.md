@@ -54,10 +54,14 @@ Every 20 minutes one section is re-crawled (the cursor rotates, so all sections 
 
 ## 3. GitHub Actions (full crawl on a schedule)
 
-`.github/workflows/media-hub-crawl.yml` runs every 30 minutes and crawls **every** section:
+`.github/workflows/media-hub-crawl.yml` runs every 2 hours and refreshes **every** section:
 
-* secrets: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` (optional — without them the run writes `media-hub/data` and commits the snapshot),
-* variables: `SITE_BASE_URL`, `CRAWLER_MAX_PAGES`.
+* variables: `MEDIAHUB_URL` (e.g. `https://media-hub.vercel.app`), `SITE_BASE_URL`, `CRAWLER_MAX_PAGES`
+* secrets: `CRAWL_SECRET` (same value as in Vercel), optional `SUPABASE_URL` + `SUPABASE_SERVICE_ROLE_KEY`
+
+When `MEDIAHUB_URL` + `CRAWL_SECRET` are set the workflow simply calls `POST /api/crawl` for each section on your
+deployment, so production storage and the dashboard update directly. Without them it runs the crawler in the runner:
+with Supabase secrets it writes to the database, otherwise it commits the JSON snapshot in `media-hub/data`.
 
 You can trigger it manually with **Actions → MediaHub crawl → Run workflow** and pass a single section.
 

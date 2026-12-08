@@ -2,8 +2,8 @@ name: MediaHub crawl
 
 on:
   schedule:
-    # every 30 minutes; GitHub may delay scheduled runs a few minutes
-    - cron: '*/30 * * * *'
+    # full sweep every 2 hours; the Vercel cron keeps doing the frequent slices
+    - cron: '0 */2 * * *'
   workflow_dispatch:
     inputs:
       section:
@@ -17,10 +17,12 @@ concurrency:
 
 env:
   SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://chinfetcher.vercel.app' }}
+  CRAWLER_MAX_PAGES: ${{ vars.CRAWLER_MAX_PAGES || '40' }}
+  MEDIAHUB_URL: ${{ vars.MEDIAHUB_URL }}
+  CRAWL_SECRET: ${{ secrets.CRAWL_SECRET }}
   SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
   SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-  CRAWLER_MAX_PAGES: ${{ vars.CRAWLER_MAX_PAGES || '40' }}
-  MEDIA_DATA_DIR: ${{ github.workspace }}/media-hub/data
+  SECTIONS: moviesmod,topmovies,uhd,gokuhd,k4hdhub,kat,eonmovies,vega,hdhub4u,moviesdrive,lux
 
 jobs:
   crawl:
@@ -38,7 +40,33 @@ jobs:
 
       - run: npm install --no-audit --no-fund
 
-      - name: Crawl
+      # Preferred mode: ask the deployed app to crawl. Storage (Supabase) and the
+      # dashboard stay in sync, nothing is committed.
+      - name: Remote crawl through the deployed API
+        if: ${{ env.MEDIAHUB_URL != '' && env.CRAWL_SECRET != '' }}
+        run: |
+          set -e
+          if [ -n "${{ github.event.inputs.section }}" ]; then
+            LIST="${{ github.event.inputs.section }}"
+          else
+            LIST="$SECTIONS"
+          fi
+          for s in $(echo "$LIST" | tr ',' ' '); do
+            echo "→ $s"
+            curl -fsS -X POST "$MEDIAHUB_URL/api/crawl" \
+              -H "X-Crawl-Token: $CRAWL_SECRET" \
+              -H 'content-type: application/json' \
+              -d "{\"section\":\"$s\"}" | head -c 400 || echo " (section failed, continuing)"
+            echo
+            sleep 5
+          done
+
+      # Fallback: run the crawler here. With Supabase secrets it writes straight
+      # to the database, without them it refreshes the JSON snapshot in ./data.
+      - name: Local crawl
+        if: ${{ env.MEDIAHUB_URL == '' || env.CRAWL_SECRET == '' }}
+        env:
+          MEDIA_DATA_DIR: ${{ github.workspace }}/media-hub/data
         run: |
           if [ -n "${{ github.event.inputs.section }}" ]; then
             node scripts/crawl.mjs --section "${{ github.event.inputs.section }}"
@@ -46,11 +74,11 @@ jobs:
             node scripts/crawl.mjs
           fi
 
-      - name: Commit JSON snapshot (only used when Supabase is not configured)
-        if: ${{ env.SUPABASE_URL == '' }}
+      - name: Commit JSON snapshot (only without Supabase, only on change)
+        if: ${{ (env.MEDIAHUB_URL == '' || env.CRAWL_SECRET == '') && env.SUPABASE_URL == '' }}
         working-directory: .
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add media-hub/data
-          git diff --cached --quiet && echo "no changes" || (git commit -m "chore(mediahub): refresh crawl snapshot" && git push)
+          git diff --cached --quiet && echo "no changes" || (git commit -m "chore(mediahub): refresh crawl snapshot [skip ci]" && git push)
