@@ -144,8 +144,11 @@ async function buildItem(identifier, doc, section, sectionUrl, log) {
   const pageUrl = `https://archive.org/details/${identifier}`;
   const assetBase = `${apiBase()}/download/${encodeURIComponent(identifier)}`;
 
+  // drop tiny uploads (fan clips, thumbnails, previews) — real films are big
+  const minBytes = Number(process.env.ARCHIVE_MIN_MB || 15) * 1024 * 1024;
   const videos = files
     .filter((f) => VIDEO_EXT.test(f.name || '') && !/thumb/i.test(f.name))
+    .filter((f) => (Number(f.size) || 0) >= minBytes)
     .map((f) => ({ ...f, sizeBytes: Number(f.size) || 0 }))
     .sort((a, b) => b.sizeBytes - a.sizeBytes);
   if (!videos.length) return null;
@@ -262,7 +265,8 @@ async function countItems(collection) {
 /** Pick a sort field the collection actually has (addeddate > rank > identifier). */
 export async function sortFor(collection) {
   if (sortCache.has(collection)) return sortCache.get(collection);
-  for (const field of ['addeddate desc', 'rank desc', 'identifier desc']) {
+  const preferred = process.env.ARCHIVE_SORT || 'downloads desc';
+  for (const field of [preferred, 'addeddate desc', 'rank desc', 'identifier desc']) {
     try {
       const res = JSON.parse(await fetchText(await searchUrl(collection, 3, 1, field), { timeout: 20000 }));
       const docs = res?.response?.docs || [];
