@@ -221,7 +221,10 @@ class SupabaseStore {
         .upsert([...sectionRows.values()], { onConflict: 'slug' });
       if (error) throw new Error(`mh_sections upsert: ${error.message}`);
     }
-    const rows = items.map(itemToRow);
+    // the same item can show up twice in one run (overlapping pages), and
+    // Postgres rejects a duplicate id inside a single upsert batch
+    const deduped = new Map(items.map((item) => [item.id, item]));
+    const rows = [...deduped.values()].map(itemToRow);
     for (let i = 0; i < rows.length; i += 100) {
       const chunk = rows.slice(i, i + 100);
       const { error } = await this.client.from('mh_items').upsert(chunk, { onConflict: 'id' });
