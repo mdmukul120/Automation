@@ -6,7 +6,7 @@
   "crons": [
     {
       "path": "/api/crawl",
-      "schedule": "*/20 * * * *"
+      "schedule": "0 3 * * *"
     }
   ]
 }

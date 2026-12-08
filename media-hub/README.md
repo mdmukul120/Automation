@@ -42,15 +42,18 @@ Without Supabase the crawler writes `data/index.json` + `data/items/<section>.js
 | `IMAGE_HOSTS` | no | poster proxy allow list |
 
 4. Create the tables: SQL editor → paste `supabase/schema.sql` → Run.
-5. Deploy. `vercel.json` already registers the cron:
+5. Deploy. `vercel.json` registers one daily cron (Hobby plans allow only one run per day):
 
 ```json
-{ "crons": [{ "path": "/api/crawl", "schedule": "*/20 * * * *" }] }
+{ "crons": [{ "path": "/api/crawl", "schedule": "0 3 * * *" }] }
 ```
 
-Every 20 minutes one section is re-crawled (the cursor rotates, so all sections keep refreshing within a few hours). Each call stays inside the 60s function limit.
+The frequent refresh comes from the GitHub Action below — every 2 hours it calls `POST /api/crawl` once per
+section, so each section is re-crawled and new episodes / posts show up without waiting for the next day.
 
-> Vercel Hobby only allows one cron run per day. If your plan is Hobby, keep the Vercel cron and also enable the GitHub Action below — together they give near-continuous updates.
+> On a Pro plan you can raise the cron frequency, e.g. `"schedule": "*/20 * * * *"`. Each `/api/crawl` call advances
+> one section (cursor based) and stays well inside the 60s function limit, so a 20 minute schedule keeps every
+> section fresh within a few hours even without GitHub Actions.
 
 ## 3. GitHub Actions (full crawl on a schedule)
 
