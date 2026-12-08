@@ -73,7 +73,12 @@ async function handle(request) {
   if (!sections.length) sections = index.sections || [];
 
   const explicit = searchParams.get('section');
-  const perRun = Math.max(1, Number(process.env.CRAWL_SECTIONS_PER_RUN || 1));
+  // A cron run has ~60s: crawl as many sections as fit, then stop cleanly.
+  const budgetMs = Math.max(5, Number(process.env.CRAWL_BUDGET_SECONDS || 45)) * 1000;
+  const deadline = startedAt.getTime() + budgetMs;
+  const perRun = isCron
+    ? Math.max(1, sections.length)
+    : Math.max(1, Number(process.env.CRAWL_SECTIONS_PER_RUN || 1));
 
   let picked;
   if (explicit) {
@@ -83,13 +88,14 @@ async function handle(request) {
     // (the in-memory cursor is lost between serverless invocations)
     const slot = Math.floor(Date.now() / (30 * 60 * 1000));
     const cursor = (slot + Number(index.cursor || 0)) % Math.max(1, sections.length);
-    picked = sections.slice(cursor, cursor + perRun);
-    if (!picked.length) picked = sections.slice(0, perRun);
+    // wrap around the section list so a sweep always starts where the last one ended
+    picked = Array.from({ length: Math.min(perRun, sections.length) }, (_, i) => sections[(cursor + i) % sections.length]);
     index.cursor = (cursor + picked.length) % Math.max(1, sections.length);
   }
 
   const results = [];
   for (const section of picked) {
+    if (results.length && Date.now() > deadline) break;
     const existing = await store.getSectionItems(section.slug);
     const knownTotal = (await store.countSectionItems?.(section.slug)) ?? existing.length;
     const byId = new Map(existing.map((i) => [i.id, i]));
@@ -158,7 +164,7 @@ async function handle(request) {
       ok: true,
       driver: store.driver,
       run,
-      sections_remaining: (index.sections?.length || 0) - picked.length,
+      sections_remaining: (index.sections?.length || 0) - results.length,
       ...(debug ? { log: debugLog } : {}),
     },
     { headers: fresh ? { 'cache-control': 'no-store' } : {} },
