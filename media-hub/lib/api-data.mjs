@@ -29,16 +29,25 @@ export async function readIndex() {
       supabase().from('mh_crawl_runs').select('*').order('started_at', { ascending: false }).limit(10),
     ]);
     if (error) throw new Error(error.message);
+    const mapped = (sections || []).map((s) => ({
+      slug: s.slug,
+      name: s.name,
+      url: s.url,
+      item_count: s.item_count || 0,
+      with_links: s.with_links || 0,
+      last_crawled: s.last_crawled,
+    }));
     return {
-      generated_at: sections?.[0]?.updated_at || null,
-      sections: (sections || []).map((s) => ({
-        slug: s.slug,
-        name: s.name,
-        url: s.url,
-        item_count: s.item_count || 0,
-        with_links: s.with_links || 0,
-        last_crawled: s.last_crawled,
-      })),
+      generated_at:
+        (sections || []).reduce((latest, s) => (s.updated_at && (!latest || s.updated_at > latest) ? s.updated_at : latest), null) ||
+        null,
+      base_url: process.env.SITE_BASE_URL || null,
+      sections: mapped,
+      totals: {
+        sections: mapped.length,
+        items: mapped.reduce((n, s) => n + (s.item_count || 0), 0),
+        with_links: mapped.reduce((n, s) => n + (s.with_links || 0), 0),
+      },
       runs: runs || [],
     };
   }
