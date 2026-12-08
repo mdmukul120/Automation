@@ -35,6 +35,6 @@ cp .env.example .env.local     # SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY (optio
 npm install && npm run dev     # http://localhost:3000
 ```
 
-Live: <https://expose-hub-mdmukul120s-projects.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
+Live: <https://expose-hub-live.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
 
 Full documentation: [`expose-hub/README.md`](expose-hub/README.md).

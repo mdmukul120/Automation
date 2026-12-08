@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Ping /api/sync
         env:
-          SITE_URL: ${{ vars.EXPOSE_HUB_URL || 'https://expose-hub-mdmukul120s-projects.vercel.app' }}
+          SITE_URL: ${{ vars.EXPOSE_HUB_URL || 'https://expose-hub-live.vercel.app' }}
           SYNC_SECRET: ${{ secrets.EXPOSE_HUB_SYNC_SECRET }}
         run: |
           set -euo pipefail

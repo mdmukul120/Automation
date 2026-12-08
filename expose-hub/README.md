@@ -82,7 +82,7 @@ Paste a YouTube / Vimeo / archive.org link into `video_url` and the player is ge
 ## Deploying
 
 The Vercel project **expose-hub** is already connected to this repository with **Root Directory = `expose-hub`**.
-Production alias: <https://expose-hub-mdmukul120s-projects.vercel.app>.
+Production alias: <https://expose-hub-live.vercel.app>.
 
 > Git-triggered deployments are currently disabled for this project in Vercel
 > (*Settings → Git → Deploy on push*). Enable it if you want a push to `main` to rebuild the site;
