@@ -126,6 +126,15 @@ class JsonStore {
     return (await this.getSectionItems(slug)).length;
   }
 
+  async statsSection(slug) {
+    const items = await this.getSectionItems(slug);
+    return { total: items.length, with_links: items.filter((i) => i.has_media).length };
+  }
+
+  async allSectionUrls(slug) {
+    return (await this.getSectionItems(slug)).map((i) => i.url);
+  }
+
   async flush() {
     for (const slug of this.dirtySections) {
       const items = this.cache.get(slug) || [];
@@ -229,6 +238,33 @@ class SupabaseStore {
       .eq('section', slug);
     if (error) return null;
     return count ?? null;
+  }
+
+  async allSectionUrls(slug) {
+    const urls = [];
+    for (let from = 0; from < 100000; from += 1000) {
+      const { data, error } = await this.client
+        .from('mh_items')
+        .select('url')
+        .eq('section', slug)
+        .order('id')
+        .range(from, from + 999);
+      if (error) break;
+      urls.push(...(data || []).map((r) => r.url));
+      if (!data || data.length < 1000) break;
+    }
+    return urls;
+  }
+
+  /** Item count straight from the DB, so a crawl never works from a truncated list. */
+  async statsSection(slug) {
+    const total = await this.countSectionItems(slug);
+    const { count: withLinks } = await this.client
+      .from('mh_items')
+      .select('id', { count: 'exact', head: true })
+      .eq('section', slug)
+      .eq('has_media', true);
+    return { total: total ?? 0, with_links: withLinks ?? 0 };
   }
 
   async getIndex() {

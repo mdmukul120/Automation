@@ -98,6 +98,11 @@ async function handle(request) {
     if (results.length && Date.now() > deadline) break;
     const existing = await store.getSectionItems(section.slug);
     const knownTotal = (await store.countSectionItems?.(section.slug)) ?? existing.length;
+    // full "seen URLs" set, so a crawl never re-fetches metadata it already has
+    const seen = new Set(existing.map((i) => i.url));
+    if (existing.length < knownTotal) {
+      for (const row of await store.allSectionUrls?.(section.slug) || []) seen.add(row);
+    }
     const byId = new Map(existing.map((i) => [i.id, i]));
     const buffer = [];
     try {
@@ -113,7 +118,7 @@ async function handle(request) {
         },
         collect,
         {
-          seenUrls: new Set(existing.map((i) => i.url)),
+          seenUrls: seen,
           knownCount: knownTotal,
           // start after what we already have so repeated runs keep discovering
           startPage: Math.max(1, Math.floor(knownTotal / Math.max(1, Number(process.env.ARCHIVE_ROWS || 50)))),
@@ -128,11 +133,14 @@ async function handle(request) {
         name: section.name || meta.name || section.slug,
         url: section.url,
         item_count: Math.max(knownTotal, all.length),
-        with_links: all.filter((i) => i.has_media).length || meta.with_links || 0,
+        with_links: meta.with_links ?? all.filter((i) => i.has_media).length,
         last_crawled: new Date().toISOString(),
       });
-      const fresh_total = (await store.countSectionItems?.(section.slug)) ?? null;
-      if (fresh_total !== null) meta.item_count = fresh_total;
+      const stats = (await store.statsSection?.(section.slug)) || null;
+      if (stats) {
+        meta.item_count = stats.total;
+        meta.with_links = stats.with_links;
+      }
       index.sections = [...(index.sections || []).filter((s) => s.slug !== section.slug), meta];
       results.push({ section: section.slug, ok: true, pages, items });
     } catch (err) {
