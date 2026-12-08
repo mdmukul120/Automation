@@ -306,18 +306,20 @@ export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   // Big umbrella collections mostly contain sub-collections; crawl their direct
   // members first, then fall through to a collection-scoped query for the rest.
   const directFirst = knownCount < maxItems && !process.env.ARCHIVE_DEEP;
+  const headers = { headers: { 'user-agent': 'MediaHubBot/1.0 (self-hosted archive crawler)' } };
 
   let items = 0;
   let pages = 0;
   let skipped = 0;
 
-  for (let page = 1; page <= maxPages && items < maxItems; page++) {
+  const startPage = Math.max(1, Number(ctx.startPage || 1));
+  for (let page = startPage; page < startPage + maxPages && items < maxItems; page++) {
     let docs = [];
     const query =
       page === 1 && directFirst ? `collection:(${collection})` : `collection:(${collection}) AND -mediatype:(collection)`;
     try {
       const json = JSON.parse(
-        await fetchText(await searchUrl(collection, rows, page, sort, query), { timeout: 30000 }),
+        await fetchText(await searchUrl(collection, rows, page, sort, query), { timeout: 30000, ...headers }),
       );
       docs = json?.response?.docs || [];
     } catch (err) {
