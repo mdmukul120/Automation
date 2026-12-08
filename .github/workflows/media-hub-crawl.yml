@@ -2,8 +2,9 @@ name: MediaHub crawl
 
 on:
   schedule:
-    # full sweep every 2 hours; the Vercel cron keeps doing the frequent slices
-    - cron: '0 */2 * * *'
+    # full sweep every 30 minutes; each call crawls one section, so a sweep
+    # covers every section without hitting the function timeout
+    - cron: '*/30 * * * *'
   workflow_dispatch:
     inputs:
       section:
@@ -17,14 +18,14 @@ concurrency:
 
 env:
   SOURCE: ${{ vars.SOURCE || 'archive' }}
-  SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://chinfetcher.vercel.app' }}
-  IA_COLLECTIONS: feature_films,classic_cartoons,film_noir,silent_films,SciFi_Horror,animationandcartoons,prelinger
+  SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+  IA_COLLECTIONS: feature_films,classic_cartoons,silent_films,SciFi_Horror,animationandcartoons,more_animation,classic_tv,prelinger
   CRAWLER_MAX_PAGES: ${{ vars.CRAWLER_MAX_PAGES || '40' }}
   MEDIAHUB_URL: ${{ vars.MEDIAHUB_URL }}
   CRAWL_SECRET: ${{ secrets.CRAWL_SECRET }}
   SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
   SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-  SECTIONS: feature_films,classic_cartoons,film_noir,silent_films,sci-fi-horror,animationandcartoons,prelinger
+  SECTIONS: feature-films,classic-cartoons,silent-films,scifi-horror,animationandcartoons,more-animation,classic-tv,prelinger
 
 jobs:
   crawl:

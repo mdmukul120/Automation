@@ -122,6 +122,10 @@ class JsonStore {
     return byId.size;
   }
 
+  async countSectionItems(slug) {
+    return (await this.getSectionItems(slug)).length;
+  }
+
   async flush() {
     for (const slug of this.dirtySections) {
       const items = this.cache.get(slug) || [];
@@ -218,22 +222,33 @@ class SupabaseStore {
 
   async flush() {}
 
+  async countSectionItems(slug) {
+    const { count, error } = await this.client
+      .from('mh_items')
+      .select('id', { count: 'exact', head: true })
+      .eq('section', slug);
+    if (error) return null;
+    return count ?? null;
+  }
+
   async getIndex() {
     return this.index;
   }
 
   async saveIndex(index) {
     this.index = index;
-    const rows = index.sections.map((s) => ({
-      slug: s.slug,
-      name: s.name,
-      source: s.source || null,
-      url: s.url,
-      item_count: s.item_count ?? 0,
-      with_links: s.with_links ?? 0,
-      last_crawled: s.last_crawled ?? null,
-      updated_at: new Date().toISOString(),
-    }));
+    const rows = index.sections
+      .filter((s) => (s.item_count ?? 0) > 0)
+      .map((s) => ({
+        slug: s.slug,
+        name: s.name,
+        source: s.source || null,
+        url: s.url,
+        item_count: s.item_count ?? 0,
+        with_links: s.with_links ?? 0,
+        last_crawled: s.last_crawled ?? null,
+        updated_at: new Date().toISOString(),
+      }));
     if (rows.length) {
       const { error } = await this.client.from('mh_sections').upsert(rows, { onConflict: 'slug' });
       if (error) throw new Error(`mh_sections upsert: ${error.message}`);
