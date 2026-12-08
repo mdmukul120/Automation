@@ -47,7 +47,7 @@ const SUB_EXT = /\.(srt|vtt|ass|sub)$/i;
 
 export function collectionList() {
   return (process.env.IA_COLLECTIONS ||
-    'feature_films,classic_cartoons,film_noir,silent_films,SciFi_Horror,animationandcartoons,prelinger')
+    'feature_films,classic_cartoons,silent_films,SciFi_Horror,animationandcartoons,more_animation,classic_tv,prelinger')
     .split(',')
     .map((s) => s.trim())
     .filter(Boolean);

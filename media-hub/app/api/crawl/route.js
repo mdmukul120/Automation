@@ -79,8 +79,10 @@ async function handle(request) {
   if (explicit) {
     picked = sections.filter((s) => s.slug === explicit);
   } else {
-    // rotate through sections using the previous run's cursor
-    const cursor = Number(index.cursor || 0) % Math.max(1, sections.length);
+    // rotate deterministically by time slot, so cron runs cover every section
+    // (the in-memory cursor is lost between serverless invocations)
+    const slot = Math.floor(Date.now() / (30 * 60 * 1000));
+    const cursor = (slot + Number(index.cursor || 0)) % Math.max(1, sections.length);
     picked = sections.slice(cursor, cursor + perRun);
     if (!picked.length) picked = sections.slice(0, perRun);
     index.cursor = (cursor + picked.length) % Math.max(1, sections.length);
@@ -89,6 +91,7 @@ async function handle(request) {
   const results = [];
   for (const section of picked) {
     const existing = await store.getSectionItems(section.slug);
+    const knownTotal = (await store.countSectionItems?.(section.slug)) ?? existing.length;
     const byId = new Map(existing.map((i) => [i.id, i]));
     const buffer = [];
     try {
@@ -105,9 +108,9 @@ async function handle(request) {
         collect,
         {
           seenUrls: new Set(existing.map((i) => i.url)),
-          knownCount: existing.length,
+          knownCount: knownTotal,
           // start after what we already have so repeated runs keep discovering
-          startPage: Math.max(1, Math.floor(existing.length / Math.max(1, Number(process.env.ARCHIVE_ROWS || 50)))),
+          startPage: Math.max(1, Math.floor(knownTotal / Math.max(1, Number(process.env.ARCHIVE_ROWS || 50)))),
         },
       );
       await store.putItems(buffer.splice(0, buffer.length));
@@ -118,10 +121,12 @@ async function handle(request) {
         source: source.name,
         name: section.name || meta.name || section.slug,
         url: section.url,
-        item_count: all.length,
-        with_links: all.filter((i) => i.has_media).length,
+        item_count: Math.max(knownTotal, all.length),
+        with_links: all.filter((i) => i.has_media).length || meta.with_links || 0,
         last_crawled: new Date().toISOString(),
       });
+      const fresh_total = (await store.countSectionItems?.(section.slug)) ?? null;
+      if (fresh_total !== null) meta.item_count = fresh_total;
       index.sections = [...(index.sections || []).filter((s) => s.slug !== section.slug), meta];
       results.push({ section: section.slug, ok: true, pages, items });
     } catch (err) {
