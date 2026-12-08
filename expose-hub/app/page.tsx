@@ -2,7 +2,9 @@ import Feed from "@/components/Feed";
 import { loadContent } from "@/lib/content";
 import { compactNumber } from "@/components/VideoCard";
 
-export const revalidate = 600;
+// Render on demand so an update is visible immediately after /api/sync.
+// The database read itself stays cached (tag: "content", 10 min).
+export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const { videos, categories, source } = await loadContent();
