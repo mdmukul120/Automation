@@ -54,10 +54,10 @@ async function handle(request) {
   const index = (await store.getIndex()) || { sections: [], runs: [] };
   const source = await getSource();
 
-  // health probe: how many items does each collection expose?
-  if (searchParams.get('probe') !== null) {
-    const wanted = (searchParams.get('probe') || '').split(',').filter(Boolean);
-    const list = wanted.length ? wanted : source.collections();
+  // health probe: how many items does each collection expose?  (?probe=1 or ?probe=a,b)
+  if (searchParams.has('probe')) {
+    const value = searchParams.get('probe') || '';
+    const list = value && value !== '1' ? value.split(',').filter(Boolean) : source.collections();
     const results = [];
     for (const c of list) results.push(await source.probe(c));
     return Response.json({ ok: true, source: source.name, collections: results });

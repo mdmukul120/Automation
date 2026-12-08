@@ -27,6 +27,8 @@ const COLLECTION_NAMES = {
   classic_tv: 'Classic TV',
   oldtimeradio: 'Old Time Radio',
   librivoxaudio: 'Audiobooks',
+  classic_tv: 'Classic TV',
+  television: 'Classic TV',
 };
 
 function apiBase() {
@@ -56,12 +58,23 @@ export function sectionSlug(collection) {
 }
 
 export async function discoverSections() {
-  return collectionList().map((collection) => ({
-    slug: sectionSlug(collection),
-    collection,
-    name: prettyCollection(collection),
-    url: `${apiBase()}/details/${collection}`,
-  }));
+  // fold alternate spellings of the same section into one (sci-fi-horror)
+  const known = new Set();
+  const sections = [];
+  for (const collection of collectionList()) {
+    const slug = sectionSlug(collection);
+    // SciFi_Horror / sci_fi_horror are the same section
+    const key = slug.replace(/[^a-z0-9]/g, '');
+    if (known.has(key)) continue;
+    known.add(key);
+    sections.push({
+      slug,
+      collection,
+      name: prettyCollection(collection),
+      url: `${apiBase()}/details/${collection}`,
+    });
+  }
+  return sections;
 }
 
 function humanSize(bytes) {
