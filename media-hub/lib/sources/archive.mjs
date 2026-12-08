@@ -322,7 +322,10 @@ export async function crawlSection(section, onItem, log = () => {}, ctx = {}) {
   let pages = 0;
   let skipped = 0;
 
-  const startPage = Math.max(1, Number(ctx.startPage || 1));
+  // Continue where the previous runs stopped, but never past the last result
+  // page (archive.org stops answering deep offsets).
+  const totalPages = Math.max(1, Math.ceil((total || 1) / rows));
+  const startPage = Math.min(Math.max(1, Number(ctx.startPage || 1)), totalPages);
   for (let page = startPage; page < startPage + maxPages && items < maxItems; page++) {
     let docs = [];
     const query = `collection:(${collection}) AND -mediatype:(collection)`;

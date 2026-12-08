@@ -131,8 +131,9 @@ class JsonStore {
     return { total: items.length, with_links: items.filter((i) => i.has_media).length };
   }
 
-  async allSectionUrls(slug) {
-    return (await this.getSectionItems(slug)).map((i) => i.url);
+  async sectionUrlAge(slug) {
+    const items = await this.getSectionItems(slug);
+    return new Map(items.map((i) => [i.url, i.last_seen]));
   }
 
   async flush() {
@@ -240,20 +241,21 @@ class SupabaseStore {
     return count ?? null;
   }
 
-  async allSectionUrls(slug) {
-    const urls = [];
+  /** url → last_seen for a whole section, paged (PostgREST caps one response). */
+  async sectionUrlAge(slug) {
+    const ages = new Map();
     for (let from = 0; from < 100000; from += 1000) {
       const { data, error } = await this.client
         .from('mh_items')
-        .select('url')
+        .select('url,last_seen')
         .eq('section', slug)
         .order('id')
         .range(from, from + 999);
       if (error) break;
-      urls.push(...(data || []).map((r) => r.url));
+      for (const row of data || []) ages.set(row.url, row.last_seen);
       if (!data || data.length < 1000) break;
     }
-    return urls;
+    return ages;
   }
 
   /** Item count straight from the DB, so a crawl never works from a truncated list. */

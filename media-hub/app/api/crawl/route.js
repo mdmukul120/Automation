@@ -98,10 +98,15 @@ async function handle(request) {
     if (results.length && Date.now() > deadline) break;
     const existing = await store.getSectionItems(section.slug);
     const knownTotal = (await store.countSectionItems?.(section.slug)) ?? existing.length;
-    // full "seen URLs" set, so a crawl never re-fetches metadata it already has
-    const seen = new Set(existing.map((i) => i.url));
-    if (existing.length < knownTotal) {
-      for (const row of await store.allSectionUrls?.(section.slug) || []) seen.add(row);
+    // Skip items checked recently, but re-check older ones so changed details
+    // (new files, better quality, extra links) are picked up on later sweeps.
+    const refreshDays = Math.max(0, Number(process.env.ARCHIVE_REFRESH_DAYS || 5));
+    const cutoff = Date.now() - refreshDays * 86400000;
+    const ages = (await store.sectionUrlAge?.(section.slug)) || new Map(existing.map((i) => [i.url, i.last_seen]));
+    const seen = new Set();
+    for (const [url, lastSeen] of ages) {
+      const ts = lastSeen ? new Date(lastSeen).getTime() : 0;
+      if (ts >= cutoff) seen.add(url);
     }
     const byId = new Map(existing.map((i) => [i.id, i]));
     const buffer = [];
