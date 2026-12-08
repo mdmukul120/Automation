@@ -23,3 +23,18 @@ API after deploy: `/api/index`, `/api/section/<slug>`, `/api/item/<id>`, `/api/l
 `/api/stats`, `/api/crawl`, `/api/img`.
 
 Full documentation: [`media-hub/README.md`](media-hub/README.md).
+
+## 3. Expose Hub — ad-free, auto-syncing link hub → `expose-hub/`
+Next.js (App Router) + Supabase + Vercel. A fast hub for your own links and videos with **no ad networks,
+no pop-ups and no unlock timers**, a password-protected dashboard at `/admin`, and three layers of automatic
+refresh (ISR every 10 minutes, 60-second client polling, and `POST /api/sync` for cron / webhooks).
+
+```bash
+cd expose-hub
+cp .env.example .env.local     # SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY (optional: demo data without them)
+npm install && npm run dev     # http://localhost:3000
+```
+
+Live: <https://expose-hub-mdmukul120s-projects.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
+
+Full documentation: [`expose-hub/README.md`](expose-hub/README.md).
