@@ -7,7 +7,8 @@
 //   node scripts/crawl.mjs --dry            # discover sections, print them, write nothing
 
 import '../lib/env.mjs';
-import { crawlSection, discoverSections, itemHash, itemKey, siteBase } from '../lib/crawler.mjs';
+import { itemHash, itemKey } from '../lib/crawler.mjs';
+import { getSource } from '../lib/sources/index.mjs';
 import { normalizeItem, openStore } from '../lib/storage.mjs';
 
 const args = process.argv.slice(2);
@@ -31,9 +32,11 @@ function log(msg) {
 
 async function main() {
   const startedAt = new Date();
-  log(`[crawl] base=${siteBase()} dry=${dry}`);
+  const source = await getSource();
+  const siteBase = () => source.baseUrl;
+  log(`[crawl] source=${source.name} base=${siteBase()} dry=${dry}`);
 
-  const discovered = await discoverSections().catch((e) => {
+  const discovered = await source.discoverSections().catch((e) => {
     log(`[crawl] section discovery failed: ${e.message}`);
     return [];
   });
@@ -89,7 +92,7 @@ async function main() {
     };
 
     try {
-      const { pages, items } = await crawlSection(
+      const { pages, items } = await source.crawlSection(
         section,
         async (item) => {
           const id = itemKey(section.slug, item.url);
@@ -105,6 +108,7 @@ async function main() {
           if (buffer.length >= 25) await flush();
         },
         (m) => log(m),
+        { seenUrls: new Set(existingItems.map((i) => i.url)) },
       );
       await flush();
       run.pages += pages;
@@ -115,6 +119,7 @@ async function main() {
         slug: section.slug,
         name: section.name || known.get(section.slug)?.name || section.slug,
         url: section.url || `${siteBase()}/${section.slug}`,
+        source: source.name,
         item_count: all.length,
         with_links: all.filter((i) => i.has_media).length,
         last_crawled: new Date().toISOString(),

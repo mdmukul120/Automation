@@ -26,6 +26,7 @@ export async function GET(request) {
     const meta = {
       slug: s.slug,
       name: s.name,
+      source: s.source || null,
       url: s.url,
       item_count: s.item_count || 0,
       with_links: s.with_links || 0,

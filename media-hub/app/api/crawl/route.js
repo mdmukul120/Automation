@@ -1,4 +1,5 @@
-import { crawlSection, discoverSections, itemHash, itemKey } from '@/lib/crawler.mjs';
+import { itemHash, itemKey } from '@/lib/crawler.mjs';
+import { getSource } from '@/lib/sources/index.mjs';
 import { normalizeItem, openStore } from '@/lib/storage.mjs';
 
 export const runtime = 'nodejs';
@@ -51,8 +52,9 @@ async function handle(request) {
   const startedAt = new Date();
   const store = await openStore();
   const index = (await store.getIndex()) || { sections: [], runs: [] };
+  const source = await getSource();
 
-  let sections = await discoverSections().catch(() => []);
+  let sections = await source.discoverSections().catch(() => []);
   if (!sections.length) sections = index.sections || [];
 
   const explicit = searchParams.get('section');
@@ -75,19 +77,25 @@ async function handle(request) {
     const byId = new Map(existing.map((i) => [i.id, i]));
     const buffer = [];
     try {
-      const { pages, items } = await crawlSection(section, async (item) => {
-        const id = itemKey(section.slug, item.url);
-        const prev = byId.get(id);
-        const normalized = normalizeItem({ ...item, id, hash: itemHash(item) }, prev);
-        byId.set(id, normalized);
-        buffer.push(normalized);
-        if (buffer.length >= 20) await store.putItems(buffer.splice(0, buffer.length));
-      });
+      const { pages, items } = await source.crawlSection(
+        section,
+        async (item) => {
+          const id = itemKey(section.slug, item.url);
+          const prev = byId.get(id);
+          const normalized = normalizeItem({ ...item, id, hash: itemHash(item) }, prev);
+          byId.set(id, normalized);
+          buffer.push(normalized);
+          if (buffer.length >= 20) await store.putItems(buffer.splice(0, buffer.length));
+        },
+        () => {},
+        { seenUrls: new Set(existing.map((i) => i.url)) },
+      );
       await store.putItems(buffer.splice(0, buffer.length));
       const all = [...byId.values()];
       const meta = (index.sections || []).find((s) => s.slug === section.slug) || { slug: section.slug };
       Object.assign(meta, {
         slug: section.slug,
+        source: source.name,
         name: section.name || meta.name || section.slug,
         url: section.url,
         item_count: all.length,
@@ -111,6 +119,7 @@ async function handle(request) {
     started_at: startedAt.toISOString(),
     finished_at: new Date().toISOString(),
     trigger: isCron ? 'cron' : 'manual',
+    base_url: source.baseUrl,
     sections_total: picked.length,
     sections_ok: results.filter((r) => r.ok).length,
     items_seen: results.reduce((n, r) => n + (r.items || 0), 0),

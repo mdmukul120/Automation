@@ -16,6 +16,7 @@ export default async function SectionPage(props) {
     <>
       <h1>{meta?.name || params.slug}</h1>
       <p className="sub">
+        {meta?.source ? `${meta.source} · ` : ''}
         {items.length} items · <a href={`/api/section/${params.slug}`}>/api/section/{params.slug}</a>{' '}
         <span className="muted">·</span> <a href={`/api/section/${params.slug}?kind=download`}>downloads</a>{' '}
         <span className="muted">·</span> <a href={`/api/section/${params.slug}?kind=stream`}>streams</a>{' '}
