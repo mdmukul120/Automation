@@ -69,6 +69,8 @@ export default async function ItemPage(props) {
           {Number.isFinite(item.episode) ? <span className="tag">E{item.episode}</span> : null}
         </div>
 
+        <Player item={item} />
+
         {item.description && <p className="muted">{item.description.slice(0, 600)}</p>}
 
         {!grouped.length && <div className="empty">No links could be extracted from this page.</div>}
@@ -109,6 +111,42 @@ export default async function ItemPage(props) {
           </div>
         ))}
       </div>
+    </div>
+  );
+}
+
+/** Inline HTML5 player: uses the first direct video file the crawler found. */
+function Player({ item }) {
+  const candidates = (item.links || []).filter(
+    (l) => l.is_direct_file && /^https?:/i.test(l.url) && /\.(mp4|webm|ogv|ogg|m4v|mkv)(\?|$)/i.test(l.url),
+  );
+  const streamable = candidates.filter((l) => !/\?download=1$/.test(l.url));
+  const pick = (streamable.length ? streamable : candidates).sort(
+    (a, b) => (b.size?.bytes || 0) - (a.size?.bytes || 0),
+  )[0];
+  if (!pick) {
+    return (
+      <div className="empty" style={{ marginBottom: 18 }}>
+        No playable video file in this upload — use the download links below.
+      </div>
+    );
+  }
+  return (
+    <div style={{ marginBottom: 18 }}>
+      {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
+      <video
+        controls
+        preload="metadata"
+        poster={item.poster ? `/api/img?u=${encodeURIComponent(item.poster)}` : undefined}
+        src={pick.url}
+        style={{ width: '100%', maxHeight: 480, background: '#000', borderRadius: 12, border: '1px solid var(--line)' }}
+      />
+      <p className="sub" style={{ marginTop: 6 }}>
+        playing {pick.label} ·{' '}
+        <a href={pick.url} target="_blank" rel="noreferrer">
+          open in new tab ↗
+        </a>
+      </p>
     </div>
   );
 }
