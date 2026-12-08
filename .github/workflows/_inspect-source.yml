@@ -1,6 +1,9 @@
 name: Inspect source site (temporary)
 
 on:
+  push:
+    branches:
+      - arena/254420db-automation
   workflow_dispatch:
     inputs:
       url:
@@ -19,7 +22,7 @@ jobs:
 
       - name: Fetch home page and bundles
         env:
-          BASE: ${{ github.event.inputs.url }}
+          BASE: ${{ github.event.inputs.url || 'https://linkexpose-hub.vercel.app/' }}
         run: |
           set -euo pipefail
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
