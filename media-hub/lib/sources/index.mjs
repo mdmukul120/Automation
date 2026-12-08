@@ -14,6 +14,8 @@ export async function getSource() {
       baseUrl: 'https://archive.org',
       discoverSections: mod.discoverSections,
       crawlSection: mod.crawlSection,
+      probe: mod.probeCollection,
+      collections: mod.collectionList,
     };
   }
   const mod = await import('./html.mjs');
@@ -22,5 +24,7 @@ export async function getSource() {
     baseUrl: mod.siteBase(),
     discoverSections: mod.discoverSections,
     crawlSection: mod.crawlSection,
+    probe: async () => null,
+    collections: () => [],
   };
 }

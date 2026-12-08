@@ -34,6 +34,6 @@ export async function GET() {
       })),
       crawl: (index.runs || []).slice(0, 5),
     },
-    { headers: { 'cache-control': 'public, s-maxage=60, stale-while-revalidate=300' } },
+    { headers: { 'cache-control': 'public, s-maxage=30, stale-while-revalidate=120' } },
   );
 }
