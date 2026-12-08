@@ -1,0 +1,6 @@
+/assets/index-C_kCRRgo.css
+/assets/index-roKWQHSu.js
+/manifest.webmanifest
+/pwa-192.png
+/registerSW.js
+https://sad.tonads.io/script/sdk.js
