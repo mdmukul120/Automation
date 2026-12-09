@@ -1,7 +1,130 @@
 {
-  "generated_at": null,
-  "base_url": "https://chinfetcher.vercel.app",
-  "sections": [],
-  "runs": [],
-  "totals": { "sections": 0, "items": 0, "with_links": 0 }
+  "generated_at": "2026-12-09T00:18:23.915Z",
+  "base_url": "https://archive.org",
+  "sections": [
+    {
+      "slug": "animationandcartoons",
+      "name": "Animation",
+      "url": "https://archive.org/details/animationandcartoons",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:17:39.328Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "classic-cartoons",
+      "name": "Classic Cartoons",
+      "url": "https://archive.org/details/classic_cartoons",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:17:00.232Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "classic-tv",
+      "name": "Classic TV",
+      "url": "https://archive.org/details/classic_tv",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:18:09.556Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "more-animation",
+      "name": "More Animation",
+      "url": "https://archive.org/details/more_animation",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:17:54.829Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "prelinger",
+      "name": "Prelinger Archive",
+      "url": "https://archive.org/details/prelinger",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:18:23.915Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "feature-films",
+      "name": "Public Domain Movies",
+      "url": "https://archive.org/details/feature_films",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:16:44.959Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "scifi-horror",
+      "name": "Sci-Fi & Horror",
+      "url": "https://archive.org/details/SciFi_Horror",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:17:26.517Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    },
+    {
+      "slug": "silent-films",
+      "name": "Silent Films",
+      "url": "https://archive.org/details/silent_films",
+      "source": "archive",
+      "item_count": 60,
+      "with_links": 60,
+      "last_crawled": "2026-12-09T00:17:14.051Z",
+      "stats": {
+        "pages": 2,
+        "items": 60
+      }
+    }
+  ],
+  "runs": [
+    {
+      "started_at": "2026-12-09T00:16:32.464Z",
+      "finished_at": "2026-12-09T00:18:23.916Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 16,
+      "items_seen": 480,
+      "items_new": 480,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    }
+  ],
+  "totals": {
+    "sections": 8,
+    "items": 480,
+    "with_links": 480
+  }
 }
