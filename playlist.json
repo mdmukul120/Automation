@@ -2,35 +2,99 @@
     "channels": [
         {
             "id": 1,
-            "title": "APV Soak Test Asset 2 - 7 Dec 2026 - Fistly (Alpha)",
-            "category": "sports",
+            "title": "South Africa Women Vs India Women - SERVER TV+ HD",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/APV_Soak_Test_Asset_2_-_7_Dec_2026_-_Fistly_(Alpha).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/APV%20Soak%20Test%20Asset%202%20-%207%20Dec%202026.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
         },
         {
             "id": 2,
-            "title": "APV Soak Test Asset 2 - 7 Dec 2026 - Amazon (Alpha)",
-            "category": "sports",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/APV_Soak_Test_Asset_2_-_7_Dec_2026_-_Amazon_(Alpha).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/APV%20Soak%20Test%20Asset%202%20-%207%20Dec%202026.jpg"
+            "title": "Pakistan Under-19 Vs England Under-19 - SERVER TV+ HD",
+            "category": "cricket",
+            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Pakistan_Under-19_Vs_England_Under-19_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pakistan%20Under-19%20Vs%20England%20Under-19.jpg"
         },
         {
             "id": 3,
-            "title": "APV Soak Test Asset 1 - 7 Dec 2026 - Fistly (Alpha)",
-            "category": "sports",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/APV_Soak_Test_Asset_1_-_7_Dec_2026_-_Fistly_(Alpha).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/APV%20Soak%20Test%20Asset%201%20-%207%20Dec%202026.jpg"
+            "title": "Pakistan Under-19 Vs England Under-19 - HD",
+            "category": "cricket",
+            "stream_url": "http://103.16.24.4:8083/4.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Pakistan_Under-19_Vs_England_Under-19_-_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pakistan%20Under-19%20Vs%20England%20Under-19.jpg"
         },
         {
             "id": 4,
-            "title": "APV Soak Test Asset 1 - 7 Dec 2026 - Amazon (Alpha)",
-            "category": "sports",
+            "title": "Australia Vs New Zealand - WILLOW FHD",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/APV_Soak_Test_Asset_1_-_7_Dec_2026_-_Amazon_(Alpha).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/APV%20Soak%20Test%20Asset%201%20-%207%20Dec%202026.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Australia Vs New Zealand - TNT1UK SPORTS FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TNT1UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 6,
+            "title": "Australia Vs New Zealand - FANCODE FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_FANCODE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 7,
+            "title": "Australia Vs New Zealand - WILLOW ALT",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Australia Vs New Zealand - EUROSPORT FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_EUROSPORT_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 9,
+            "title": "Australia Vs New Zealand - LOW QUALITY (USE VPN)",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 10,
+            "title": "Pakistan Under-19 Vs England Under-19 - SERVER TV+ HD",
+            "category": "cricket",
+            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Pakistan_Under-19_Vs_England_Under-19_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pakistan%20Under-19%20Vs%20England%20Under-19.jpg"
+        },
+        {
+            "id": 11,
+            "title": "Pakistan Under-19 Vs England Under-19 - HD QUALITY",
+            "category": "cricket",
+            "stream_url": "http://103.16.24.4:8083/4.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Pakistan_Under-19_Vs_England_Under-19_-_HD_QUALITY.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pakistan%20Under-19%20Vs%20England%20Under-19.jpg"
+        },
+        {
+            "id": 12,
+            "title": "Seoul E-Land FC Vs Gwangju FC - SERVER TV+ HD",
+            "category": "football",
+            "stream_url": "https://file.genoads.com/ch1.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seoul_E-Land_FC_Vs_Gwangju_FC_-_SERVER_TV+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seoul%20E-Land%20FC%20Vs%20Gwangju%20FC.jpg"
         }
     ]
 }
