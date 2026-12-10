@@ -25,7 +25,7 @@ npm start
 - Title details, cast, genres, trailers and episode lists when the metadata provider is available.
 - Multiple third-party player choices, manually selected before any iframe loads.
 - Native MP4/HLS playback (HLS.js where needed) with visible source-error handling.
-- Sandbox-restricted iframes; no original ad scripts, trackers, geo-IP collection, or pop-under code.
+- Player iframes have no `sandbox` attribute, as requested. Third-party players may open popups or redirect the page. The application itself includes none of the original ad scripts, trackers, geo-IP collection, or pop-under code.
 - Per-profile My List and recently watched items in localStorage; five profiles maximum.
 - Shareable `/title/movie/1726` and `/watch/tv/13916` routes.
 - Read-only cross-origin JSON API, validation, cache headers and OpenAPI 3.1 docs.
@@ -109,7 +109,7 @@ the original page's fixed URL patterns, not guaranteed or verified playback URLs
 
 The original third-party source file can contain a URL or an opaque file code. Only valid absolute
 HTTPS URLs are exposed as additional resolved sources; opaque codes are deliberately not guessed.
-The API returns `verified: false`. Third-party players may contain ads, fail due to iframe sandboxing,
+The API returns `verified: false`. Third-party players may contain ads, open popups or redirect the page,
 be unavailable in a region, require provider authorization, or have no media for a requested ID.
 This app does not host, download, bypass protection on, or relicense media. Use content and artwork
 only where authorized. Poster images remain externally hosted; blocked providers show a title fallback.

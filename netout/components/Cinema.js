@@ -882,7 +882,6 @@ export default function Cinema({
                       src={streams.sources[server].url}
                       title={`${title} player`}
                       allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-                      sandbox="allow-scripts allow-same-origin allow-presentation"
                       referrerPolicy="no-referrer"
                       allowFullScreen
                     />
