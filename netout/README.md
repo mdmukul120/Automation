@@ -131,3 +131,60 @@ and uncaught JavaScript errors. External provider playback is not end-to-end ver
 Production: https://netout-rebuilt.vercel.app/
 API documentation: https://netout-rebuilt.vercel.app/docs
 Health: https://netout-rebuilt.vercel.app/api/v1/health
+
+## Bongo / Hamyra MLBD integration
+
+- Browse `/bongo?page=1` or call `/api/v1/bongo?page=1`.
+- Compatibility listing URL: `/api/v1/mlbd/category?slug=bongo&kind=ott&page=1`.
+- Source listing: `https://api.hamyra.xyz/mlbd/category?slug=bongo&kind=ott&page=1`.
+- Authenticated streaming lookup: `/api/v1/mlbd/by-slug?slug=bachelor-point&all_seasons=1`.
+- Player: `/bongo/watch/bachelor-point`.
+- Auth health: `/api/v1/mlbd/status` (returns token availability only, never the token).
+
+The listing preserves source IDs, title, year, movie/series kind, language, quality/edition fields,
+poster, and rating, adding `movie`/`tv` type and `mlbd-`-namespaced keys. It returns `results`, `page`,
+`totalPages`, `count`, `hasNextPage`, `next`, and `previous`; no exact total is invented from page counts.
+It is a separate live source, not imported into the TMDB-ID snapshot. The sample source reported
+11 pages and 30 entries on page one when inspected, but counts remain provider-controlled.
+Listings are cached for five minutes, use HTTPS-only posters, and support CORS and OPTIONS.
+
+### Authentication and streaming
+
+The fixed token issuer is `https://edge.hamyra.xyz/auth/token`. Token retrieval is server-side, with
+`cache: no-store`, redirect rejection and a timeout. Default behavior is GET, with bodyless POST
+fallback only for HTTP 405. The parser supports `token`, `access_token`, `accessToken`, a nested
+`data`/`result` object, or a plain token string. Supported authentication header choices are listed
+in `.env.example`; default is `Authorization: Bearer <token>`. These are configurable integration
+assumptions, not a claim that the provider's authentication contract was independently verified.
+No user credentials are guessed, submitted, or persisted. No public token proxy is exposed.
+
+Tokens are kept only in server memory for at most about a minute, shortened by expiry hints.
+Concurrent token requests are coalesced. A streaming 401/403 triggers one token refresh and one retry.
+Authentication is sent only to the exact `https://edge.hamyra.xyz/mlbd/by-slug` endpoint, never to
+user-controlled hosts or redirect targets. Token values, cookies, authorization fields and token
+header objects are removed from the JSON returned to clients; exact token echoes are redacted.
+
+Streaming output preserves sanitized provider JSON in `data` and extracts recognized HTTPS source
+links into `streams` with `kind`, `label`, and any explicit season/episode context. This is best-effort
+structure-independent extraction; unexpected schemas can yield zero recognized links rather than
+invented media. Direct HLS/MP4 sources use the native/HLS.js player; recognized embeds load in an
+unsandboxed iframe only after selection, as previously requested. Unknown/download URLs are external
+links, not automatically embedded. Links requiring special headers, DRM, authorization or provider
+restrictions are not bypassed. `verified: false` is always returned; source URLs do not prove playback.
+
+Category `mKs_…` IDs are not canonical streaming slugs. `streamingSlugCandidate` is derived from the
+listing title and explicitly marked `streamingSlugVerified: false`; `streams` and `watch` provide
+lookup URLs for the candidate. The user's sample established `bachelor-point` as a desired lookup,
+not mappings for every other title. The player has a manual canonical-slug field for corrections.
+
+### Errors and scope
+
+Listing pages accept integers 1–1000. Slug lookup accepts lowercase ASCII letters/numbers/hyphens
+(up to 160 characters), and `all_seasons` accepts `0` or `1`. All hosts and paths are fixed; there is
+no arbitrary URL proxy. Category failures do not affect the existing TMDB catalog or player.
+
+Structured errors distinguish invalid input (400), provider-reported missing titles/pages (404),
+provider/auth/schema problems (502), rate limits (503 with Retry-After: 60), and timeouts (504).
+Errors and stream/auth status responses are not cached publicly. No authentication response body,
+secret or upstream stack trace is included in errors. `/mlbd/status` confirms token acquisition only,
+not title resolution, link availability or complete playback.

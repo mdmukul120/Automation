@@ -1,5 +1,15 @@
 import Link from "next/link";
 const endpoints = [
+  [
+    "/mlbd/by-slug?slug=bachelor-point&all_seasons=1",
+    "Authenticated title/season lookup and extracted source links",
+  ],
+  ["/mlbd/status", "Server-side token availability (no token returned)"],
+  ["/bongo?page=1", "Live Bongo listing from Hamyra MLBD, with pagination"],
+  [
+    "/mlbd/category?slug=bongo&kind=ott&page=1",
+    "Compatibility alias for the Bongo listing",
+  ],
   ["/health", "API and snapshot status"],
   ["/home", "Featured title and collection previews"],
   ["/sections", "All 13 collections with counts"],
@@ -85,6 +95,76 @@ console.log(results);`}</pre>
   "page": 1, "limit": 24, "total": 1,
   "totalPages": 1, "updatedAt": "ISO-8601 timestamp"
 }`}</pre>
+      <h2>Bongo / Hamyra MLBD</h2>
+      <p>
+        <Link href="/bongo">Browse Bongo ↗</Link> or call{" "}
+        <code>/api/v1/bongo?page=1</code>. The compatibility URL{" "}
+        <code>/api/v1/mlbd/category?slug=bongo&amp;kind=ott&amp;page=1</code>{" "}
+        returns the same normalized JSON. Only this fixed source and collection
+        are supported; arbitrary source URLs cannot be proxied.
+      </p>
+      <pre>{`const response = await fetch('https://YOUR_SITE/api/v1/bongo?page=1');
+if (!response.ok) throw new Error('Bongo provider unavailable');
+const { results, page, totalPages, count, next, previous } = await response.json();`}</pre>
+      <p>
+        Each result preserves the source slug, title, kind, year, poster,
+        language, quality_tag, quality_badge, type_badge and rating, and adds a
+        namespaced key plus movie/tv type. The source provides no exact
+        total-item count, so none is invented. MLBD slugs are not TMDB IDs: do
+        not send them to the TMDB title or stream endpoints. This category
+        response contains no video or download URLs.
+      </p>
+      <p>
+        Pages accept integers 1–1000 (default 1). Provider results are cached
+        for 5 minutes. Invalid queries return 400, out-of-range pages 404 when
+        reported by the provider, provider/schema failures 502, rate limits 503
+        with Retry-After: 60, and timeouts 504. Unlike the local catalog, this
+        listing depends on a live external service.
+      </p>
+      <h2>Authenticated streaming by slug</h2>
+      <p>
+        <code>/api/v1/mlbd/by-slug?slug=bachelor-point&amp;all_seasons=1</code>{" "}
+        uses the supplied <code>https://edge.hamyra.xyz/auth/token</code> token
+        issuer on the server, then calls the fixed <code>/mlbd/by-slug</code>{" "}
+        provider endpoint. No token is sent to the browser or included in API
+        output. Tokens are cached briefly in server memory and refreshed once
+        after a 401/403 response.
+      </p>
+      <pre>{`const res = await fetch('https://YOUR_SITE/api/v1/mlbd/by-slug?slug=bachelor-point&all_seasons=1');
+if (!res.ok) throw new Error('Token issuer or stream provider unavailable');
+const { title, streams, data, verified } = await res.json();
+// streams: recognized HTTPS source URLs with kind, label, season and episode
+// data: provider JSON with authentication fields and exact token echoes removed
+// verified is always false: returned URLs are not proof of working playback.`}</pre>
+      <p>
+        The player at{" "}
+        <Link href="/bongo/watch/bachelor-point">
+          /bongo/watch/bachelor-point
+        </Link>{" "}
+        offers MP4/HLS and embed sources only after explicit selection. Other
+        source URLs are shown as external links. Season/episode filters are
+        available when that information is present in the provider response. No
+        seasons, episodes or media links are fabricated.
+      </p>
+      <p>
+        Category IDs such as <code>mKs_…</code> are not canonical streaming
+        slugs. Category results expose <code>streamingSlugCandidate</code>,{" "}
+        <code>streamingSlugVerified: false</code>, <code>streams</code> and{" "}
+        <code>watch</code> lookup URLs. Candidates are derived from titles and
+        may need correction. Bachelor Point’s <code>bachelor-point</code> slug
+        was supplied by the user. Use the player’s slug field to enter an exact
+        canonical slug.
+      </p>
+      <p>
+        <code>/api/v1/mlbd/status</code> tests token availability only. A
+        successful token response does not verify lookup or playback.
+        Stream/status responses use <code>Cache-Control: no-store</code>. The
+        default authentication contract is GET token retrieval (POST fallback
+        only for HTTP 405), common JSON token fields, then an Authorization:
+        Bearer header. These defaults must be checked against the actual
+        provider contract; a supplied token URL alone does not prove its method,
+        request requirements or authorization header.
+      </p>
       <h2>Data & availability</h2>
       <ul>
         <li>

@@ -707,6 +707,18 @@ export default function Cinema({
                 ranked
                 wide
               />
+              <section className="bongo-banner">
+                <div>
+                  <p className="eyebrow">NEW COLLECTION · HAMYRA MLBD</p>
+                  <h2>
+                    A little closer to home<span className="red-dot">.</span>
+                  </h2>
+                  <p>Explore the Bongo movie and series collection.</p>
+                </div>
+                <Link className="secondary-button" href="/bongo">
+                  Explore Bongo <ArrowUpRight size={17} />
+                </Link>
+              </section>
               <div className="collection-tabs">
                 <span>Made for your mood</span>
                 <div>
@@ -726,6 +738,9 @@ export default function Cinema({
                       {label}
                     </button>
                   ))}
+                  <Link className="bongo-tab" href="/bongo">
+                    Bongo ↗
+                  </Link>
                 </div>
               </div>
               {catalog.sections

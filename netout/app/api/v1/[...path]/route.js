@@ -200,6 +200,18 @@ function openapi() {
     servers: [{ url: "/api/v1" }],
     paths: Object.fromEntries(
       [
+        [
+          "/bongo",
+          "Live Bongo category listing from Hamyra MLBD (separate slug IDs; no playback URLs)",
+        ],
+        [
+          "/mlbd/by-slug",
+          "Authenticated MLBD title lookup with sanitized provider JSON and extracted HTTPS streaming links",
+        ],
+        [
+          "/mlbd/status",
+          "Server-side token availability; never returns the token",
+        ],
         ["/health", "API health"],
         ["/home", "Featured title and collection previews"],
         ["/sections", "Available collections"],
@@ -221,6 +233,43 @@ function openapi() {
                 required: true,
                 schema: { type: "string" },
               })),
+              ...(path === "/mlbd/by-slug"
+                ? [
+                    {
+                      name: "slug",
+                      in: "query",
+                      required: true,
+                      schema: {
+                        type: "string",
+                        pattern: "^[a-z0-9][a-z0-9-]{0,159}$",
+                      },
+                      example: "bachelor-point",
+                    },
+                    {
+                      name: "all_seasons",
+                      in: "query",
+                      schema: {
+                        type: "string",
+                        enum: ["0", "1"],
+                        default: "1",
+                      },
+                    },
+                  ]
+                : []),
+              ...(path === "/bongo"
+                ? [
+                    {
+                      name: "page",
+                      in: "query",
+                      schema: {
+                        type: "integer",
+                        minimum: 1,
+                        maximum: 1000,
+                        default: 1,
+                      },
+                    },
+                  ]
+                : []),
               ...(["catalog", "search"].includes(path.slice(1))
                 ? [
                     { name: "q", in: "query", schema: { type: "string" } },
@@ -275,7 +324,15 @@ function openapi() {
               200: { description: "JSON result" },
               400: { description: "Invalid query" },
               404: { description: "Not found" },
-              502: { description: "Upstream unavailable" },
+              502: { description: "Upstream unavailable or invalid response" },
+              ...(["/bongo", "/mlbd/by-slug", "/mlbd/status"].includes(path)
+                ? {
+                    503: {
+                      description: "Upstream rate limited; Retry-After: 60",
+                    },
+                    504: { description: "Upstream timeout" },
+                  }
+                : {}),
             },
           },
         },
