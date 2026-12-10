@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:55:24.069Z",
+  "generated_at": "2026-12-10T02:46:48.405Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -7,11 +7,11 @@
       "name": "Animation",
       "url": "https://archive.org/details/animationandcartoons",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:54:21.415Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:45:21.331Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     },
@@ -22,10 +22,10 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-09T11:53:32.788Z",
+      "last_crawled": "2026-12-10T02:43:40.045Z",
       "stats": {
         "pages": 3,
-        "items": 21
+        "items": 0
       }
     },
     {
@@ -33,11 +33,11 @@
       "name": "Classic TV",
       "url": "https://archive.org/details/classic_tv",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:55:06.955Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:46:26.525Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     },
@@ -46,11 +46,11 @@
       "name": "More Animation",
       "url": "https://archive.org/details/more_animation",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:54:42.964Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:46:01.437Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     },
@@ -59,11 +59,11 @@
       "name": "Prelinger Archive",
       "url": "https://archive.org/details/prelinger",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:55:24.069Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:46:48.405Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     },
@@ -72,11 +72,11 @@
       "name": "Public Domain Movies",
       "url": "https://archive.org/details/feature_films",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:53:26.837Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:43:38.706Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     },
@@ -85,11 +85,11 @@
       "name": "Sci-Fi & Horror",
       "url": "https://archive.org/details/SciFi_Horror",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:54:04.845Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:44:36.292Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     },
@@ -98,16 +98,29 @@
       "name": "Silent Films",
       "url": "https://archive.org/details/silent_films",
       "source": "archive",
-      "item_count": 120,
-      "with_links": 120,
-      "last_crawled": "2026-12-09T11:53:50.262Z",
+      "item_count": 180,
+      "with_links": 180,
+      "last_crawled": "2026-12-10T02:44:18.418Z",
       "stats": {
-        "pages": 3,
+        "pages": 4,
         "items": 60
       }
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-10T02:43:21.441Z",
+      "finished_at": "2026-12-10T02:46:48.405Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 31,
+      "items_seen": 420,
+      "items_new": 420,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-09T11:53:12.792Z",
       "finished_at": "2026-12-09T11:55:24.069Z",
@@ -137,7 +150,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 921,
-    "with_links": 921
+    "items": 1341,
+    "with_links": 1341
   }
 }
