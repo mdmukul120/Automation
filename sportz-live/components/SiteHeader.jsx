@@ -49,6 +49,16 @@ export default function SiteHeader({ onRefresh, refreshing = false }) {
         ✓ <span>0 ads</span>
       </span>
 
+      <a className="header-btn" href="/api/auth?logout=1" title="লগআউট" aria-label="লগআউট"
+         style={{ color: '#cfd2da', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"
+             style={{ width: 19, height: 19 }}>
+          <path d="M15 12H4" />
+          <path d="m8 8-4 4 4 4" />
+          <path d="M12 4h6a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6" />
+        </svg>
+      </a>
+
       {onRefresh ? (
         <button
           type="button"

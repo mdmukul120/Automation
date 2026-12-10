@@ -49,5 +49,9 @@ cd sportz-live
 npm install && npm run dev     # http://localhost:3100
 ```
 
-API: `/api/matches` (JSON), `/api/matches/<slug>`, `/api/playlist.m3u` (VLC / TV export), `/api/img` (logo proxy
-with initials fallback). Full documentation: [`sportz-live/README.md`](sportz-live/README.md).
+Password-protected (default `017166@AB`, override with `PAGE_PASSWORD`). Every stream is replayed through a
+signed proxy that restores the upstream user-agent/referer and strips CORS/mixed-content problems, so HLS, DASH
+(ClearKey) and plain files all play in the page.
+
+API: `/api/matches` (JSON), `/api/matches/<slug>`, `/api/playlist` (VLC / TV export, `?pw=`), `/api/img` (logo
+proxy with initials fallback), `/api/stream/<token>` (signed stream proxy), `/api/auth` (login/logout). Full documentation: [`sportz-live/README.md`](sportz-live/README.md).

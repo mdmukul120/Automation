@@ -1,4 +1,6 @@
+import { cookies } from 'next/headers';
 import { loadMatches } from '@/lib/feeds.mjs';
+import { AUTH_COOKIE, checkPassword, verifyToken } from '@/lib/auth.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,6 +15,16 @@ export const dynamic = 'force-dynamic';
 export async function GET(request) {
   try {
   const { searchParams } = new URL(request.url);
+  const pw = searchParams.get('pw');
+  const cookieStore = await cookies();
+  const authed = verifyToken(cookieStore.get(AUTH_COOKIE)?.value) || (pw ? checkPassword(pw) : false);
+  if (!authed) {
+    return new Response('#EXTM3U\n# Unauthorized — add ?pw=<password> or log in on the page first\n', {
+      status: 401,
+      headers: { 'content-type': 'audio/x-mpegurl; charset=utf-8', 'cache-control': 'no-store' },
+    });
+  }
+
   const status = searchParams.get('status');
   const sport = searchParams.get('sport');
   const asJson = searchParams.get('format') === 'json';

@@ -10,6 +10,30 @@ npm run dev      # http://localhost:3100
 npm run build
 ```
 
+## Access
+
+The whole app is behind a password gate (`proxy.js`): pages, JSON APIs and the stream proxy all need the
+signed `sl_auth` cookie. Login screen: `/login`, logout: `/api/auth?logout=1`.
+
+- Password: `PAGE_PASSWORD` env var (default `017166@AB`)
+- Cookie signing: `AUTH_SECRET` env var (defaults to the password)
+- Playlist for VLC / Smart TV (no cookie): `/api/playlist?pw=<password>`
+
+## Playback: everything plays
+
+Every server URL is wrapped by the signed proxy (`/api/stream/<token>`), which fixes the three reasons a
+stream usually refuses to play in a browser:
+
+1. **referer / user-agent guards** — the origin's required `referer` + `user-agent` are stored inside the
+   signed token and replayed on every request (including segments and AES keys).
+2. **CORS** — playlists, DASH manifests, segments and keys are served from our own origin.
+3. **mixed content** — `http://` streams are proxied over `https://`.
+
+HLS playlists are rewritten line by line (`#EXT-X-KEY URI=`, variants, segments), DASH manifests get a
+proxied `<BaseURL>`, ClearKey `kid:key` is passed to dash.js, plain `.mp4/.webm` streams through with Range
+support. A `প্রক্সি ON/OFF` switch falls back to the raw URL, and Widevine/PlayReady servers are labelled as
+external-player-only instead of failing silently.
+
 ## Data sources (all read server-side, merged + de-duplicated)
 
 | Key | Endpoint | What it adds |
@@ -44,6 +68,8 @@ Override the endpoints with `SPORTS_JSON_URL` / `MATCHES_API_URL` if they move.
 | `/api/matches/<slug>` | one match with every server |
 | `/api/playlist` | M3U export with `#EXTVLCOPT` UA/referer + `#KODIPROP` ClearKey (`?status=live`) |
 | `/api/img?url=&label=` | logo proxy + initials fallback |
+| `/api/stream/<token>` | signed stream proxy (HLS rewrite, DASH BaseURL, binary passthrough) |
+| `/api/auth` | `POST` password login, `GET ?logout=1` logout |
 
 ## Refresh snapshot
 

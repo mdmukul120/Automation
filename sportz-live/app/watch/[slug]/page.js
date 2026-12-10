@@ -6,6 +6,7 @@ import SiteFooter from '@/components/SiteFooter';
 import MatchCard from '@/components/MatchCard';
 import { getMatch, loadMatches, toCard } from '@/lib/feeds.mjs';
 import { formatKickoff } from '@/lib/time.mjs';
+import { proxify } from '@/lib/streams.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -93,7 +94,15 @@ export default async function WatchPage({ params }) {
 
         <div className="watch">
           <div>
-            <Player match={match} />
+            <Player
+          match={{
+            ...match,
+            servers: match.servers.map((server) => ({
+              ...server,
+              proxyUrl: proxify(server.url, { ua: server.userAgent, ref: server.referer }),
+            })),
+          }}
+        />
 
             <div className="side-card" style={{ marginTop: 16 }}>
               <div className="panel-title">ম্যাচ তথ্য</div>

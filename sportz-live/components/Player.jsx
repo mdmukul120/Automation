@@ -13,6 +13,7 @@ function pickType(server) {
   const clean = String(server.url || '').split('?')[0].toLowerCase();
   if (server.type === 'dash' || clean.endsWith('.mpd')) return 'dash';
   if (server.type === 'hls' || clean.endsWith('.m3u8')) return 'hls';
+  if (clean.endsWith('.mp4') || clean.endsWith('.webm')) return 'file';
   return server.type || 'auto';
 }
 
@@ -25,11 +26,17 @@ export default function Player({ match }) {
   const [status, setStatus] = useState(servers.length ? 'loading' : 'empty');
   const [message, setMessage] = useState('');
   const [copied, setCopied] = useState('');
+  const [useProxy, setUseProxy] = useState(true);
+  const [proxyFailed, setProxyFailed] = useState(false);
 
   const videoRef = useRef(null);
   const hlsRef = useRef(null);
   const dashRef = useRef(null);
   const server = servers[index];
+  const type = pickType(server);
+  const blockedByDrm = server?.drm === 'widevine' || server?.drm === 'playready';
+
+  const playbackUrl = useProxy && server?.proxyUrl ? server.proxyUrl : server?.url || '';
 
   const teardown = useCallback(() => {
     if (hlsRef.current) {
@@ -62,6 +69,12 @@ export default function Player({ match }) {
       return undefined;
     }
 
+    if (blockedByDrm) {
+      setStatus('error');
+      setMessage('এই সার্ভারটি Widevine/PlayReady DRM দিয়ে সুরক্ষিত — ব্রাউজারে চলবে না। নিচের M3U লিংকটি VLC/OTT অ্যাপে দিন।');
+      return undefined;
+    }
+
     let cancelled = false;
     setLevels([]);
     setLevel(-1);
@@ -72,10 +85,15 @@ export default function Player({ match }) {
     const video = videoRef.current;
     if (!video) return undefined;
 
-    const type = pickType(server);
-
     const fail = (reason) => {
       if (cancelled) return;
+      // first failure while proxying -> retry the raw URL once
+      if (useProxy && server.url) {
+        setProxyFailed(true);
+        setUseProxy(false);
+        setMessage('প্রক্সি দিয়ে চালু হলো না — সরাসরি লিংক দিয়ে আবার চেষ্টা করছি।');
+        return;
+      }
       setStatus('error');
       setMessage(reason || 'স্ট্রিমটি এখনো সাড়া দিচ্ছে না। অন্য সার্ভার চেষ্টা করুন।');
     };
@@ -83,8 +101,8 @@ export default function Player({ match }) {
     (async () => {
       try {
         if (type === 'hls') {
-          if (video.canPlayType('application/vnd.apple.mpegurl')) {
-            video.src = server.url;
+          if (video.canPlayType('application/vnd.apple.mpegurl') && !useProxy) {
+            video.src = playbackUrl;
             await video.play().catch(() => {});
             if (!cancelled) setStatus('ready');
             return;
@@ -93,10 +111,23 @@ export default function Player({ match }) {
           const Hls = mod.default || mod;
           if (cancelled) return;
           if (!Hls.isSupported()) {
+            if (video.canPlayType('application/vnd.apple.mpegurl')) {
+              video.src = playbackUrl;
+              if (!cancelled) setStatus('ready');
+              return;
+            }
             fail('এই ব্রাউজারে HLS সাপোর্ট নেই।');
             return;
           }
-          const hls = new Hls({ enableWorker: true, lowLatencyMode: true, backBufferLength: 90 });
+          const hls = new Hls({
+            enableWorker: true,
+            lowLatencyMode: true,
+            backBufferLength: 90,
+            manifestLoadingRetryDelay: 500,
+            manifestLoadingMaxRetry: 2,
+            levelLoadingMaxRetry: 2,
+            fragLoadingMaxRetry: 3,
+          });
           hlsRef.current = hls;
           hls.on(Hls.Events.MANIFEST_PARSED, (_event, data) => {
             if (cancelled) return;
@@ -107,7 +138,7 @@ export default function Player({ match }) {
           hls.on(Hls.Events.ERROR, (_event, data) => {
             if (data?.fatal) fail(`${data.details || 'HLS error'} — সার্ভারটি referer/geo ব্লক করতে পারে।`);
           });
-          hls.loadSource(server.url);
+          hls.loadSource(playbackUrl);
           hls.attachMedia(video);
           return;
         }
@@ -130,12 +161,12 @@ export default function Player({ match }) {
             });
           }
           player.on('error', (event) => fail(event?.error?.message || 'DASH স্ট্রিম লোড হয়নি।'));
-          player.initialize(video, server.url, true);
+          player.initialize(video, playbackUrl, true);
           setStatus('ready');
           return;
         }
 
-        video.src = server.url;
+        video.src = playbackUrl;
         video.addEventListener('loadeddata', () => setStatus('ready'), { once: true });
         video.addEventListener('error', () => fail('স্ট্রিম লোড হয়নি।'), { once: true });
         await video.play().catch(() => {});
@@ -148,7 +179,7 @@ export default function Player({ match }) {
       cancelled = true;
       teardown();
     };
-  }, [server?.url, server?.key, server?.kid, teardown, server]);
+  }, [playbackUrl, server, type, useProxy, blockedByDrm, teardown]);
 
   const onQualityChange = (value) => {
     const target = Number(value);
@@ -190,14 +221,13 @@ export default function Player({ match }) {
 
   return (
     <div className="player-shell">
-      <div className="player-stage" style={{ objectFit: aspect }}>
+      <div className="player-stage">
         <video
           ref={videoRef}
           className={aspect === 'cover' ? 'cover' : aspect === 'stretch' ? 'stretch' : ''}
           controls
           playsInline
           autoPlay
-          poster=""
         />
 
         {status !== 'ready' ? (
@@ -245,6 +275,18 @@ export default function Player({ match }) {
           </select>
         ) : null}
 
+        <button
+          type="button"
+          className={`pbtn${useProxy ? ' on' : ''}`}
+          onClick={() => {
+            setProxyFailed(false);
+            setUseProxy((v) => !v);
+          }}
+          title="প্রক্সি বন্ধ করলে সার্ভারের আসল লিংক ব্যবহার হবে"
+        >
+          {useProxy ? '🛡 প্রক্সি ON' : '⚡ প্রক্সি OFF'}
+        </button>
+
         <button type="button" className="pbtn" onClick={togglePip}>
           ⧉ PiP
         </button>
@@ -254,18 +296,24 @@ export default function Player({ match }) {
         <button type="button" className="pbtn" onClick={() => copy(window.location.href, 'link')}>
           {copied === 'link' ? '✓ কপি হয়েছে' : '🔗 শেয়ার'}
         </button>
-        <span className="grow" style={{ flex: 1 }} />
-        {server ? <span className="tag">{pickType(server).toUpperCase()}</span> : null}
+        <span style={{ flex: 1 }} />
+        {server ? <span className="tag">{type.toUpperCase()}</span> : null}
         {server?.drm === 'clearkey' ? <span className="tag drm">CLEARKEY</span> : null}
+        {blockedByDrm ? <span className="tag drm">DRM</span> : null}
       </div>
+
+      {proxyFailed ? (
+        <div className="notice" style={{ margin: '0 0 0', borderRadius: 0, borderLeft: 'none', borderRight: 'none' }}>
+          <span aria-hidden>⚠️</span>
+          <span>প্রক্সি কাজ করেনি, এখন সরাসরি লিংক দিয়ে চলছে (CORS/referer ব্লক হলে আবার প্রক্সি চালু করুন)।</span>
+        </div>
+      ) : null}
 
       {servers.length > 0 ? (
         <div className="servers-panel" style={{ borderTopLeftRadius: 0, borderTopRightRadius: 0, borderTop: 'none' }}>
           <div className="panel-title">
             <span>সার্ভার ({servers.length})</span>
-            <span style={{ textTransform: 'none', letterSpacing: 0, color: 'var(--muted)' }}>
-              একটি বেছে নিন
-            </span>
+            <span style={{ textTransform: 'none', letterSpacing: 0, color: 'var(--muted)' }}>একটি বেছে নিন</span>
           </div>
           <div className="server-list">
             {servers.map((item, i) => (
@@ -303,8 +351,8 @@ export default function Player({ match }) {
           <div className="notice" style={{ marginTop: 4 }}>
             <span aria-hidden>💡</span>
             <span>
-              কোনো সার্ভার ব্রাউজারে না চললে <code>/api/playlist</code> লিংকটি VLC / Smart TV-তে দিন — সেখানে
-              user-agent, referer আর clearkey সব সেট করা আছে।
+              সব সার্ভারই নতুন প্রক্সি দিয়ে চলে — upstream-এর user-agent/referer, CORS এবং http→https মিক্সড কনটেন্ট
+              স্বয়ংক্রিয়ভাবে ঠিক করা হয়। ব্রাউজারে না চললে <code>/api/playlist</code> লিংকটি VLC / Smart TV-তে দিন।
             </span>
           </div>
         </div>
