@@ -156,14 +156,16 @@ const { title, streams, data, verified } = await res.json();
         canonical slug.
       </p>
       <p>
-        <code>/api/v1/mlbd/status</code> tests token availability only. A
-        successful token response does not verify lookup or playback.
-        Stream/status responses use <code>Cache-Control: no-store</code>. The
-        default authentication contract is GET token retrieval (POST fallback
-        only for HTTP 405), common JSON token fields, then an Authorization:
-        Bearer header. These defaults must be checked against the actual
-        provider contract; a supplied token URL alone does not prove its method,
-        request requirements or authorization header.
+        <code>/api/v1/mlbd/status</code> tests token availability only. It
+        returns HTTP 200 with explicit ok/tokenAvailable booleans, even when the
+        provider is unavailable. A successful token response does not verify
+        lookup or playback. Stream/status responses use{" "}
+        <code>Cache-Control: no-store</code>. The default authentication
+        contract is GET token retrieval (POST fallback only for HTTP 405),
+        common JSON token fields, then an Authorization: Bearer header. These
+        defaults must be checked against the actual provider contract; a
+        supplied token URL alone does not prove its method, request requirements
+        or authorization header.
       </p>
       <h2>Data & availability</h2>
       <ul>

@@ -232,8 +232,11 @@ test("auth failure, lookup 404, malformed JSON and invalid queries have safe str
     async () => new Response("secret issuer error", { status: 403 }),
   );
   let response = await statusGET();
-  assert.equal(response.status, 502);
-  assert.ok(!(await response.text()).includes("secret issuer error"));
+  assert.equal(response.status, 200);
+  const health = await response.json();
+  assert.equal(health.tokenAvailable, false);
+  assert.equal(health.ok, false);
+  assert.ok(!JSON.stringify(health).includes("secret issuer error"));
   clearHamyraTokenCache();
   mocked.mock.mockImplementation(async (url) =>
     url.includes("/auth/token")

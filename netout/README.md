@@ -188,3 +188,7 @@ provider/auth/schema problems (502), rate limits (503 with Retry-After: 60), and
 Errors and stream/auth status responses are not cached publicly. No authentication response body,
 secret or upstream stack trace is included in errors. `/mlbd/status` confirms token acquisition only,
 not title resolution, link availability or complete playback.
+
+Provider health at `/api/v1/mlbd/status` always returns HTTP 200 with explicit `ok` and
+`tokenAvailable` booleans and a sanitized error when unavailable. This keeps provider diagnostics
+readable without exposing a token. Actual streaming failures retain 4xx/5xx HTTP statuses.
