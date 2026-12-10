@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>যোগাযোগ ফর্ম — EmailJS ডেমো</title>
+<style>
+  body { font-family: "Noto Sans Bengali","Nirmala UI","SolaimanLipi",sans-serif;
+         background:#eef1f4; margin:0; padding:24px; color:#16202a; line-height:1.7; }
+  .card { max-width:520px; margin:0 auto; background:#fff; border-radius:14px; padding:22px;
+          box-shadow:0 8px 24px rgba(18,32,44,.12); }
+  h1 { font-size:19px; margin:0 0 4px; }
+  p.hint { font-size:13px; color:#5a6672; margin:0 0 16px; }
+  label { display:block; font-size:13.5px; font-weight:600; margin:12px 0 4px; }
+  input, textarea { width:100%; box-sizing:border-box; padding:10px 12px; font:inherit;
+                    border:1px solid #c9d2da; border-radius:8px; background:#fbfcfd; }
+  button { margin-top:16px; width:100%; padding:12px; font:inherit; font-weight:600;
+           border:0; border-radius:9px; background:#0b4f6c; color:#fff; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:progress; }
+  .status { margin-top:12px; font-size:13.5px; min-height:20px; }
+  .ok { color:#0b7a45; } .err { color:#b3261e; }
+  .setup { margin-top:18px; padding:10px 12px; border-left:3px solid #f0a500; background:#fffaf0;
+           font-size:12.5px; color:#5a4a20; }
+  code { background:#eef1f4; padding:1px 5px; border-radius:4px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>যোগাযোগ / আবেদন ফর্ম</h1>
+  <p class="hint">নিচের ফর্মটি পূরণ করে পাঠালে মেইলটি সোজা অফিসের ইনবক্সে যাবে — কোনো সার্ভার কোড ছাড়াই।</p>
+
+  <form id="f">
+    <label for="name">আপনার নাম</label>
+    <input id="name" name="from_name" required>
+
+    <label for="email">আপনার ইমেইল</label>
+    <input id="email" name="reply_to" type="email" required>
+
+    <label for="msg">বিষয় / বার্তা</label>
+    <textarea id="msg" name="message" rows="4" required></textarea>
+
+    <button type="submit" id="btn">পাঠান</button>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="setup">
+    <strong>চালু করতে ৩টি জিনিস লাগবে</strong> (emailjs.com-এ ফ্রি অ্যাকাউন্ট খুলে পাবেন):<br>
+    1. <code>PUBLIC_KEY</code> — Account → General<br>
+    2. <code>SERVICE_ID</code> — Email Services (যে মেইলবক্স থেকে পাঠাবেন) — নিজের একটি আলাদা
+    মেইলবক্স কানেক্ট করুন, কলেজের অফিসিয়াল মেইল নয়<br>
+    3. <code>TEMPLATE_ID</code> — Email Templates; টেমপ্লেটে ভ্যারিয়েবল রাখুন:
+    <code>{{from_name}}</code>, <code>{{reply_to}}</code>, <code>{{message}}</code><br>
+    তারপর নিচের script-এ তিনটি মান বসান।
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  // ---- ১) এখানে আপনার EmailJS মান বসান ----
+  const PUBLIC_KEY  = "YOUR_PUBLIC_KEY";
+  const SERVICE_ID  = "YOUR_SERVICE_ID";
+  const TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+  // -----------------------------------------
+
+  const form = document.getElementById("f");
+  const btn = document.getElementById("btn");
+  const status = document.getElementById("status");
+  const configured = !PUBLIC_KEY.startsWith("YOUR_") && !SERVICE_ID.startsWith("YOUR_");
+
+  function say(text, cls) {
+    status.textContent = text;
+    status.className = "status " + (cls || "");
+  }
+
+  if (!configured) {
+    say("ডেমো মোড: উপরের তিনটি মান বসালেই ফর্মটি সত্যিকারের মেইল পাঠাবে।", "err");
+  } else {
+    emailjs.init({ publicKey: PUBLIC_KEY });
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!configured) {
+      say("আগে PUBLIC_KEY / SERVICE_ID / TEMPLATE_ID বসান।", "err");
+      return;
+    }
+    btn.disabled = true;
+    say("পাঠানো হচ্ছে…");
+    try {
+      await emailjs.sendForm(SERVICE_ID, TEMPLATE_ID, form);
+      form.reset();
+      say("ধন্যবাদ! আপনার বার্তা পাঠানো হয়েছে।", "ok");
+    } catch (err) {
+      // ভুল হলে কনসোলে বিস্তারিত দেখুন (F12 → Console)
+      console.error("EmailJS error:", err);
+      say("দুঃখিত, পাঠানো যায়নি। আবার চেষ্টা করুন বা ফোনে যোগাযোগ করুন।", "err");
+    } finally {
+      btn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
