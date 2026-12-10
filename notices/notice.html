@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>নোটিশ — নিমতলা কলেজ</title>
+<style>
+  :root {
+    --ink: #16202a;
+    --muted: #5a6672;
+    --line: #c9d2da;
+    --accent: #0b4f6c;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: #eef1f4;
+    color: var(--ink);
+    font-family: "Noto Sans Bengali", "Nirmala UI", "Vrinda", "SolaimanLipi",
+                 "Kalpurush", "Siyam Rupali", "Bangla", sans-serif;
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  /* ---------- A4 sheet ---------- */
+  .sheet {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    padding: 18mm 16mm 14mm;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(18, 32, 44, .16);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ---------- letterhead ---------- */
+  .head { text-align: center; border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+  .logo {
+    width: 74px; height: 74px; margin: 0 auto 6px; border-radius: 50%;
+    border: 2px solid var(--accent); display: grid; place-items: center;
+    color: var(--accent); font-weight: 700; font-size: 22px; letter-spacing: .5px;
+  }
+  .college-bn { font-size: 25px; font-weight: 700; letter-spacing: .3px; margin: 0; }
+  .college-en { font-size: 12.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); margin: 2px 0 0; }
+  .addr { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
+
+  /* ---------- notice title ---------- */
+  .title-wrap { position: relative; text-align: center; margin: 22px 0 6px; }
+  .title-wrap::before,
+  .title-wrap::after {
+    content: ""; position: absolute; top: 50%; width: 26%; height: 1px; background: var(--line);
+  }
+  .title-wrap::before { left: 0; }
+  .title-wrap::after { right: 0; }
+  .notice-title {
+    display: inline-block; padding: 0 16px; background: #fff;
+    font-size: 19px; font-weight: 700; letter-spacing: 6px; color: var(--accent);
+  }
+
+  /* ---------- meta ---------- */
+  .meta {
+    display: flex; justify-content: space-between; font-size: 13px; color: var(--muted);
+    margin: 10px 0 18px; padding-bottom: 8px; border-bottom: 1px dashed var(--line);
+  }
+
+  /* ---------- body ---------- */
+  .subject {
+    font-weight: 700; font-size: 16.5px; margin: 0 0 4px; text-align: center;
+  }
+  .body p { margin: 10px 0; text-align: justify; text-justify: inter-word; }
+  .body ol, .body ul { margin: 8px 0 8px 0; padding-left: 26px; }
+  .body li { margin: 5px 0; }
+  .body strong { font-weight: 700; }
+  .note-box {
+    margin: 14px 0; padding: 10px 14px; border-left: 3px solid var(--accent);
+    background: #f6f9fb; font-size: 15px;
+  }
+
+  /* ---------- signature ---------- */
+  .sign {
+    margin-top: auto; padding-top: 34px; text-align: right; font-size: 14px; line-height: 1.7;
+  }
+  .sign .line { width: 190px; border-top: 1px solid var(--ink); margin: 0 0 6px auto; }
+  .sign .who { font-weight: 700; }
+
+  /* ---------- footer ---------- */
+  .foot {
+    margin-top: 18px; padding-top: 8px; border-top: 1px solid var(--line);
+    font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 10px;
+  }
+
+  /* ---------- screen only toolbar ---------- */
+  .toolbar {
+    max-width: 210mm; margin: 18px auto -8px; display: flex; gap: 10px;
+    align-items: center; justify-content: flex-end; flex-wrap: wrap;
+  }
+  .toolbar p { margin: 0 auto 0 0; font-size: 13px; color: #4a5763; }
+  .toolbar button {
+    font: inherit; font-size: 13px; padding: 8px 14px; border-radius: 8px; cursor: pointer;
+    border: 1px solid #b9c4ce; background: #fff; color: #1d2a35;
+  }
+  .toolbar button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  /* ---------- print ---------- */
+  @page { size: A4; margin: 0; }
+  @media print {
+    body { background: #fff; font-size: 15px; }
+    .toolbar { display: none !important; }
+    .sheet {
+      width: auto; min-height: auto; margin: 0; padding: 16mm 15mm 12mm;
+      box-shadow: none; page-break-inside: avoid;
+    }
+    .body { page-break-inside: auto; }
+    .sign { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar no-print">
+  <p>এখানে লেখা সম্পাদনা করুন → <strong>Print / Save as PDF</strong> দিয়ে A4 PDF বানান</p>
+  <button class="primary" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<div class="sheet">
+
+  <header class="head">
+    <div class="logo">NC</div>
+    <h1 class="college-bn">নিমতলা কলেজ</h1>
+    <p class="college-en">Nimtala College</p>
+    <p class="addr">নিমতলা, [উপজেলা], [জেলা] — [পোস্ট কোড] · ফোন: [ফোন নম্বর] · ইমেইল: nimtalacollege@gmail.com</p>
+  </header>
+
+  <div class="title-wrap"><span class="notice-title">নোটিশ</span></div>
+
+  <div class="meta">
+    <span>সূত্র নং: নিক/নোটিশ/২০২৬/১৭</span>
+    <span>তারিখ: ১০ ডিসেম্বর ২০২৬</span>
+  </div>
+
+  <div class="body">
+
+    <p class="subject">বিষয়: ২০২৬–২০২৭ শিক্ষাবর্ষে একাদশ শ্রেণিতে ভর্তি সংক্রান্ত বিজ্ঞপ্তি</p>
+
+    <p>
+      এতদ্বারা সংশ্লিষ্ট সকলের অবগতির জন্য জানানো যাচ্ছে যে, ২০২৬–২০২৭ শিক্ষাবর্ষে একাদশ শ্রেণিতে
+      ভর্তির অনলাইন আবেদন গ্রহণ শুরু হয়েছে। আগ্রহী শিক্ষার্থীরা নির্ধারিত সময়ের মধ্যে অনলাইনে
+      আবেদন সম্পন্ন করে প্রয়োজনীয় কাগজপত্রসহ প্রতিষ্ঠানে উপস্থিত হওয়ার জন্য অনুরোধ করা হলো।
+    </p>
+
+    <p><strong>আবেদনের সময়সীমা ও শর্তাবলি:</strong></p>
+    <ol>
+      <li>অনলাইন আবেদন শুরু: <strong>১৫ ডিসেম্বর ২০২৬</strong> এবং শেষ: <strong>৩১ ডিসেম্বর ২০২৬</strong> (রাত ১১:৫৯ পর্যন্ত)।</li>
+      <li>এসএসসি/সমমান পরীক্ষার ফলাফলের ভিত্তিতে মেধাক্রম অনুযায়ী নির্বাচন করা হবে।</li>
+      <li>আবেদন ফি <strong>[৫০০] টাকা</strong>, অনলাইনে (বিকাশ/নগদ/রকেট) পরিশোধযোগ্য।</li>
+      <li>বিজ্ঞান, ব্যবসায় শিক্ষা ও মানবিক — প্রতিটি শাখায় আসন সংখ্যা যথাক্রমে [২০০], [২০০] ও [১৫০]।</li>
+    </ol>
+
+    <p><strong>প্রয়োজনীয় কাগজপত্র (নির্বাচিতদের জন্য):</strong></p>
+    <ul>
+      <li>এসএসসি/সমমান পরীক্ষার মার্কশিট ও প্রশংসাপত্রের সত্যায়িত ফটোকপি</li>
+      <li>আবেদনের কপি ও ফি প্রদানের ট্রানজেকশন আইডি</li>
+      <li>জন্মনিবন্ধন সনদের ফটোকপি ও ০২ (দুই) কপি পাসপোর্ট সাইজের ছবি</li>
+      <li>অভিভাবকের জাতীয় পরিচয়পত্রের ফটোকপি</li>
+    </ul>
+
+    <div class="note-box">
+      <strong>বিশেষ দ্রষ্টব্য:</strong> কোনো শিক্ষার্থী একাধিকবার আবেদন করলে সর্বশেষ আবেদনটি বিবেচনা করা হবে
+      এবং অসম্পূর্ণ আবেদন বাতিল বলে গণ্য হবে। ভর্তি সংক্রান্ত যেকোনো তথ্যের জন্য প্রতিষ্ঠানের অফিসে
+      (শনি–বৃহস্পতি, সকাল ১০টা – বিকেল ০৪টা) যোগাযোগ করুন।
+    </div>
+
+    <p>
+      বিস্তারিত তথ্য প্রতিষ্ঠানের ওয়েবসাইট <strong>nimtalacollege.edu.bd</strong>-এ এবং অফিসিয়াল
+      নোটিশ বোর্ডে পাওয়া যাবে। নির্ধারিত সময়ের পর কোনো আবেদন গ্রহণ করা হবে না।
+    </p>
+
+  </div>
+
+  <div class="sign">
+    <div class="line"></div>
+    <div class="who">[নাম]</div>
+    <div>অধ্যক্ষ, নিমতলা কলেজ</div>
+  </div>
+
+  <footer class="foot">
+    <span>নিমতলা কলেজ · নোটিশ নং ১৭/২০২৬</span>
+    <span>ওয়েবসাইট: nimtalacollege.edu.bd</span>
+  </footer>
+
+</div>
+
+</body>
+</html>

@@ -54,3 +54,16 @@ Credentials come **only** from environment variables — the runner never guesse
 and masks them in all output. Sample run: [`qa/report.demo.md`](qa/report.demo.md).
 
 Full documentation (বাংলায়): [`qa/README.md`](qa/README.md).
+
+## 5. Notices — print-ready notice builder → `notices/`
+A4 letterhead notice in Bengali (ref no, date, subject, bullet lists, signature) as one HTML file you can
+edit and print to PDF, plus a plain-text version for pasting into any CMS notice editor.
+
+```bash
+# open in a browser, edit the [bracketed] fields, then Print → Save as PDF
+xdg-open notices/notice.html     # macOS: open notices/notice.html
+```
+
+Screen preview: <http://localhost:8090/notice.html> after `cd notices && python3 -m http.server 8090`.
+
+Guide (বাংলায়): [`notices/README.md`](notices/README.md).
