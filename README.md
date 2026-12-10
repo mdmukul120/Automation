@@ -38,3 +38,16 @@ npm install && npm run dev     # http://localhost:3000
 Live: <https://expose-hub-live.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
 
 Full documentation: [`expose-hub/README.md`](expose-hub/README.md).
+
+## 4. Sportz Live — ad-free match hub → `sportz-live/`
+Next.js app that rebuilds the `sportz` page with **no ads, no pop-ups, no unlock timers**. It reads both public
+JSON feeds (`Sports_data.json` + the admin worker `/api/matches`), merges and de-duplicates them, keeps every
+server's `userAgent` / `referer` / ClearKey `kid:key`, and renders server-side (SEO + fast first paint).
+
+```bash
+cd sportz-live
+npm install && npm run dev     # http://localhost:3100
+```
+
+API: `/api/matches` (JSON), `/api/matches/<slug>`, `/api/playlist.m3u` (VLC / TV export), `/api/img` (logo proxy
+with initials fallback). Full documentation: [`sportz-live/README.md`](sportz-live/README.md).

@@ -1,0 +1,19 @@
+{
+  "name": "sportz-live",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ad-free Sportz Live page: server-rendered match hub built from public sports feeds.",
+  "scripts": {
+    "dev": "next dev -H 0.0.0.0 -p 3100",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3100",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "dashjs": "4.7.4",
+    "hls.js": "1.5.20",
+    "next": "16.5.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
