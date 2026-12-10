@@ -10,8 +10,10 @@
     "crawl": "node scripts/crawl.mjs",
     "crawl:all": "node scripts/crawl.mjs --all",
     "doctor": "node scripts/doctor.mjs",
-    "test": "node test/e2e.mjs && node test/archive-e2e.mjs",
-    "crawl:archive": "SOURCE=archive node scripts/crawl.mjs"
+    "test": "node test/e2e.mjs && node test/archive-e2e.mjs && node test/library-e2e.mjs",
+    "crawl:archive": "SOURCE=archive node scripts/crawl.mjs",
+    "scan": "node scripts/scan-library.mjs",
+    "crawl:library": "SOURCE=library node scripts/crawl.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.45.4",
