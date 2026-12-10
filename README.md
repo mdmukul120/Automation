@@ -38,3 +38,19 @@ npm install && npm run dev     # http://localhost:3000
 Live: <https://expose-hub-live.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
 
 Full documentation: [`expose-hub/README.md`](expose-hub/README.md).
+
+## 4. QA harness — test your own site's admin login → `qa/`
+Black-box smoke + security checks (HTTPS/TLS, security headers, auth guard, session cookie flags, logout,
+user enumeration, error leakage, robots, optional login rate limiting) with a markdown report.
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install requests
+.venv/bin/python qa/mock_site.py --port 8099          # demo app, offline
+QA_USERNAME='qa@example.com' QA_PASSWORD='Test1234!' \
+  .venv/bin/python qa/qa_runner.py --config qa/config.example.json --report qa/report.md
+```
+
+Credentials come **only** from environment variables — the runner never guesses, scrapes or brute-forces them,
+and masks them in all output. Sample run: [`qa/report.demo.md`](qa/report.demo.md).
+
+Full documentation (বাংলায়): [`qa/README.md`](qa/README.md).

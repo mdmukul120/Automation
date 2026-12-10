@@ -1,0 +1,15 @@
+{
+  "_note": "Copy to config.local.json and point it at a site you own. Credentials are NOT stored here — export QA_USERNAME / QA_PASSWORD instead.",
+  "base_url": "http://127.0.0.1:8099",
+  "login_path": "/admin/login",
+  "protected_path": "/admin",
+  "logout_path": "/admin/logout",
+  "success_marker": "Dashboard",
+  "username_env": "QA_USERNAME",
+  "password_env": "QA_PASSWORD",
+  "rate_limit_attempts": 5,
+  "login_form": {
+    "username_field": "",
+    "password_field": ""
+  }
+}

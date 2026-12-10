@@ -1,0 +1,13 @@
+# local QA runs
+.venv/
+__pycache__/
+*.pyc
+qa/report.md
+qa/config.local.json
+
+# credentials never belong in git
+.env
+.env.*
+!.env.example
+!.env.qa.example
+node_modules/

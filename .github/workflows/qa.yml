@@ -1,0 +1,67 @@
+name: QA run
+
+# Owner-authorised smoke/security QA against your own site.
+# Add QA_USERNAME + QA_PASSWORD (a throw-away test admin) as repository secrets;
+# without them the job skips instead of failing.
+
+on:
+  workflow_dispatch:
+    inputs:
+      config:
+        description: "Config file to use"
+        required: true
+        default: "qa/config.nimtalacollege.json"
+      rate_limit:
+        description: "Probe login throttling with bogus accounts"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check secrets
+        id: gate
+        env:
+          USER_OK: ${{ secrets.QA_USERNAME != '' }}
+          PASS_OK: ${{ secrets.QA_PASSWORD != '' }}
+        run: |
+          if [ "$USER_OK" = "true" ] && [ "$PASS_OK" = "true" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "QA_USERNAME / QA_PASSWORD secrets are not set — skipping."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.x"
+
+      - name: Install dependencies
+        if: steps.gate.outputs.run == 'true'
+        run: python -m pip install --quiet requests
+
+      - name: Run QA
+        if: steps.gate.outputs.run == 'true'
+        env:
+          QA_USERNAME: ${{ secrets.QA_USERNAME }}
+          QA_PASSWORD: ${{ secrets.QA_PASSWORD }}
+        run: |
+          ARGS="--config ${{ inputs.config }} --report qa/report.md"
+          [ "${{ inputs.rate_limit }}" = "true" ] && ARGS="$ARGS --rate-limit"
+          python qa/qa_runner.py $ARGS
+
+      - name: Upload report
+        if: always() && steps.gate.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-report
+          path: qa/report.md
+          if-no-files-found: warn
