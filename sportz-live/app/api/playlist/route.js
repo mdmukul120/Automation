@@ -6,9 +6,9 @@ export const dynamic = 'force-dynamic';
  * M3U export that keeps everything the flat upstream playlist dropped:
  * per-server user-agent, referer and ClearKey DRM (kid:key).
  *
- *   /api/playlist.m3u                    → every match, every server
- *   /api/playlist.m3u?status=live        → only live matches
- *   /api/playlist.m3u?sport=Cricket      → only one sport
+ *   /api/playlist              → every match, every server (also /api/playlist.m3u)
+ *   /api/playlist?status=live  → only live matches
+ *   /api/playlist?sport=Cricket → only one sport
  */
 export async function GET(request) {
   const { searchParams } = new URL(request.url);

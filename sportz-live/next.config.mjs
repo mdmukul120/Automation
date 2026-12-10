@@ -3,6 +3,13 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   images: { unoptimized: true },
+  // pretty playlist URL for VLC / Smart TV users
+  async rewrites() {
+    return [
+      { source: '/sportz.m3u', destination: '/api/playlist' },
+      { source: '/sportz.m3u8', destination: '/api/playlist' },
+    ];
+  },
   async headers() {
     return [
       {

@@ -27,7 +27,7 @@ Override the endpoints with `SPORTS_JSON_URL` / `MATCHES_API_URL` if they move.
    `#EXTVLCOPT:` / `#KODIPROP:`, so 36 of 38 entries ended up with an empty `stream_url`.
    Here servers come from the JSON (`servers[]` / `streams[]`) and are merged per URL.
 2. **Dropped DRM & headers** — `kid`, `key`, `userAgent`, `referer`, `drmType` are kept and used by the
-   player (ClearKey via dash.js) and exported by `/api/playlist.m3u`.
+   player (ClearKey via dash.js) and exported by `/api/playlist`.
 3. **Stale stream URLs** — URLs are merged from both feeds; the richer/newer record wins.
 4. **Blank / broken team logos** — every logo goes through `/api/img`, an allow-listed proxy that
    answers with a generated initials badge instead of a broken image.
@@ -42,7 +42,7 @@ Override the endpoints with `SPORTS_JSON_URL` / `MATCHES_API_URL` if they move.
 | --- | --- |
 | `/api/matches` | merged list (`?full=1` includes servers, `?status=live`, `?sport=Cricket`, `?q=...`) |
 | `/api/matches/<slug>` | one match with every server |
-| `/api/playlist.m3u` | M3U export with `#EXTVLCOPT` UA/referer + `#KODIPROP` ClearKey (`?status=live`) |
+| `/api/playlist` | M3U export with `#EXTVLCOPT` UA/referer + `#KODIPROP` ClearKey (`?status=live`) |
 | `/api/img?url=&label=` | logo proxy + initials fallback |
 
 ## Refresh snapshot

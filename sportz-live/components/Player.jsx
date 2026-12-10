@@ -303,7 +303,7 @@ export default function Player({ match }) {
           <div className="notice" style={{ marginTop: 4 }}>
             <span aria-hidden>💡</span>
             <span>
-              কোনো সার্ভার ব্রাউজারে না চললে <code>/api/playlist.m3u</code> লিংকটি VLC / Smart TV-তে দিন — সেখানে
+              কোনো সার্ভার ব্রাউজারে না চললে <code>/api/playlist</code> লিংকটি VLC / Smart TV-তে দিন — সেখানে
               user-agent, referer আর clearkey সব সেট করা আছে।
             </span>
           </div>

@@ -130,7 +130,7 @@ export default async function WatchPage({ params }) {
                   বানানো — তাই পেজ দ্রুত এবং crawlable।
                 </span>
               </div>
-              <a className="pbtn" href="/api/playlist.m3u" style={{ justifyContent: 'center' }}>
+              <a className="pbtn" href="/api/playlist" style={{ justifyContent: 'center' }}>
                 ⬇ M3U প্লেলিস্ট (VLC / TV)
               </a>
               <a className="pbtn" href={`/api/matches/${match.slug}`} style={{ justifyContent: 'center' }}>
