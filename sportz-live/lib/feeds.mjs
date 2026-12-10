@@ -47,6 +47,9 @@ const SPORT_META = {
   'horse racing': { emoji: '🏇', label: 'Horse Racing' },
   wwe: { emoji: '🏆', label: 'WWE' },
   kabaddi: { emoji: '🤼', label: 'Kabaddi' },
+  handball: { emoji: '🤾', label: 'Handball' },
+  'american football': { emoji: '🏈', label: 'American Football' },
+  esports: { emoji: '🎮', label: 'Esports' },
   badminton: { emoji: '🏸', label: 'Badminton' },
   hockey: { emoji: '🏑', label: 'Hockey' },
   volleyball: { emoji: '🏐', label: 'Volleyball' },
@@ -212,6 +215,44 @@ export function fromAdminApi(payload) {
   });
 }
 
+const SPORT_KEYWORDS = [
+  ['Golf', /\bgolf\b/i],
+  ['Tennis', /\btennis\b|\batp\b|\bwta\b/i],
+  ['Snooker', /\bsnooker\b|\bpool\b/i],
+  ['Cricket', /\bcricket\b|\bt20\b|\bodi\b|\btest match\b|\bwicket/i],
+  ['Football', /\bfootball\b|\bsoccer\b|\bvs\b.*\bfc\b/i],
+  ['Basketball', /\bbasketball\b|\bnba\b|\beuroleague\b/i],
+  ['American Football', /\bnfl\b|\bamerican football\b/i],
+  ['Hockey', /\bnhl\b|\bhockey\b/i],
+  ['Boxing', /\bboxing\b|\bufc\b|\bwwe\b|\bwrestling\b/i],
+  ['Racing', /\bracing\b|\bformula\b|\bf1\b|\bmotogp\b/i],
+  ['Darts', /\bdarts\b/i],
+  ['Badminton', /\bbadminton\b/i],
+  ['Volleyball', /\bvolleyball\b/i],
+  ['Rugby', /\brugby\b/i],
+  ['Kabaddi', /\bkabaddi\b/i],
+  ['Cycling', /\bcycling\b|\btour de\b/i],
+];
+
+function isGenericSport(sport) {
+  return !sport || /^(other|others|misc|sports?)$/i.test(String(sport).trim());
+}
+
+function preferSport(base, extra) {
+  if (isGenericSport(base) && !isGenericSport(extra)) return extra;
+  return base || extra;
+}
+
+/** Some upstream rows are filed under "Other"; recover the sport from the text. */
+export function inferSport(sport, ...texts) {
+  if (!isGenericSport(sport)) return titleCase(sport);
+  const haystack = texts.filter(Boolean).join(' · ');
+  for (const [name, pattern] of SPORT_KEYWORDS) {
+    if (pattern.test(haystack)) return name;
+  }
+  return titleCase(sport || 'Other');
+}
+
 /* ------------------------------------------------------------------- merge */
 
 function mergeMatch(base, extra) {
@@ -219,7 +260,7 @@ function mergeMatch(base, extra) {
   const merged = {
     ...base,
     title: winner(base.title, extra.title),
-    sport: winner(base.sport, extra.sport),
+    sport: preferSport(base.sport, extra.sport),
     league: winner(base.league, extra.league),
     team1: {
       name: winner(base.team1?.name, extra.team1?.name),
@@ -306,10 +347,12 @@ function sortMatches(matches) {
 }
 
 export function decorate(match) {
-  const meta = sportMeta(match.sport);
+  const sport = inferSport(match.sport, match.league, match.title);
+  const meta = sportMeta(sport);
   const status = match.isLive ? 'live' : match.isFinished ? 'finished' : 'upcoming';
   return {
     ...match,
+    sport,
     status,
     emoji: meta.emoji,
     sportLabel: meta.label,
