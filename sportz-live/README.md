@@ -18,6 +18,8 @@ signed `sl_auth` cookie. Login screen: `/login`, logout: `/api/auth?logout=1`.
 - Password: `PAGE_PASSWORD` env var (default `017166@AB`)
 - Cookie signing: `AUTH_SECRET` env var (defaults to the password)
 - Playlist for VLC / Smart TV (no cookie): `/api/playlist?pw=<password>`
+- Gated responses are sent with `cache-control: private, no-store`, so a page or JSON body cached while
+  logged in can never be replayed to somebody who has not entered the password.
 
 ## Playback: everything plays
 
