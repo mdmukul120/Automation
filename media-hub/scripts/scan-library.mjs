@@ -252,9 +252,15 @@ async function main() {
     const totalBytes = group.videos.reduce((n, v) => n + (v.size || 0), 0);
     const epInfo = group.ep ? { season: group.ep.season, episode: group.ep.episode } : extractEpisodeInfo(names.join(' '));
 
+    // series: one card per episode, labelled the way such catalogues do
+    const displayTitle =
+      group.ep && group.ep.season != null && group.ep.episode != null
+        ? `${group.title} S${String(group.ep.season).padStart(2, '0')}E${String(group.ep.episode).padStart(2, '0')}`
+        : group.title;
+
     const entry = {
       section: sectionSlug,
-      title: group.title,
+      title: displayTitle,
       year: yearFromFilename(names.join(' ')),
       quality: [...quality],
       languages: extractLanguages(allText),

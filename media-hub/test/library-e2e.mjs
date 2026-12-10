@@ -101,7 +101,8 @@ async function main() {
   check('both subtitles matched', tandob?.subtitles.length === 2, `${tandob?.subtitles.length}`);
 
   const series = manifest.items.find((i) => i.section === 'series');
-  check('series title from folder', series?.title === 'Inspector Nalinikanta', series?.title);
+  check('series title from folder', series?.title.startsWith('Inspector Nalinikanta'), series?.title);
+  check('episode label appended', /S03E0[78]$/.test(series?.title || ''), series?.title);
   check('season/episode parsed', series?.season === 3 && series?.episode === 7, `${series?.season}/${series?.episode}`);
   check('parent folder poster reused', Boolean(series?.poster));
 
