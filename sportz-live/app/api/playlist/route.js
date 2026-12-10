@@ -15,6 +15,7 @@ export async function GET(request) {
   const { searchParams } = new URL(request.url);
   const status = searchParams.get('status');
   const sport = searchParams.get('sport');
+  const asJson = searchParams.get('format') === 'json';
 
   const { matches, updatedAt, sources } = await loadMatches();
   let list = matches;
@@ -46,6 +47,13 @@ export async function GET(request) {
       lines.push(server.url, '');
     }
   }
+
+    if (asJson) {
+      return Response.json(
+        { ok: true, count: lines.length, lines },
+        { headers: { 'cache-control': 'no-store', 'access-control-allow-origin': '*' } }
+      );
+    }
 
     return new Response(lines.join('\n'), {
       headers: {
