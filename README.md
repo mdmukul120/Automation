@@ -38,3 +38,21 @@ npm install && npm run dev     # http://localhost:3000
 Live: <https://expose-hub-live.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
 
 Full documentation: [`expose-hub/README.md`](expose-hub/README.md).
+
+## 4. MyFlixBD catalog → `myflixbd-hub/`
+
+Standalone Node 22 + static web dashboard with section/search/item/link APIs,
+public HTML/JSON media-link extraction, a resumable checkpoint queue, robots.txt
+handling and an isolated GitHub Actions workflow. No deployment was performed.
+The initial snapshot is empty: direct source access is blocked in this sandbox,
+so offline tests are not represented as a successful full-site crawl.
+
+```bash
+cd myflixbd-hub
+npm ci && npm test
+npm run crawl
+npm start
+```
+
+Setup, Vercel configuration and schedule activation caveats:
+[`myflixbd-hub/README.md`](myflixbd-hub/README.md).

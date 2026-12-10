@@ -1,0 +1,48 @@
+name: MyFlixBD catalog sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: myflixbd-catalog-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: myflixbd-hub
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: myflixbd-hub/package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - name: Advance resumable crawl
+        id: crawl
+        env:
+          CRAWL_REQUEST_BUDGET: '150'
+          CRAWL_DELAY_MS: '1200'
+        run: npm run crawl
+      - name: Save checkpoint on this workflow branch
+        if: ${{ always() && steps.crawl.outcome != 'skipped' }}
+        working-directory: .
+        env:
+          CURRENT_BRANCH: ${{ github.ref_name }}
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add myflixbd-hub/data/catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(myflixbd): save catalog and crawl checkpoint [skip ci]'
+            git push origin "HEAD:$CURRENT_BRANCH"
+          fi

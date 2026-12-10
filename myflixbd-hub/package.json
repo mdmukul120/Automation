@@ -1,0 +1,6 @@
+{
+  "name": "myflixbd-hub", "version": "1.0.0", "private": true, "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node server.mjs", "dev": "node server.mjs", "crawl": "node scripts/crawl.mjs", "test": "node --test", "build": "node scripts/build.mjs" },
+  "dependencies": { "cheerio": "1.0.0", "robots-parser": "3.0.1" }
+}

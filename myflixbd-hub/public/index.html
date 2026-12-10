@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>MyFlixBD · Media catalog</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><header><a class="brand" href="/">MYFLIX<span> / CATALOG</span></a><a href="/api/all" target="_blank" rel="noopener">JSON API ↗</a></header>
+<main><div class="eyebrow">MOVIES · SERIES · ONE LIBRARY</div><h1>আপনার সম্পূর্ণ<br><span>মিডিয়া ক্যাটালগ।</span></h1><p class="intro">বিভাগ অনুযায়ী খুঁজুন। প্রকাশ্য স্ট্রিমিং ও ডাউনলোড লিংক দেখুন।</p>
+<div id="status" role="status">ক্যাটালগ লোড হচ্ছে…</div>
+<form id="filters"><label>কনটেন্ট খুঁজুন<input name="q" id="search" type="search" placeholder="মুভি বা সিরিজের নাম…"></label><label>বিভাগ<select id="sections"><option value="">সব বিভাগ</option></select></label><label>ধরন<select id="type"><option value="">সব কনটেন্ট</option><option value="movie">মুভি</option><option value="series">সিরিজ</option></select></label><button>খুঁজুন</button></form>
+<div class="heading"><h2>লাইব্রেরি</h2><span id="count"></span></div><div id="error" role="alert"></div><div id="grid" class="grid"></div>
+<nav class="pagination" aria-label="পেজ"><button id="prev">← আগের</button><span id="page"></span><button id="next">পরের →</button></nav>
+<section class="api"><h2>ডেভেলপার API</h2><p>সব রেসপন্স JSON। <code>?page=1&amp;limit=36</code> দিয়ে পেজিনেশন করুন (সর্বোচ্চ ২০০)।</p><div><a href="/api/all">GET /api/all</a><a href="/api/sections">GET /api/sections</a><a href="/api/links?kind=stream">GET /api/links?kind=stream</a><a href="/api/stats">GET /api/stats</a></div><p><code>/api/section/{slug}</code> · <code>/api/item/{id}</code> · <code>/api/search?q=title</code></p></section>
+<footer>এই অ্যাপ ভিডিও হোস্ট করে না। কেবল অনুমোদিত কনটেন্ট ব্যবহার করুন। উৎসে লিংক বদলে গেলে পরবর্তী সফল সিঙ্ক প্রয়োজন।</footer></main>
+<dialog id="detail"><button id="close" aria-label="বন্ধ করুন">✕</button><div id="detail-body"></div></dialog></body></html>
