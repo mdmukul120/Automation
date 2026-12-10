@@ -70,7 +70,7 @@ export async function GET(request) {
     return new Response(lines.join('\n'), {
       headers: {
         'content-type': 'audio/x-mpegurl; charset=utf-8',
-        'cache-control': 'public, s-maxage=30, stale-while-revalidate=300',
+        'cache-control': 'private, no-store',
         'access-control-allow-origin': '*',
         'content-disposition': 'inline; filename="sportz-live.m3u"',
       },

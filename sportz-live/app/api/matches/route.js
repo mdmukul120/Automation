@@ -41,7 +41,7 @@ export async function GET(request) {
     },
     {
       headers: {
-        'cache-control': 'public, s-maxage=30, stale-while-revalidate=300',
+        'cache-control': 'private, no-store',
         'access-control-allow-origin': '*',
       },
     }

@@ -28,7 +28,11 @@ export function proxy(request) {
 
   const token = request.cookies.get(AUTH_COOKIE)?.value;
   if (verifyToken(token)) {
-    return NextResponse.next();
+    // Private pages must never land in a shared/CDN cache: a cached copy would
+    // be handed out before this gate runs, i.e. to visitors without the password.
+    const response = NextResponse.next();
+    response.headers.set('cache-control', 'private, no-store, max-age=0');
+    return response;
   }
 
   if (pathname.startsWith('/api/')) {
