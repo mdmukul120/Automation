@@ -38,3 +38,19 @@ npm install && npm run dev     # http://localhost:3000
 Live: <https://expose-hub-live.vercel.app> · Database schema: `expose-hub/supabase/schema.sql`
 
 Full documentation: [`expose-hub/README.md`](expose-hub/README.md).
+
+## 4. NetOut — rebuilt cinema website & reusable API → `netout/`
+
+A separate Next.js application based on the supplied NetOut HTML: 13 imported collections,
+search/filtering, movie/series detail views, player-source selection, browser-local profiles,
+My List, and a CORS-enabled JSON API with OpenAPI documentation at `/docs`.
+
+```bash
+cd netout
+npm ci
+npm run dev
+npm test
+npm run build
+```
+
+Setup, source limitations and automatic deployment prerequisites: [`netout/README.md`](netout/README.md).

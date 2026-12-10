@@ -1,0 +1,66 @@
+name: NetOut — test, refresh and deploy
+on:
+  push:
+    branches: ['arena/39995ab4-automation']
+    paths: ['netout/**', '.github/workflows/netout.yml']
+  workflow_dispatch:
+  schedule:
+    # GitHub only runs schedules once this workflow exists on the default branch.
+    - cron: '20 3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: netout-production
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arena/39995ab4-automation
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: netout/package-lock.json
+      - run: npm ci
+        working-directory: netout
+      - name: Refresh all source collections
+        if: github.event_name != 'push'
+        run: npm run sync
+        working-directory: netout
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: npm test && npm run build
+        working-directory: netout
+        env:
+          NEXT_TELEMETRY_DISABLED: '1'
+      - name: Save refreshed snapshot on the application branch
+        if: github.event_name != 'push'
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add netout/data/catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(netout): refresh catalog snapshot'
+            git push origin arena/39995ab4-automation
+          fi
+      - name: Deploy this commit to Vercel
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo '::warning::Auto-deploy is not enabled: add the VERCEL_TOKEN repository secret, or enable Git deployments in the Vercel project. Build and tests completed; deployment skipped.'
+            exit 0
+          fi
+          SHA="$(git rev-parse HEAD)"
+          BODY="$(jq -n --arg sha "$SHA" '{name:"netout-rebuilt",project:"prj_3afGEu9Q89803R1XMpjNIBEw0RvB",target:"production",gitSource:{type:"github",repoId:"1309983536",ref:"arena/39995ab4-automation",sha:$sha}}')"
+          curl --fail-with-body --silent --show-error \
+            'https://api.vercel.com/v13/deployments?teamId=team_74Pup0zPpV3WUcxORyQ7KS6Y' \
+            -H "Authorization: Bearer $VERCEL_TOKEN" -H 'Content-Type: application/json' \
+            --data "$BODY" > /tmp/netout-deploy.json
+          jq -e 'if .error then error(.error.message) else {id,url,readyState} end' /tmp/netout-deploy.json

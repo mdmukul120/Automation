@@ -1,0 +1,1 @@
+{"name":"netout","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"next dev --hostname 0.0.0.0 --port 3000","build":"next build","start":"next start --hostname 0.0.0.0 --port 3000","sync":"node scripts/sync.mjs","test":"node --test test/*.test.mjs"},"dependencies":{"next":"16.5.1","react":"19.3.1","react-dom":"19.3.1","lucide-react":"^0.468.0"}}
