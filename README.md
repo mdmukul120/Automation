@@ -8,15 +8,24 @@ Two independent automations live in this repository.
 ## 2. MediaHub — section wise crawler, API and dashboard → `media-hub/`
 Walks your own site section by section (listing pages → detail pages), extracts posters and classifies every
 download / stream / subtitle / torrent link, then serves it as a per-section API plus a web dashboard, refreshed by
-Vercel cron and GitHub Actions.
+Vercel cron and GitHub Actions (`.github/workflows/media-hub-crawl.yml`, `media-hub-library.yml`).
+
+Three sources: `library` (media files you host), `archive` (public-domain Internet Archive), `html` (a site you own).
 
 ```bash
 cd media-hub
-cp .env.example .env.local   # set SITE_BASE_URL
+cp .env.example .env.local   # SOURCE=archive | library | html
 npm install
 npm run crawl                # crawl everything into ./data
 npm run dev                  # dashboard on http://localhost:3000
-npm test                     # offline end-to-end test
+npm test                     # offline end-to-end tests (html + archive + library)
+```
+
+Own files (download + HLS stream links, section wise):
+
+```bash
+npm run scan -- --root /mnt/media --base-url https://cdn.example.com/media
+SOURCE=library npm run crawl
 ```
 
 API after deploy: `/api/index`, `/api/section/<slug>`, `/api/item/<id>`, `/api/links`, `/api/all`, `/api/search`,

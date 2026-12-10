@@ -1,0 +1,101 @@
+name: MediaHub library refresh
+
+# Keeps the `library` source (your own media files) fresh.
+#
+# The crawler only reads the manifest written by `npm run scan`
+# (LIBRARY_INDEX), so this job never needs access to your storage:
+#
+#   LIBRARY_INDEX      repo path (media-hub/data/library.json) or an https:// URL
+#   LIBRARY_BASE_URL   public prefix for the files (CDN / bucket)
+#   MEDIAHUB_URL + CRAWL_SECRET   → ask the deployed app to refresh itself
+#   SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY → write straight to the database
+#   none of the above → refresh the committed JSON snapshot in media-hub/data
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      section:
+        description: 'Only refresh this section slug (optional)'
+        required: false
+        default: ''
+
+concurrency:
+  group: mediahub-library
+  cancel-in-progress: false
+
+env:
+  SOURCE: library
+  LIBRARY_INDEX: ${{ vars.LIBRARY_INDEX || 'data/library.json' }}
+  LIBRARY_BASE_URL: ${{ vars.LIBRARY_BASE_URL }}
+  MEDIAHUB_URL: ${{ vars.MEDIAHUB_URL }}
+  CRAWL_SECRET: ${{ secrets.CRAWL_SECRET }}
+  SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+  SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: media-hub
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm install --no-audit --no-fund
+
+      # Preferred: the deployment refreshes itself, storage stays in Supabase.
+      - name: Refresh through the deployed API
+        if: ${{ env.MEDIAHUB_URL != '' && env.CRAWL_SECRET != '' }}
+        run: |
+          set -e
+          section="${{ github.event.inputs.section }}"
+          for i in 1 2 3 4; do
+            if [ -n "$section" ]; then
+              body="{\"section\":\"$section\"}"
+            else
+              body='{}'
+            fi
+            echo "→ pass $i"
+            curl -fsS -X POST "$MEDIAHUB_URL/api/crawl" \
+              -H "X-Crawl-Token: $CRAWL_SECRET" \
+              -H 'content-type: application/json' \
+              -d "$body" | head -c 400 || echo ' (pass failed, continuing)'
+            echo
+            sleep 3
+          done
+
+      - name: Crawl here
+        if: ${{ env.MEDIAHUB_URL == '' || env.CRAWL_SECRET == '' }}
+        env:
+          MEDIA_DATA_DIR: ${{ github.workspace }}/media-hub/data
+        run: |
+          if [ ! -f "$LIBRARY_INDEX" ] && [ "${LIBRARY_INDEX#http}" = "$LIBRARY_INDEX" ]; then
+            echo "::warning::LIBRARY_INDEX ($LIBRARY_INDEX) is missing — run 'npm run scan' and commit it, or set the repo variable to a https URL"
+            exit 0
+          fi
+          if [ -n "${{ github.event.inputs.section }}" ]; then
+            node scripts/crawl.mjs --section "${{ github.event.inputs.section }}"
+          else
+            node scripts/crawl.mjs
+          fi
+
+      - name: Commit JSON snapshot (no Supabase / no remote API)
+        if: ${{ (env.MEDIAHUB_URL == '' || env.CRAWL_SECRET == '') && env.SUPABASE_URL == '' }}
+        working-directory: .
+        run: |
+          if git diff --quiet -- media-hub/data; then
+            echo "no changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add media-hub/data
+          git commit -m "chore(mediahub): refresh library snapshot [skip ci]"
+          git push

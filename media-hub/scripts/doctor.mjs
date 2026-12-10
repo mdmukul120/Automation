@@ -3,7 +3,7 @@
 // API can read what the crawler wrote.
 
 import '../lib/env.mjs';
-import { discoverSections, siteBase } from '../lib/crawler.mjs';
+import { getSource } from '../lib/sources/index.mjs';
 import { openStore } from '../lib/storage.mjs';
 import { readIndex } from '../lib/api-data.mjs';
 
@@ -15,9 +15,10 @@ async function main() {
     console.log(`  ✘ ${m}`);
   };
 
-  console.log(`\nsource: ${siteBase()}`);
+  const source = await getSource();
+  console.log(`\nsource: ${source.name} (${source.baseUrl})`);
   try {
-    const sections = await discoverSections();
+    const sections = await source.discoverSections();
     if (sections.length) ok(`${sections.length} section(s) discovered: ${sections.map((s) => s.slug).join(', ')}`);
     else bad('no sections discovered — set CRAWLER_SECTIONS manually');
   } catch (err) {

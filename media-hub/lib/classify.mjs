@@ -85,7 +85,7 @@ export function extractEpisodeInfo(text) {
 
 const LANG_WORDS = [
   ['hindi', 'Hindi'], ['english', 'English'], ['tamil', 'Tamil'], ['telugu', 'Telugu'],
-  ['malayalam', 'Malayalam'], ['kannada', 'Kannada'], ['bengali', 'Bengali'], ['marathi', 'Marathi'],
+  ['malayalam', 'Malayalam'], ['kannada', 'Kannada'], ['bengali', 'Bengali'], ['bangla', 'Bengali'], ['marathi', 'Marathi'],
   ['punjabi', 'Punjabi'], ['urdu', 'Urdu'], ['japanese', 'Japanese'], ['korean', 'Korean'],
   ['chinese', 'Chinese'], ['turkish', 'Turkish'], ['spanish', 'Spanish'], ['french', 'French'],
   ['german', 'German'], ['dual audio', 'Dual Audio'], ['multi audio', 'Multi Audio'],
