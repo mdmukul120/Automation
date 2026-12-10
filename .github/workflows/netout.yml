@@ -1,12 +1,12 @@
 name: NetOut — test, refresh and deploy
 on:
   push:
-    branches: ['arena/39995ab4-automation']
-    paths: ['netout/**', '.github/workflows/netout.yml']
+    branches: ["arena/39995ab4-automation"]
+    paths: ["netout/**", ".github/workflows/netout.yml"]
   workflow_dispatch:
   schedule:
     # GitHub only runs schedules once this workflow exists on the default branch.
-    - cron: '20 3 * * *'
+    - cron: "20 3 * * *"
 permissions:
   contents: write
 concurrency:
@@ -17,12 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           ref: arena/39995ab4-automation
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: '22'
+          node-version: "22"
           cache: npm
           cache-dependency-path: netout/package-lock.json
       - run: npm ci
@@ -36,7 +36,7 @@ jobs:
       - run: npm test && npm run build
         working-directory: netout
         env:
-          NEXT_TELEMETRY_DISABLED: '1'
+          NEXT_TELEMETRY_DISABLED: "1"
       - name: Save refreshed snapshot on the application branch
         if: github.event_name != 'push'
         run: |

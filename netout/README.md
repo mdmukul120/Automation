@@ -24,6 +24,7 @@ npm start
 - Movies, shows, anime, new releases, collection filtering, title search, sorting and pagination.
 - Title details, cast, genres, trailers and episode lists when the metadata provider is available.
 - Multiple third-party player choices, manually selected before any iframe loads.
+- Native MP4/HLS playback (HLS.js where needed) with visible source-error handling.
 - Sandbox-restricted iframes; no original ad scripts, trackers, geo-IP collection, or pop-under code.
 - Per-profile My List and recently watched items in localStorage; five profiles maximum.
 - Shareable `/title/movie/1726` and `/watch/tv/13916` routes.
@@ -72,7 +73,7 @@ Catalogs: `Watchout2025/RPM-Title-Fixer` (12 JSON feeds); latest feed and option
 `Watchout2025/api`. Sources remain third-party dependencies and can change or disappear.
 
 Set optional server-only `TMDB_READ_TOKEN` in Vercel to use the official TMDB API for extended
-metadata. Otherwise the original HTML's `db.hls.lol` metadata provider is used. The local catalog,
+metadata. Otherwise the original HTML's `db.hls.lol` metadata provider and Cinewave fallback are used. The local catalog,
 search, collection browsing, and lists work without either metadata provider.
 
 ## Vercel and GitHub
@@ -124,3 +125,9 @@ CORS, health, sections, home, OpenAPI, and error responses. `npm run build` veri
 Headless browser checks were also run against the production server for search, detail navigation,
 list persistence, profile isolation, opt-in player iframe loading, documentation, mobile overflow,
 and uncaught JavaScript errors. External provider playback is not end-to-end verified.
+
+## Published website
+
+Production: https://netout-rebuilt.vercel.app/
+API documentation: https://netout-rebuilt.vercel.app/docs
+Health: https://netout-rebuilt.vercel.app/api/v1/health
