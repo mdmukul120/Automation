@@ -11,6 +11,7 @@ export const dynamic = 'force-dynamic';
  *   /api/playlist?sport=Cricket → only one sport
  */
 export async function GET(request) {
+  try {
   const { searchParams } = new URL(request.url);
   const status = searchParams.get('status');
   const sport = searchParams.get('sport');
@@ -46,12 +47,18 @@ export async function GET(request) {
     }
   }
 
-  return new Response(lines.join('\n'), {
-    headers: {
-      'content-type': 'audio/x-mpegurl; charset=utf-8',
-      'cache-control': 'public, s-maxage=30, stale-while-revalidate=300',
-      'access-control-allow-origin': '*',
-      'content-disposition': 'inline; filename="sportz-live.m3u"',
-    },
-  });
+    return new Response(lines.join('\n'), {
+      headers: {
+        'content-type': 'audio/x-mpegurl; charset=utf-8',
+        'cache-control': 'public, s-maxage=30, stale-while-revalidate=300',
+        'access-control-allow-origin': '*',
+        'content-disposition': 'inline; filename="sportz-live.m3u"',
+      },
+    });
+  } catch (error) {
+    return Response.json(
+      { ok: false, error: String(error?.message || error), stack: String(error?.stack || '').split('\n').slice(0, 6) },
+      { status: 500 }
+    );
+  }
 }
