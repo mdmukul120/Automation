@@ -2,147 +2,203 @@
     "channels": [
         {
             "id": 1,
-            "title": "Al-Qadsiah Vs Al-Fateh - FOX DEPORTES FHD",
-            "category": "football",
+            "title": "Australia Vs New Zealand - WILLOW AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Al-Qadsiah_Vs_Al-Fateh_-_FOX_DEPORTES_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Al-Qadsiah%20Vs%20Al-Fateh.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 2,
-            "title": "Perth Glory Vs Melbourne City - TNT1UK SPORTS FHD",
-            "category": "football",
+            "title": "Australia Vs New Zealand - TNT SPORTS - AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Perth_Glory_Vs_Melbourne_City_-_TNT1UK_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Perth%20Glory%20Vs%20Melbourne%20City.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TNT_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 3,
-            "title": "Australia Vs New Zealand - WILLOW FHD",
+            "title": "Australia Vs New Zealand - FANCODE AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_FHD.jpg",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_FANCODE_AQ.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 4,
-            "title": "Australia Vs New Zealand - TNT1UK SPORTS FHD",
+            "title": "Australia Vs New Zealand - WILLOW SPORTS AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TNT1UK_SPORTS_FHD.jpg",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_SPORTS_AQ.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 5,
-            "title": "Australia Vs New Zealand - FANCODE FHD",
+            "title": "Australia Vs New Zealand - TAPMAD - AQ",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_FANCODE_FHD.jpg",
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TAPMAD_-_AQ.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 6,
-            "title": "Australia Vs New Zealand - WILLOW ALT",
+            "title": "Australia Vs New Zealand - TEN SPORTS HD",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_ALT.jpg",
+            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TEN_SPORTS_HD.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 7,
-            "title": "Australia Vs New Zealand - EUROSPORT FHD",
+            "title": "Australia Vs New Zealand - PTV SPORTS HD",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_EUROSPORT_FHD.jpg",
+            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_PTV_SPORTS_HD.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
             "id": 8,
-            "title": "Australia Vs New Zealand - LOW QUALITY (USE VPN)",
+            "title": "South Africa Women Vs India Women - WILLOW - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_LOW_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_WILLOW_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
         },
         {
             "id": 9,
-            "title": "Australia Vs New Zealand - TNT2UK SPORTS FHD",
+            "title": "South Africa Women Vs India Women - SKY CRICKET AQ",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TNT2UK_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+            "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_SKY_CRICKET_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
         },
         {
             "id": 10,
-            "title": "Australia Vs New Zealand - FANCODE1 FHD",
+            "title": "South Africa Women Vs India Women - WILLOW S2 - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_FANCODE1_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_WILLOW_S2_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
         },
         {
             "id": 11,
-            "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TSN1 SPORTS FHD",
-            "category": "other",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/TENNIS_EVENTO_Vs_TENNIS_EVENTO_-_TSN1_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
+            "title": "South Africa Women Vs India Women - A SPORTS - AQ",
+            "category": "cricket",
+            "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_A_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
         },
         {
             "id": 12,
-            "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TSN4 SPORTS FHD",
-            "category": "other",
+            "title": "Bangladesh W Vs Sri Lanka W - WILLOW - AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/TENNIS_EVENTO_Vs_TENNIS_EVENTO_-_TSN4_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bangladesh_W_Vs_Sri_Lanka_W_-_WILLOW_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bangladesh%20W%20Vs%20Sri%20Lanka%20W.jpg"
         },
         {
             "id": 13,
-            "title": "South Africa Women Vs India Women - WILLOW FHD",
+            "title": "Bangladesh W Vs Sri Lanka W - SONYLIV ENG - AQ",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
+            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/criclive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797108794~acl=/*~id=24989807340118093951548478403095~hmac=53b3f8619bb54690ab4eb8d011d7ae801ecc1644f77d0e139bf933c2697a4e0d",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bangladesh_W_Vs_Sri_Lanka_W_-_SONYLIV_ENG_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bangladesh%20W%20Vs%20Sri%20Lanka%20W.jpg"
         },
         {
             "id": 14,
-            "title": "South Africa Women Vs India Women - SKY CRICKET FHD",
+            "title": "Bangladesh W Vs Sri Lanka W - STARZPLAY - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_SKY_CRICKET_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bangladesh_W_Vs_Sri_Lanka_W_-_STARZPLAY_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bangladesh%20W%20Vs%20Sri%20Lanka%20W.jpg"
         },
         {
             "id": 15,
-            "title": "South Africa Women Vs India Women - WILLOW ALT",
+            "title": "Bangladesh W Vs Sri Lanka W - WILLOW- ALT",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bangladesh_W_Vs_Sri_Lanka_W_-_WILLOW-_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bangladesh%20W%20Vs%20Sri%20Lanka%20W.jpg"
         },
         {
             "id": 16,
-            "title": "GOLF EVENTO Vs GOLF EVENTO - SKY GOLF FHD",
-            "category": "other",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTO_Vs_GOLF_EVENTO_-_SKY_GOLF_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTO%20Vs%20GOLF%20EVENTO.jpg"
+            "title": "Bangladesh W Vs Sri Lanka W - TEN CRICKET HD",
+            "category": "cricket",
+            "stream_url": "https://app.uckingcrazy1.workers.dev/api/play/Ten%20Cricket.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bangladesh_W_Vs_Sri_Lanka_W_-_TEN_CRICKET_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bangladesh%20W%20Vs%20Sri%20Lanka%20W.jpg"
         },
         {
             "id": 17,
-            "title": "GOLF EVENTO Vs GOLF EVENTO - Golf Channel - HD",
-            "category": "other",
-            "stream_url": "https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTO_Vs_GOLF_EVENTO_-_Golf_Channel_-_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTO%20Vs%20GOLF%20EVENTO.jpg"
+            "title": "Melbourne Renegades Vs Perth Scorchers - WILLOW - AQ",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Melbourne_Renegades_Vs_Perth_Scorchers_-_WILLOW_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20Vs%20Perth%20Scorchers.jpg"
         },
         {
             "id": 18,
-            "title": "GOLF EVENTO Vs GOLF EVENTO - LOW QUALITY (USE VPN)",
-            "category": "other",
+            "title": "Melbourne Renegades Vs Perth Scorchers - SKY CRICKET - AQ",
+            "category": "cricket",
+            "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Melbourne_Renegades_Vs_Perth_Scorchers_-_SKY_CRICKET_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20Vs%20Perth%20Scorchers.jpg"
+        },
+        {
+            "id": 19,
+            "title": "Melbourne Renegades Vs Perth Scorchers - WILLOW S2 - AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTO_Vs_GOLF_EVENTO_-_LOW_QUALITY_(USE_VPN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTO%20Vs%20GOLF%20EVENTO.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Melbourne_Renegades_Vs_Perth_Scorchers_-_WILLOW_S2_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20Vs%20Perth%20Scorchers.jpg"
+        },
+        {
+            "id": 20,
+            "title": "Melbourne Renegades Vs Perth Scorchers - EUROSPORTS - AQ",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Melbourne_Renegades_Vs_Perth_Scorchers_-_EUROSPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20Vs%20Perth%20Scorchers.jpg"
+        },
+        {
+            "id": 21,
+            "title": "Melbourne Renegades Vs Perth Scorchers - TAPMAD - AQ",
+            "category": "cricket",
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Melbourne_Renegades_Vs_Perth_Scorchers_-_TAPMAD_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Melbourne%20Renegades%20Vs%20Perth%20Scorchers.jpg"
+        },
+        {
+            "id": 22,
+            "title": "Eintracht Braunschweig Vs Karlsruher SC - SKY BUNDESLIGA - AQ",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Eintracht_Braunschweig_Vs_Karlsruher_SC_-_SKY_BUNDESLIGA_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Eintracht%20Braunschweig%20Vs%20Karlsruher%20SC.jpg"
+        },
+        {
+            "id": 23,
+            "title": "Hertha BSC Vs Darmstadt 98 - beIN ENGLISH - AQ",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Hertha_BSC_Vs_Darmstadt_98_-_beIN_ENGLISH_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Hertha%20BSC%20Vs%20Darmstadt%2098.jpg"
+        },
+        {
+            "id": 24,
+            "title": "Holstein Kiel Vs Hannover 96 - SKY BUNDESLIGA - AQ",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Holstein_Kiel_Vs_Hannover_96_-_SKY_BUNDESLIGA_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Holstein%20Kiel%20Vs%20Hannover%2096.jpg"
+        },
+        {
+            "id": 25,
+            "title": "Stoke City Vs West Bromwich Albion - beIN SPORTS - AQ",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Stoke_City_Vs_West_Bromwich_Albion_-_beIN_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Stoke%20City%20Vs%20West%20Bromwich%20Albion.jpg"
         }
     ]
 }
