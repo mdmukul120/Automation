@@ -2,422 +2,70 @@
     "channels": [
         {
             "id": 1,
-            "title": "IND vs SL - WILLOW FHD",
+            "title": "AUS vs NZ - WILLOW FHD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_WILLOW_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 2,
-            "title": "IND vs SL - TNT SPORTS FHD",
+            "title": "AUS vs NZ - TNT SPORTS FHD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_TNT_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_TNT_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 3,
-            "title": "IND vs SL - WILLOW ALT",
+            "title": "AUS vs NZ - FANCODE FHD",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_FANCODE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 4,
-            "title": "IND vs SL - SKY SPORT NZ FHD",
+            "title": "AUS vs NZ - WILLOW ALT",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_SKY_SPORT_NZ_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_WILLOW_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 5,
-            "title": "IND vs SL - TAPMAD FHD",
+            "title": "AUS vs NZ - TAPMAD FHD",
             "category": "cricket",
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_TAPMAD_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_TAPMAD_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 6,
-            "title": "IND vs SL - SD SERVER",
+            "title": "AUS vs NZ - PTV SPORTS HD",
             "category": "cricket",
-            "stream_url": "http://193.47.62.59/hls/AAAAqq.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_PTV_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 7,
-            "title": "IND vs SL - HOTSTAR HIN (IND)",
+            "title": "AUS vs NZ - TEN SPORTS HD",
             "category": "cricket",
-            "stream_url": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_HOTSTAR_HIN_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_TEN_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 8,
-            "title": "IND vs SL - HOTSTAR ENG (IND)",
+            "title": "AUS vs NZ - SD SERVER",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_HOTSTAR_ENG_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
+            "stream_url": "http://193.47.62.55/hls/55GGG.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
         },
         {
             "id": 9,
-            "title": "IND vs SL - HOTSTAR TAM (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_HOTSTAR_TAM_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 10,
-            "title": "IND vs SL - HOTSTAR TEL (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_HOTSTAR_TEL_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 11,
-            "title": "IND vs SL - HOTSTAR KAN (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_HOTSTAR_KAN_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 12,
-            "title": "IND vs SL - FANCODE (IND)",
-            "category": "cricket",
-            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_FANCODE_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 13,
-            "title": "IND vs SL - SS HINDI FHD (IND)",
-            "category": "cricket",
-            "stream_url": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_SS_HINDI_FHD_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 14,
-            "title": "IND vs SL - SS TAMIL (IND)",
-            "category": "cricket",
-            "stream_url": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_SS_TAMIL_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 15,
-            "title": "IND vs SL - SS TELUGU (IND)",
-            "category": "cricket",
-            "stream_url": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IND_vs_SL_-_SS_TELUGU_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IND%20vs%20SL.jpg"
-        },
-        {
-            "id": 16,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - WILLOW FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 17,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - WILLOW ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 18,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - SandBrix HD",
-            "category": "cricket",
-            "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/Vi4nR5skHgvqsptZ759070959985.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_SandBrix_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 19,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR HIN (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_HOTSTAR_HIN_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 20,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR ENG (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_HOTSTAR_ENG_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 21,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR TAM (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_HOTSTAR_TAM_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 22,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR TEL (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_HOTSTAR_TEL_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 23,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - HOTSTAR KAN (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_HOTSTAR_KAN_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 24,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - STAR ENGLISH HD",
-            "category": "cricket",
-            "stream_url": "https://spchown.bondsplive.site/852142/logosp.webp",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_STAR_ENGLISH_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 25,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - STAR HINDI HD",
-            "category": "cricket",
-            "stream_url": "https://spchown.bondsplive.site/852143/logosp.webp",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_STAR_HINDI_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 26,
-            "title": "IPL Auction 2027 vs IPL Auction 2027 - WILLOW2 FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_2027_vs_IPL_Auction_2027_-_WILLOW2_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%202027%20vs%20IPL%20Auction%202027.jpg"
-        },
-        {
-            "id": 27,
-            "title": "SA-W vs IND-W - WILLOW FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 28,
-            "title": "SA-W vs IND-W - SKY CRICKET FHD",
-            "category": "cricket",
-            "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_SKY_CRICKET_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 29,
-            "title": "SA-W vs IND-W - WILLOW ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 30,
-            "title": "SA-W vs IND-W - A SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_A_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 31,
-            "title": "SA-W vs IND-W - HOTSTAR (IND)",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_HOTSTAR_(IND).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 32,
-            "title": "SA-W vs IND-W - WILLOW2 HD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_WILLOW2_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 33,
-            "title": "SA-W vs IND-W - WILLOW2 ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_WILLOW2_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 34,
-            "title": "SA-W vs IND-W - SD SERVER",
-            "category": "cricket",
-            "stream_url": "http://193.47.62.59/hls/AAAA.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SA-W_vs_IND-W_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg"
-        },
-        {
-            "id": 35,
-            "title": "THU vs STR - WILLOW FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/THU_vs_STR_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/THU%20vs%20STR.jpg"
-        },
-        {
-            "id": 36,
-            "title": "THU vs STR - FANCODE FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/THU_vs_STR_-_FANCODE_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/THU%20vs%20STR.jpg"
-        },
-        {
-            "id": 37,
-            "title": "THU vs STR - WILLOW ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/THU_vs_STR_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/THU%20vs%20STR.jpg"
-        },
-        {
-            "id": 38,
-            "title": "THU vs STR - SandBrix HD",
-            "category": "cricket",
-            "stream_url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/THU_vs_STR_-_SandBrix_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/THU%20vs%20STR.jpg"
-        },
-        {
-            "id": 39,
-            "title": "THU vs STR - TEN SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/THU_vs_STR_-_TEN_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/THU%20vs%20STR.jpg"
-        },
-        {
-            "id": 40,
-            "title": "THU vs STR - SD SERVER",
-            "category": "cricket",
-            "stream_url": "http://193.47.62.59/hls/AAAAq.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/THU_vs_STR_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/THU%20vs%20STR.jpg"
-        },
-        {
-            "id": 41,
-            "title": "U19 Asia Cup vs U19 Asia Cup - WILLOW FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/U19_Asia_Cup_vs_U19_Asia_Cup_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 42,
-            "title": "U19 Asia Cup vs U19 Asia Cup - STARZPLAY FHD",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/U19_Asia_Cup_vs_U19_Asia_Cup_-_STARZPLAY_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 43,
-            "title": "U19 Asia Cup vs U19 Asia Cup - WILLOW ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/U19_Asia_Cup_vs_U19_Asia_Cup_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 44,
-            "title": "U19 Asia Cup vs U19 Asia Cup - SonyLiv (Asia)",
-            "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/criclive1612/ENG/std_lrh-800300010.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/U19_Asia_Cup_vs_U19_Asia_Cup_-_SonyLiv_(Asia).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 45,
-            "title": "U19 Asia Cup vs U19 Asia Cup - T SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://spchx.bondsplive.site/167590/logosp.webp",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/U19_Asia_Cup_vs_U19_Asia_Cup_-_T_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 46,
-            "title": "U19 Asia Cup vs U19 Asia Cup - T SPORTS HD",
-            "category": "cricket",
-            "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/U19_Asia_Cup_vs_U19_Asia_Cup_-_T_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/U19%20Asia%20Cup%20vs%20U19%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 47,
-            "title": "Công An HCMC vs Kuching - Link 1",
-            "category": "football",
-            "stream_url": "https://no_link.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Công_An_HCMC_vs_Kuching_-_Link_1.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/C%C3%B4ng%20An%20HCMC%20vs%20Kuching.jpg"
-        },
-        {
-            "id": 48,
-            "title": "ISL vs ISL - SonyLiv (ENG)",
-            "category": "football",
-            "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/footlive1412/ENG/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ISL_vs_ISL_-_SonyLiv_(ENG).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg"
-        },
-        {
-            "id": 49,
-            "title": "ISL vs ISL - SonyLiv (HIN)",
-            "category": "football",
-            "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/footlive1412/HIN/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ISL_vs_ISL_-_SonyLiv_(HIN).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg"
-        },
-        {
-            "id": 50,
-            "title": "ISL vs ISL - SonyLiv (MAL)",
-            "category": "football",
-            "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120307/footlive1412/MAL/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ISL_vs_ISL_-_SonyLiv_(MAL).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg"
-        },
-        {
-            "id": 51,
-            "title": "ISL vs ISL - SD SERVER",
-            "category": "football",
-            "stream_url": "http://193.47.62.41/hls/VEEEAAAQQQQA.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/ISL_vs_ISL_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg"
-        },
-        {
-            "id": 52,
-            "title": "Manila Digger vs Buriram - Link 1",
-            "category": "football",
-            "stream_url": "https://no_link.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Manila_Digger_vs_Buriram_-_Link_1.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Manila%20Digger%20vs%20Buriram.jpg"
-        },
-        {
-            "id": 53,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
             "category": "others",
             "stream_url": "",
@@ -425,7 +73,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 54,
+            "id": 10,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
             "category": "others",
             "stream_url": "",
@@ -433,7 +81,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 55,
+            "id": 11,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
             "category": "others",
             "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
@@ -441,196 +89,148 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 56,
-            "title": "IPL Auction Vs IPL Auction - WILLOW - AQ",
+            "id": 12,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ FHD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 13,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ ES",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_ES.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ POR",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_POR.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 15,
+            "title": "Y. Rodriguez vs S. Garcia - TNT SPORTS FHD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_TNT_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 16,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ HD",
+            "category": "boxing",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62473/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 17,
+            "title": "Y. Rodriguez vs S. Garcia - UFC LIVE FHD",
+            "category": "boxing",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_UFC_LIVE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 18,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+2 HD",
+            "category": "boxing",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62466/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+2_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 19,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+3 HD",
+            "category": "boxing",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62471/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+3_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 20,
+            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+4 HD",
+            "category": "boxing",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62472/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+4_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 21,
+            "title": "Y. Rodriguez vs S. Garcia - SD SERVER",
+            "category": "boxing",
+            "stream_url": "http://193.47.62.55/hls/lllll.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 22,
+            "title": "Y. Rodriguez vs S. Garcia - UFC TV FHD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_UFC_TV_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+        },
+        {
+            "id": 23,
+            "title": "Australia Vs New Zealand - WILLOW - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_Vs_IPL_Auction_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 57,
-            "title": "IPL Auction Vs IPL Auction - WILLOW - ALT",
+            "id": 24,
+            "title": "Australia Vs New Zealand - TNT SPORTS - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_Vs_IPL_Auction_-_WILLOW_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TNT_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 58,
-            "title": "IPL Auction Vs IPL Auction - HOTSTAR HIN - IN",
+            "id": 25,
+            "title": "Australia Vs New Zealand - FANCODE - AQ",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_Vs_IPL_Auction_-_HOTSTAR_HIN_-_IN.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_FANCODE_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 59,
-            "title": "IPL Auction Vs IPL Auction - HOTSTAR ENG - IN",
+            "id": 26,
+            "title": "Australia Vs New Zealand - WILLOW - ALT",
             "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/IPL_Auction_Vs_IPL_Auction_-_HOTSTAR_ENG_-_IN.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/IPL%20Auction%20Vs%20IPL%20Auction.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_-_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 60,
-            "title": "South Africa Women Vs India Women - WILLOW - AQ",
+            "id": 27,
+            "title": "Australia Vs New Zealand - TAPMAD - AQ",
             "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TAPMAD_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 61,
-            "title": "South Africa Women Vs India Women - WILLOW - ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_WILLOW_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
-        },
-        {
-            "id": 62,
-            "title": "South Africa Women Vs India Women - SKY CRICKET - AQ",
-            "category": "cricket",
-            "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_SKY_CRICKET_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
-        },
-        {
-            "id": 63,
-            "title": "South Africa Women Vs India Women - A SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/a-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_A_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
-        },
-        {
-            "id": 64,
-            "title": "South Africa Women Vs India Women - HOTSTAR - IN",
-            "category": "cricket",
-            "stream_url": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/South_Africa_Women_Vs_India_Women_-_HOTSTAR_-_IN.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Women%20Vs%20India%20Women.jpg"
-        },
-        {
-            "id": 65,
-            "title": "Sydney Thunder Vs Adelaide Strikers - WILLOW - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sydney_Thunder_Vs_Adelaide_Strikers_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Thunder%20Vs%20Adelaide%20Strikers.jpg"
-        },
-        {
-            "id": 66,
-            "title": "Sydney Thunder Vs Adelaide Strikers - WILLOW - ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sydney_Thunder_Vs_Adelaide_Strikers_-_WILLOW_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Thunder%20Vs%20Adelaide%20Strikers.jpg"
-        },
-        {
-            "id": 67,
-            "title": "Sydney Thunder Vs Adelaide Strikers - TEN SPORTS HD",
+            "id": 28,
+            "title": "Australia Vs New Zealand - TEN SPORTS HD",
             "category": "cricket",
             "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sydney_Thunder_Vs_Adelaide_Strikers_-_TEN_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Thunder%20Vs%20Adelaide%20Strikers.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TEN_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 68,
-            "title": "Sydney Thunder Vs Adelaide Strikers - TAPMAD - AQ",
+            "id": 29,
+            "title": "Australia Vs New Zealand - PTV SPORTS HD",
             "category": "cricket",
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sydney_Thunder_Vs_Adelaide_Strikers_-_TAPMAD_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sydney%20Thunder%20Vs%20Adelaide%20Strikers.jpg"
-        },
-        {
-            "id": 69,
-            "title": "India Vs Sri Lanka - WILLOW - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 70,
-            "title": "India Vs Sri Lanka - WILLOW - ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_WILLOW_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 71,
-            "title": "India Vs Sri Lanka - TNT SPORTS - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_TNT_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 72,
-            "title": "India Vs Sri Lanka - TAPMAD - AQ",
-            "category": "cricket",
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_TAPMAD_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 73,
-            "title": "India Vs Sri Lanka - HOTSTAR HIN - IN",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_HOTSTAR_HIN_-_IN.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 74,
-            "title": "India Vs Sri Lanka - HOTSTAR ENG - IN",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_HOTSTAR_ENG_-_IN.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 75,
-            "title": "India Vs Sri Lanka - FANCODE - IN",
-            "category": "cricket",
-            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/India_Vs_Sri_Lanka_-_FANCODE_-_IN.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/India%20Vs%20Sri%20Lanka.jpg"
-        },
-        {
-            "id": 76,
-            "title": "Asia Cup Vs Asia Cup - WILLOW - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Asia_Cup_Vs_Asia_Cup_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 77,
-            "title": "Asia Cup Vs Asia Cup - STARZPLAY - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Asia_Cup_Vs_Asia_Cup_-_STARZPLAY_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 78,
-            "title": "Asia Cup Vs Asia Cup - WILLOW - ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Asia_Cup_Vs_Asia_Cup_-_WILLOW_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg"
-        },
-        {
-            "id": 79,
-            "title": "Asia Cup Vs Asia Cup - SonyLiv",
-            "category": "cricket",
-            "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/criclive1612/ENG/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Asia_Cup_Vs_Asia_Cup_-_SonyLiv.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Asia%20Cup%20Vs%20Asia%20Cup.jpg"
+            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_PTV_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         }
     ]
 }
