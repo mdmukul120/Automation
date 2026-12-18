@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:33:35.311Z",
+  "generated_at": "2026-12-18T05:53:29.935Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -7,11 +7,11 @@
       "name": "Animation",
       "url": "https://archive.org/details/animationandcartoons",
       "source": "archive",
-      "item_count": 1140,
-      "with_links": 1140,
-      "last_crawled": "2026-12-18T00:29:00.108Z",
+      "item_count": 1200,
+      "with_links": 1200,
+      "last_crawled": "2026-12-18T05:50:44.374Z",
       "stats": {
-        "pages": 24,
+        "pages": 25,
         "items": 60
       }
     },
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-18T00:26:45.853Z",
+      "last_crawled": "2026-12-18T05:49:03.175Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -33,11 +33,11 @@
       "name": "Classic TV",
       "url": "https://archive.org/details/classic_tv",
       "source": "archive",
-      "item_count": 1140,
-      "with_links": 1140,
-      "last_crawled": "2026-12-18T00:31:53.434Z",
+      "item_count": 1200,
+      "with_links": 1200,
+      "last_crawled": "2026-12-18T05:52:50.890Z",
       "stats": {
-        "pages": 23,
+        "pages": 25,
         "items": 60
       }
     },
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-18T00:31:09.558Z",
+      "last_crawled": "2026-12-18T05:52:08.240Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -59,11 +59,11 @@
       "name": "Prelinger Archive",
       "url": "https://archive.org/details/prelinger",
       "source": "archive",
-      "item_count": 1140,
-      "with_links": 1140,
-      "last_crawled": "2026-12-18T00:33:35.310Z",
+      "item_count": 1200,
+      "with_links": 1200,
+      "last_crawled": "2026-12-18T05:53:29.935Z",
       "stats": {
-        "pages": 23,
+        "pages": 25,
         "items": 60
       }
     },
@@ -72,11 +72,11 @@
       "name": "Public Domain Movies",
       "url": "https://archive.org/details/feature_films",
       "source": "archive",
-      "item_count": 1140,
-      "with_links": 1140,
-      "last_crawled": "2026-12-18T00:26:44.798Z",
+      "item_count": 1200,
+      "with_links": 1200,
+      "last_crawled": "2026-12-18T05:49:02.142Z",
       "stats": {
-        "pages": 23,
+        "pages": 24,
         "items": 60
       }
     },
@@ -87,7 +87,7 @@
       "source": "archive",
       "item_count": 945,
       "with_links": 945,
-      "last_crawled": "2026-12-18T00:27:47.922Z",
+      "last_crawled": "2026-12-18T05:49:54.089Z",
       "stats": {
         "pages": 20,
         "items": 0
@@ -98,16 +98,29 @@
       "name": "Silent Films",
       "url": "https://archive.org/details/silent_films",
       "source": "archive",
-      "item_count": 1140,
-      "with_links": 1140,
-      "last_crawled": "2026-12-18T00:27:36.755Z",
+      "item_count": 1200,
+      "with_links": 1200,
+      "last_crawled": "2026-12-18T05:49:42.954Z",
       "stats": {
-        "pages": 24,
+        "pages": 25,
         "items": 60
       }
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-18T05:48:32.820Z",
+      "finished_at": "2026-12-18T05:53:29.935Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 172,
+      "items_seen": 300,
+      "items_new": 300,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-18T00:26:05.962Z",
       "finished_at": "2026-12-18T00:33:35.311Z",
@@ -358,7 +371,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 7727,
-    "with_links": 7727
+    "items": 8027,
+    "with_links": 8027
   }
 }
