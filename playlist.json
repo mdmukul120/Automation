@@ -66,6 +66,54 @@
         },
         {
             "id": 9,
+            "title": "NZ-W vs BAN-W - TNT SPORTS FHD",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/NZ-W_vs_BAN-W_-_TNT_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg"
+        },
+        {
+            "id": 10,
+            "title": "SL-W vs AUS-W - Link 1",
+            "category": "cricket",
+            "stream_url": "https://no_link.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SL-W_vs_AUS-W_-_Link_1.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SL-W%20vs%20AUS-W.jpg"
+        },
+        {
+            "id": 11,
+            "title": "Chargers vs 49er - TSN SPORTS FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chargers_vs_49er_-_TSN_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg"
+        },
+        {
+            "id": 12,
+            "title": "Chargers vs 49er - TSN SPORTS 3 FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chargers_vs_49er_-_TSN_SPORTS_3_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg"
+        },
+        {
+            "id": 13,
+            "title": "Chargers vs 49er - SKY TOP EVENT FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chargers_vs_49er_-_SKY_TOP_EVENT_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Chargers vs 49er - SporTV BR FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chargers_vs_49er_-_SporTV_BR_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chargers%20vs%2049er.jpg"
+        },
+        {
+            "id": 15,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
             "category": "others",
             "stream_url": "",
@@ -73,7 +121,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 10,
+            "id": 16,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
             "category": "others",
             "stream_url": "",
@@ -81,7 +129,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 11,
+            "id": 17,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
             "category": "others",
             "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
@@ -89,95 +137,39 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 12,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ FHD",
-            "category": "boxing",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
-            "id": 13,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ ES",
-            "category": "boxing",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_ES.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
-            "id": 14,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ POR",
-            "category": "boxing",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_POR.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
-            "id": 15,
-            "title": "Y. Rodriguez vs S. Garcia - TNT SPORTS FHD",
-            "category": "boxing",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_TNT_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
-            "id": 16,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+ HD",
-            "category": "boxing",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/62473/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
-            "id": 17,
-            "title": "Y. Rodriguez vs S. Garcia - UFC LIVE FHD",
-            "category": "boxing",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_UFC_LIVE_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
             "id": 18,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+2 HD",
-            "category": "boxing",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/62466/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+2_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+            "title": "Nuggets vs Hawk - TSN SPORTS FHD",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nuggets_vs_Hawk_-_TSN_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Hawk.jpg"
         },
         {
             "id": 19,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+3 HD",
-            "category": "boxing",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/62471/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+3_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+            "title": "New Zealand Women Vs Bangladesh Women - PRIME VIDEO - AQ",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Women_Vs_Bangladesh_Women_-_PRIME_VIDEO_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg"
         },
         {
             "id": 20,
-            "title": "Y. Rodriguez vs S. Garcia - PARAMOUNT+4 HD",
-            "category": "boxing",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/62472/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_PARAMOUNT+4_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+            "title": "New Zealand Women Vs Bangladesh Women - TNT SPORTS - AQ",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Women_Vs_Bangladesh_Women_-_TNT_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg"
         },
         {
             "id": 21,
-            "title": "Y. Rodriguez vs S. Garcia - SD SERVER",
-            "category": "boxing",
-            "stream_url": "http://193.47.62.55/hls/lllll.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
+            "title": "New Zealand Women Vs Bangladesh Women - SonyLiv",
+            "category": "cricket",
+            "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Criclive1712/ENG/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Women_Vs_Bangladesh_Women_-_SonyLiv.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg"
         },
         {
             "id": 22,
-            "title": "Y. Rodriguez vs S. Garcia - UFC TV FHD",
-            "category": "boxing",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Y._Rodriguez_vs_S._Garcia_-_UFC_TV_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg"
-        },
-        {
-            "id": 23,
             "title": "Australia Vs New Zealand - WILLOW - AQ",
             "category": "cricket",
             "stream_url": "",
@@ -185,7 +177,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 24,
+            "id": 23,
             "title": "Australia Vs New Zealand - TNT SPORTS - AQ",
             "category": "cricket",
             "stream_url": "",
@@ -193,7 +185,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 25,
+            "id": 24,
             "title": "Australia Vs New Zealand - FANCODE - AQ",
             "category": "cricket",
             "stream_url": "",
@@ -201,7 +193,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 26,
+            "id": 25,
             "title": "Australia Vs New Zealand - WILLOW - ALT",
             "category": "cricket",
             "stream_url": "",
@@ -209,7 +201,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 27,
+            "id": 26,
             "title": "Australia Vs New Zealand - TAPMAD - AQ",
             "category": "cricket",
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
@@ -217,7 +209,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 28,
+            "id": 27,
             "title": "Australia Vs New Zealand - TEN SPORTS HD",
             "category": "cricket",
             "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
@@ -225,12 +217,44 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 29,
+            "id": 28,
             "title": "Australia Vs New Zealand - PTV SPORTS HD",
             "category": "cricket",
             "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
             "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_PTV_SPORTS_HD.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 29,
+            "title": "Los Angeles Chargers Vs San Francisco 49ers - TSN SPORTS 1 - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Chargers_Vs_San_Francisco_49ers_-_TSN_SPORTS_1_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg"
+        },
+        {
+            "id": 30,
+            "title": "Los Angeles Chargers Vs San Francisco 49ers - TSN SPORTS 3 - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Chargers_Vs_San_Francisco_49ers_-_TSN_SPORTS_3_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg"
+        },
+        {
+            "id": 31,
+            "title": "Los Angeles Chargers Vs San Francisco 49ers - SKY TOP EVENT - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Chargers_Vs_San_Francisco_49ers_-_SKY_TOP_EVENT_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg"
+        },
+        {
+            "id": 32,
+            "title": "Los Angeles Chargers Vs San Francisco 49ers - CRICFy LIVE",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62818/load-playlist?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Chargers_Vs_San_Francisco_49ers_-_CRICFy_LIVE.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Chargers%20Vs%20San%20Francisco%2049ers.jpg"
         }
     ]
 }
