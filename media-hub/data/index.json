@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:06:23.174Z",
+  "generated_at": "2026-12-20T23:26:58.266Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -7,9 +7,9 @@
       "name": "Animation",
       "url": "https://archive.org/details/animationandcartoons",
       "source": "archive",
-      "item_count": 1886,
-      "with_links": 1886,
-      "last_crawled": "2026-12-20T20:02:02.713Z",
+      "item_count": 1887,
+      "with_links": 1887,
+      "last_crawled": "2026-12-20T23:24:27.751Z",
       "stats": {
         "pages": 40,
         "items": 1
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-20T19:58:37.406Z",
+      "last_crawled": "2026-12-20T23:21:59.343Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -33,12 +33,12 @@
       "name": "Classic TV",
       "url": "https://archive.org/details/classic_tv",
       "source": "archive",
-      "item_count": 1980,
-      "with_links": 1980,
-      "last_crawled": "2026-12-20T20:04:42.933Z",
+      "item_count": 1983,
+      "with_links": 1983,
+      "last_crawled": "2026-12-20T23:26:17.003Z",
       "stats": {
         "pages": 40,
-        "items": 60
+        "items": 3
       }
     },
     {
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-20T20:03:45.435Z",
+      "last_crawled": "2026-12-20T23:25:41.658Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -59,12 +59,12 @@
       "name": "Prelinger Archive",
       "url": "https://archive.org/details/prelinger",
       "source": "archive",
-      "item_count": 1979,
-      "with_links": 1979,
-      "last_crawled": "2026-12-20T20:06:23.174Z",
+      "item_count": 1987,
+      "with_links": 1987,
+      "last_crawled": "2026-12-20T23:26:58.266Z",
       "stats": {
         "pages": 40,
-        "items": 60
+        "items": 8
       }
     },
     {
@@ -72,12 +72,12 @@
       "name": "Public Domain Movies",
       "url": "https://archive.org/details/feature_films",
       "source": "archive",
-      "item_count": 1980,
-      "with_links": 1980,
-      "last_crawled": "2026-12-20T19:58:35.433Z",
+      "item_count": 1999,
+      "with_links": 1999,
+      "last_crawled": "2026-12-20T23:21:54.472Z",
       "stats": {
         "pages": 40,
-        "items": 60
+        "items": 19
       }
     },
     {
@@ -87,7 +87,7 @@
       "source": "archive",
       "item_count": 945,
       "with_links": 945,
-      "last_crawled": "2026-12-20T19:59:52.605Z",
+      "last_crawled": "2026-12-20T23:22:55.634Z",
       "stats": {
         "pages": 20,
         "items": 0
@@ -100,14 +100,27 @@
       "source": "archive",
       "item_count": 1970,
       "with_links": 1970,
-      "last_crawled": "2026-12-20T19:59:40.584Z",
+      "last_crawled": "2026-12-20T23:22:33.194Z",
       "stats": {
         "pages": 40,
-        "items": 51
+        "items": 0
       }
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-20T23:21:14.812Z",
+      "finished_at": "2026-12-20T23:26:58.266Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 248,
+      "items_seen": 31,
+      "items_new": 31,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-20T19:57:39.305Z",
       "finished_at": "2026-12-20T20:06:23.174Z",
@@ -540,7 +553,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 11822,
-    "with_links": 11822
+    "items": 11853,
+    "with_links": 11853
   }
 }
