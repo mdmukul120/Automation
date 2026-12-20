@@ -66,38 +66,70 @@
         },
         {
             "id": 9,
-            "title": "Vancouver vs New England - TSN SPORTS 1",
-            "category": "football",
+            "title": "Bills vs Bear - TSN SPORTS 1 FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vancouver_vs_New_England_-_TSN_SPORTS_1.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vancouver%20vs%20New%20England.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_TSN_SPORTS_1_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
         },
         {
             "id": 10,
-            "title": "Vancouver vs New England - TSN SPORTS 5",
-            "category": "football",
+            "title": "Bills vs Bear - TSN SPORTS 3 FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vancouver_vs_New_England_-_TSN_SPORTS_5.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vancouver%20vs%20New%20England.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_TSN_SPORTS_3_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
         },
         {
             "id": 11,
-            "title": "Wellington vs Auckland - TNT SPORTS FHD",
-            "category": "football",
+            "title": "Bills vs Bear - TSN SPORTS 5 FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Wellington_vs_Auckland_-_TNT_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wellington%20vs%20Auckland.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_TSN_SPORTS_5_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
         },
         {
             "id": 12,
-            "title": "BYU vs Indiana - TSN SPORTS FHD",
+            "title": "Bills vs Bear - SKY SPORTS MIX FHD",
             "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/BYU_vs_Indiana_-_TSN_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/BYU%20vs%20Indiana.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_SKY_SPORTS_MIX_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
         },
         {
             "id": 13,
+            "title": "Bills vs Bear - NFL HD",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63001/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_NFL_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Bills vs Bear - NFL (S-2)",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63000/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_NFL_(S-2).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
+        },
+        {
+            "id": 15,
+            "title": "Bills vs Bear - NFL (S-3)",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63002/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_NFL_(S-3).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
+        },
+        {
+            "id": 16,
+            "title": "Bills vs Bear - NFL (S-4)",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63006/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bills_vs_Bear_-_NFL_(S-4).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg"
+        },
+        {
+            "id": 17,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
             "category": "others",
             "stream_url": "",
@@ -105,7 +137,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 14,
+            "id": 18,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
             "category": "others",
             "stream_url": "",
@@ -113,7 +145,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 15,
+            "id": 19,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
             "category": "others",
             "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
@@ -121,63 +153,79 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 16,
-            "title": "SmackDown vs SmackDown - USA TV FHD",
-            "category": "boxing",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_USA_TV_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
-        },
-        {
-            "id": 17,
-            "title": "SmackDown vs SmackDown - SMACK HD",
-            "category": "boxing",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/61171/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SMACK_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
-        },
-        {
-            "id": 18,
-            "title": "SmackDown vs SmackDown - SD SERVER",
-            "category": "boxing",
-            "stream_url": "http://193.47.62.44/hls/kyyyA.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
-        },
-        {
-            "id": 19,
-            "title": "SmackDown vs SmackDown - WWE LIVE - AQ",
-            "category": "boxing",
-            "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_WWE_LIVE_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
-        },
-        {
             "id": 20,
-            "title": "SmackDown vs SmackDown - CRICFy WWE",
-            "category": "boxing",
-            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_CRICFy_WWE.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Mavericks vs Bull - NBA HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62997/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Mavericks_vs_Bull_-_NBA_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mavericks%20vs%20Bull.jpg"
         },
         {
             "id": 21,
-            "title": "SmackDown vs SmackDown - SD",
-            "category": "boxing",
-            "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/83_FHD/apache.m3u8?",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Mavericks vs Bull - FHD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/300c5933-229e-4506-9935-677d7ae4c1c1/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Mavericks_vs_Bull_-_FHD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mavericks%20vs%20Bull.jpg"
         },
         {
             "id": 22,
-            "title": "SmackDown vs SmackDown - HD",
-            "category": "boxing",
-            "stream_url": "https://26hrwgorfcmh.windows-devs.top/AccessLog2/108085_HD/apache.m3u8?",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Mavericks vs Bull - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.55/hls/ssssA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Mavericks_vs_Bull_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Mavericks%20vs%20Bull.jpg"
         },
         {
             "id": 23,
+            "title": "Miami Hurricanes vs Texas Tech - TSN 2 FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Miami_Hurricanes_vs_Texas_Tech_-_TSN_2_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Miami%20Hurricanes%20vs%20Texas%20Tech.jpg"
+        },
+        {
+            "id": 24,
+            "title": "Montana State vs Stephen F. Austin - NCAA HD",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/62996/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Montana_State_vs_Stephen_F._Austin_-_NCAA_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montana%20State%20vs%20Stephen%20F.%20Austin.jpg"
+        },
+        {
+            "id": 25,
+            "title": "Nuggets vs Laker - NBA HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63011/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nuggets_vs_Laker_-_NBA_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Laker.jpg"
+        },
+        {
+            "id": 26,
+            "title": "Nuggets vs Laker - NBA LIVE HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63010/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nuggets_vs_Laker_-_NBA_LIVE_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Laker.jpg"
+        },
+        {
+            "id": 27,
+            "title": "Nuggets vs Laker - FHD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/50a71132-dcb7-446e-937d-70e375700030/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nuggets_vs_Laker_-_FHD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Laker.jpg"
+        },
+        {
+            "id": 28,
+            "title": "Nuggets vs Laker - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.50/hls/ssssAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nuggets_vs_Laker_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nuggets%20vs%20Laker.jpg"
+        },
+        {
+            "id": 29,
             "title": "Australia Vs New Zealand - WILLOW - AQ",
             "category": "cricket",
             "stream_url": "",
@@ -185,7 +233,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 24,
+            "id": 30,
             "title": "Australia Vs New Zealand - TNT SPORTS - AQ",
             "category": "cricket",
             "stream_url": "",
@@ -193,7 +241,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 25,
+            "id": 31,
             "title": "Australia Vs New Zealand - FANCODE - AQ",
             "category": "cricket",
             "stream_url": "",
@@ -201,7 +249,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 26,
+            "id": 32,
             "title": "Australia Vs New Zealand - WILLOW - ALT",
             "category": "cricket",
             "stream_url": "",
@@ -209,7 +257,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 27,
+            "id": 33,
             "title": "Australia Vs New Zealand - TAPMAD - AQ",
             "category": "cricket",
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
@@ -217,7 +265,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 28,
+            "id": 34,
             "title": "Australia Vs New Zealand - TEN SPORTS HD",
             "category": "cricket",
             "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
@@ -225,12 +273,44 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
         },
         {
-            "id": 29,
+            "id": 35,
             "title": "Australia Vs New Zealand - PTV SPORTS HD",
             "category": "cricket",
             "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
             "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_PTV_SPORTS_HD.jpg",
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
+        },
+        {
+            "id": 36,
+            "title": "Buffalo Bills Vs Chicago Bears - TSN SPORTS 1 - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buffalo_Bills_Vs_Chicago_Bears_-_TSN_SPORTS_1_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Bills%20Vs%20Chicago%20Bears.jpg"
+        },
+        {
+            "id": 37,
+            "title": "Buffalo Bills Vs Chicago Bears - TSN SPORTS 3 - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buffalo_Bills_Vs_Chicago_Bears_-_TSN_SPORTS_3_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Bills%20Vs%20Chicago%20Bears.jpg"
+        },
+        {
+            "id": 38,
+            "title": "Buffalo Bills Vs Chicago Bears - TSN SPORTS 5 - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buffalo_Bills_Vs_Chicago_Bears_-_TSN_SPORTS_5_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Bills%20Vs%20Chicago%20Bears.jpg"
+        },
+        {
+            "id": 39,
+            "title": "Buffalo Bills Vs Chicago Bears - SKY SPORTS MIX - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buffalo_Bills_Vs_Chicago_Bears_-_SKY_SPORTS_MIX_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Bills%20Vs%20Chicago%20Bears.jpg"
         }
     ]
 }
