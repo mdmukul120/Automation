@@ -2,102 +2,270 @@
     "channels": [
         {
             "id": 1,
-            "title": "AUS vs NZ - WILLOW FHD",
-            "category": "cricket",
+            "title": "Kansas City Chiefs Vs New England Patriots - TSN1 SPORTS FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_TSN1_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 2,
-            "title": "AUS vs NZ - TNT SPORTS FHD",
-            "category": "cricket",
+            "title": "Kansas City Chiefs Vs New England Patriots - TSN3 SPORTS FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_TNT_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_TSN3_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 3,
-            "title": "AUS vs NZ - FANCODE FHD",
-            "category": "cricket",
+            "title": "Kansas City Chiefs Vs New England Patriots - ESPN DEPORTES+ FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_FANCODE_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_ESPN_DEPORTES+_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 4,
-            "title": "AUS vs NZ - WILLOW ALT",
-            "category": "cricket",
+            "title": "Kansas City Chiefs Vs New England Patriots - SKY TOP EVENT - FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_SKY_TOP_EVENT_-_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 5,
-            "title": "AUS vs NZ - TAPMAD FHD",
-            "category": "cricket",
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_TAPMAD_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "title": "Kansas City Chiefs Vs New England Patriots - TSN4 SPORTS FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_TSN4_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 6,
-            "title": "AUS vs NZ - PTV SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_PTV_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "title": "Kansas City Chiefs Vs New England Patriots - TSN5 SPORTS FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_TSN5_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 7,
-            "title": "AUS vs NZ - TEN SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_TEN_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "title": "Kansas City Chiefs Vs New England Patriots - MANNINGCAST + HD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_MANNINGCAST_+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 8,
-            "title": "AUS vs NZ - SD SERVER",
-            "category": "cricket",
-            "stream_url": "http://193.47.62.55/hls/55GGG.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AUS_vs_NZ_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg"
+            "title": "Kansas City Chiefs Vs New England Patriots - SERVER+ HD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 9,
-            "title": "NZ-W vs BAN-W - TNT SPORTS FHD",
-            "category": "cricket",
+            "title": "Kansas City Chiefs Vs New England Patriots - SERVER+ HD 2",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/NZ-W_vs_BAN-W_-_TNT_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_SERVER+_HD_2.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 10,
-            "title": "NZ-W vs BAN-W - SonyLiv (Asia)",
-            "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/NZ-W_vs_BAN-W_-_SonyLiv_(Asia).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg"
+            "title": "Kansas City Chiefs Vs New England Patriots - SERVER+ HD 3",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_SERVER+_HD_3.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 11,
-            "title": "Bucks vs Warrior - NBA HD",
-            "category": "basketball",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63128/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bucks_vs_Warrior_-_NBA_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bucks%20vs%20Warrior.jpg"
+            "title": "Kansas City Chiefs Vs New England Patriots - SERVER+ HD 4",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Kansas_City_Chiefs_Vs_New_England_Patriots_-_SERVER+_HD_4.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kansas%20City%20Chiefs%20Vs%20New%20England%20Patriots.jpg"
         },
         {
             "id": 12,
-            "title": "Celtics vs Piston - NBA HD",
-            "category": "basketball",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63127/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Celtics_vs_Piston_-_NBA_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Celtics%20vs%20Piston.jpg"
+            "title": "Fribourg-Gottéron Vs SC Langnau Tigers - SPORT1 CZ FHD",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Fribourg-Gottéron_Vs_SC_Langnau_Tigers_-_SPORT1_CZ_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fribourg-Gott%C3%A9ron%20Vs%20SC%20Langnau%20Tigers.jpg"
         },
         {
             "id": 13,
+            "title": "WWE RAW Vs WWE RAW - WEE RAW HD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_WEE_RAW_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 14,
+            "title": "WWE RAW Vs WWE RAW - WWE LIVE HD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_WWE_LIVE_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 15,
+            "title": "WWE RAW Vs WWE RAW - HD QUALITY",
+            "category": "boxing",
+            "stream_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_HD_QUALITY.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 16,
+            "title": "WWE RAW Vs WWE RAW - HD QUALITY 2",
+            "category": "boxing",
+            "stream_url": "https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_HD_QUALITY_2.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 17,
+            "title": "WWE RAW Vs WWE RAW - NXT FHD",
+            "category": "boxing",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_NXT_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 18,
+            "title": "WWE RAW Vs WWE RAW - NXT HD",
+            "category": "boxing",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_NXT_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 19,
+            "title": "WWE RAW Vs WWE RAW - NXT SD",
+            "category": "boxing",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_NXT_SD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 20,
+            "title": "WWE RAW Vs WWE RAW - WWE RAW HD",
+            "category": "boxing",
+            "stream_url": "https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/raw.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_WWE_RAW_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 21,
+            "title": "WWE RAW Vs WWE RAW - WWE RAW HD+",
+            "category": "boxing",
+            "stream_url": "https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_WWE_RAW_HD+.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 22,
+            "title": "WWE RAW Vs WWE RAW - SD SERVER",
+            "category": "boxing",
+            "stream_url": "http://193.47.62.59/hls/nnnn.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_RAW_Vs_WWE_RAW_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20RAW%20Vs%20WWE%20RAW.jpg"
+        },
+        {
+            "id": 23,
+            "title": "Vegas Golden Knights Vs Carolina Hurricanes - PREMIER1 SPORTS FHD",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vegas_Golden_Knights_Vs_Carolina_Hurricanes_-_PREMIER1_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vegas%20Golden%20Knights%20Vs%20Carolina%20Hurricanes.jpg"
+        },
+        {
+            "id": 24,
+            "title": "Los Angeles Lakers Vs Indiana Pacers - SERVER+ HD",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/98bd8cec-38fa-4e66-8528-b3cd054ed0ba/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Lakers_Vs_Indiana_Pacers_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Lakers%20Vs%20Indiana%20Pacers.jpg"
+        },
+        {
+            "id": 25,
+            "title": "Los Angeles Lakers Vs Indiana Pacers - LOW QUALITY (USE VPN)",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Lakers_Vs_Indiana_Pacers_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Lakers%20Vs%20Indiana%20Pacers.jpg"
+        },
+        {
+            "id": 26,
+            "title": "Los Angeles Clippers Vs Denver Nuggets - SPORTSCAST",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_Vs_Denver_Nuggets_-_SPORTSCAST.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20Vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 27,
+            "title": "Los Angeles Clippers Vs Denver Nuggets - LOW QUALITY (USE VPN)",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_Vs_Denver_Nuggets_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20Vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 28,
+            "title": "Chiefs vs Patriot - TSN SPORTS 1 FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chiefs_vs_Patriot_-_TSN_SPORTS_1_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chiefs%20vs%20Patriot.jpg"
+        },
+        {
+            "id": 29,
+            "title": "Chiefs vs Patriot - TSN SPORTS 3 FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chiefs_vs_Patriot_-_TSN_SPORTS_3_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chiefs%20vs%20Patriot.jpg"
+        },
+        {
+            "id": 30,
+            "title": "Chiefs vs Patriot - TSN SPORTS 4 FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chiefs_vs_Patriot_-_TSN_SPORTS_4_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chiefs%20vs%20Patriot.jpg"
+        },
+        {
+            "id": 31,
+            "title": "Chiefs vs Patriot - TSN SPORTS 5 FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chiefs_vs_Patriot_-_TSN_SPORTS_5_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chiefs%20vs%20Patriot.jpg"
+        },
+        {
+            "id": 32,
+            "title": "Clippers vs Nugget - NBA FHD",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/a5cd77bf-6265-4636-a29f-22965b1d3c5f/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Clippers_vs_Nugget_-_NBA_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Clippers%20vs%20Nugget.jpg"
+        },
+        {
+            "id": 33,
+            "title": "Clippers vs Nugget - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.41/hls/LMLMLMAAAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Clippers_vs_Nugget_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Clippers%20vs%20Nugget.jpg"
+        },
+        {
+            "id": 34,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
             "category": "others",
             "stream_url": "",
@@ -105,7 +273,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 14,
+            "id": 35,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
             "category": "others",
             "stream_url": "",
@@ -113,7 +281,7 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 15,
+            "id": 36,
             "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
             "category": "others",
             "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
@@ -121,172 +289,20 @@
             "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
         },
         {
-            "id": 16,
-            "title": "Vikings vs Lion - TSN 1 FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vikings_vs_Lion_-_TSN_1_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg"
+            "id": 37,
+            "title": "Lakers vs Pacer - NBA FHD",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/98bd8cec-38fa-4e66-8528-b3cd054ed0ba/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Lakers_vs_Pacer_-_NBA_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lakers%20vs%20Pacer.jpg"
         },
         {
-            "id": 17,
-            "title": "Vikings vs Lion - TSN 3 FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vikings_vs_Lion_-_TSN_3_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg"
-        },
-        {
-            "id": 18,
-            "title": "Vikings vs Lion - TSN 4 FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vikings_vs_Lion_-_TSN_4_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg"
-        },
-        {
-            "id": 19,
-            "title": "Vikings vs Lion - TSN 5 FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vikings_vs_Lion_-_TSN_5_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg"
-        },
-        {
-            "id": 20,
-            "title": "Vikings vs Lion - SporTV 2 BR",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vikings_vs_Lion_-_SporTV_2_BR.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg"
-        },
-        {
-            "id": 21,
-            "title": "Vikings vs Lion - SKY TOP EVENT DE",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Vikings_vs_Lion_-_SKY_TOP_EVENT_DE.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Vikings%20vs%20Lion.jpg"
-        },
-        {
-            "id": 22,
-            "title": "New Zealand Women Vs Bangladesh Women - TNT SPORTS - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Women_Vs_Bangladesh_Women_-_TNT_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg"
-        },
-        {
-            "id": 23,
-            "title": "New Zealand Women Vs Bangladesh Women - SonyLiv",
-            "category": "cricket",
-            "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Zealand_Women_Vs_Bangladesh_Women_-_SonyLiv.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Zealand%20Women%20Vs%20Bangladesh%20Women.jpg"
-        },
-        {
-            "id": 24,
-            "title": "Australia Vs New Zealand - WILLOW - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 25,
-            "title": "Australia Vs New Zealand - TNT SPORTS - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TNT_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 26,
-            "title": "Australia Vs New Zealand - FANCODE - AQ",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_FANCODE_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 27,
-            "title": "Australia Vs New Zealand - WILLOW - ALT",
-            "category": "cricket",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_WILLOW_-_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 28,
-            "title": "Australia Vs New Zealand - TAPMAD - AQ",
-            "category": "cricket",
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TAPMAD_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 29,
-            "title": "Australia Vs New Zealand - TEN SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_TEN_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 30,
-            "title": "Australia Vs New Zealand - PTV SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_Vs_New_Zealand_-_PTV_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg"
-        },
-        {
-            "id": 31,
-            "title": "Minnesota Vikings Vs Detroit Lions - TSN SPORTS 1 - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_Vs_Detroit_Lions_-_TSN_SPORTS_1_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg"
-        },
-        {
-            "id": 32,
-            "title": "Minnesota Vikings Vs Detroit Lions - TSN SPORTS 3 - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_Vs_Detroit_Lions_-_TSN_SPORTS_3_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg"
-        },
-        {
-            "id": 33,
-            "title": "Minnesota Vikings Vs Detroit Lions - TSN SPORTS 4 - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_Vs_Detroit_Lions_-_TSN_SPORTS_4_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg"
-        },
-        {
-            "id": 34,
-            "title": "Minnesota Vikings Vs Detroit Lions - TSN SPORTS 5 - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_Vs_Detroit_Lions_-_TSN_SPORTS_5_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg"
-        },
-        {
-            "id": 35,
-            "title": "Minnesota Vikings Vs Detroit Lions - SporTV BR - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_Vs_Detroit_Lions_-_SporTV_BR_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg"
-        },
-        {
-            "id": 36,
-            "title": "Minnesota Vikings Vs Detroit Lions - SKY TOP EVENT - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_Vs_Detroit_Lions_-_SKY_TOP_EVENT_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20Vs%20Detroit%20Lions.jpg"
+            "id": 38,
+            "title": "Lakers vs Pacer - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.59/hls/L333AA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Lakers_vs_Pacer_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Lakers%20vs%20Pacer.jpg"
         }
     ]
 }
