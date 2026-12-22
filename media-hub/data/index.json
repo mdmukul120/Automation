@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:31:18.117Z",
+  "generated_at": "2026-12-22T17:13:46.814Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -9,7 +9,7 @@
       "source": "archive",
       "item_count": 1887,
       "with_links": 1887,
-      "last_crawled": "2026-12-22T09:29:08.266Z",
+      "last_crawled": "2026-12-22T17:11:04.563Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-22T09:26:47.325Z",
+      "last_crawled": "2026-12-22T17:08:24.183Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -35,10 +35,10 @@
       "source": "archive",
       "item_count": 1990,
       "with_links": 1990,
-      "last_crawled": "2026-12-22T09:30:34.530Z",
+      "last_crawled": "2026-12-22T17:13:01.159Z",
       "stats": {
         "pages": 40,
-        "items": 2
+        "items": 0
       }
     },
     {
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-22T09:30:02.088Z",
+      "last_crawled": "2026-12-22T17:12:26.492Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -61,10 +61,10 @@
       "source": "archive",
       "item_count": 1989,
       "with_links": 1989,
-      "last_crawled": "2026-12-22T09:31:18.117Z",
+      "last_crawled": "2026-12-22T17:13:46.814Z",
       "stats": {
         "pages": 40,
-        "items": 1
+        "items": 0
       }
     },
     {
@@ -72,12 +72,12 @@
       "name": "Public Domain Movies",
       "url": "https://archive.org/details/feature_films",
       "source": "archive",
-      "item_count": 2000,
-      "with_links": 2000,
-      "last_crawled": "2026-12-22T09:26:42.322Z",
+      "item_count": 2001,
+      "with_links": 2001,
+      "last_crawled": "2026-12-22T17:08:20.062Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 1
       }
     },
     {
@@ -87,7 +87,7 @@
       "source": "archive",
       "item_count": 945,
       "with_links": 945,
-      "last_crawled": "2026-12-22T09:27:51.226Z",
+      "last_crawled": "2026-12-22T17:09:28.155Z",
       "stats": {
         "pages": 20,
         "items": 0
@@ -100,7 +100,7 @@
       "source": "archive",
       "item_count": 1972,
       "with_links": 1972,
-      "last_crawled": "2026-12-22T09:27:29.258Z",
+      "last_crawled": "2026-12-22T17:09:06.161Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -108,6 +108,19 @@
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-22T17:07:47.714Z",
+      "finished_at": "2026-12-22T17:13:46.815Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 248,
+      "items_seen": 1,
+      "items_new": 1,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-22T09:26:10.857Z",
       "finished_at": "2026-12-22T09:31:18.117Z",
@@ -618,7 +631,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 11865,
-    "with_links": 11865
+    "items": 11866,
+    "with_links": 11866
   }
 }
