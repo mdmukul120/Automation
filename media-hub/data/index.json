@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:54:17.266Z",
+  "generated_at": "2026-12-23T09:49:11.549Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -9,7 +9,7 @@
       "source": "archive",
       "item_count": 1888,
       "with_links": 1888,
-      "last_crawled": "2026-12-23T02:51:10.175Z",
+      "last_crawled": "2026-12-23T09:46:32.713Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-23T02:48:28.537Z",
+      "last_crawled": "2026-12-23T09:43:59.990Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -33,12 +33,12 @@
       "name": "Classic TV",
       "url": "https://archive.org/details/classic_tv",
       "source": "archive",
-      "item_count": 1996,
-      "with_links": 1996,
-      "last_crawled": "2026-12-23T02:53:29.251Z",
+      "item_count": 2010,
+      "with_links": 2010,
+      "last_crawled": "2026-12-23T09:48:35.510Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 14
       }
     },
     {
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-23T02:52:56.877Z",
+      "last_crawled": "2026-12-23T09:47:52.242Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -61,10 +61,10 @@
       "source": "archive",
       "item_count": 2010,
       "with_links": 2010,
-      "last_crawled": "2026-12-23T02:54:17.266Z",
+      "last_crawled": "2026-12-23T09:49:11.549Z",
       "stats": {
         "pages": 40,
-        "items": 19
+        "items": 0
       }
     },
     {
@@ -72,12 +72,12 @@
       "name": "Public Domain Movies",
       "url": "https://archive.org/details/feature_films",
       "source": "archive",
-      "item_count": 2002,
-      "with_links": 2002,
-      "last_crawled": "2026-12-23T02:48:23.597Z",
+      "item_count": 2003,
+      "with_links": 2003,
+      "last_crawled": "2026-12-23T09:43:55.383Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 1
       }
     },
     {
@@ -87,7 +87,7 @@
       "source": "archive",
       "item_count": 945,
       "with_links": 945,
-      "last_crawled": "2026-12-23T02:49:32.577Z",
+      "last_crawled": "2026-12-23T09:45:03.895Z",
       "stats": {
         "pages": 20,
         "items": 0
@@ -100,14 +100,27 @@
       "source": "archive",
       "item_count": 1983,
       "with_links": 1983,
-      "last_crawled": "2026-12-23T02:49:11.413Z",
+      "last_crawled": "2026-12-23T09:44:41.954Z",
       "stats": {
         "pages": 40,
-        "items": 1
+        "items": 0
       }
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-23T09:43:23.285Z",
+      "finished_at": "2026-12-23T09:49:11.549Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 248,
+      "items_seen": 15,
+      "items_new": 15,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-23T02:47:51.582Z",
       "finished_at": "2026-12-23T02:54:17.266Z",
@@ -657,7 +670,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 11906,
-    "with_links": 11906
+    "items": 11921,
+    "with_links": 11921
   }
 }
