@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:28:57.870Z",
+  "generated_at": "2026-12-23T02:54:17.266Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -9,10 +9,10 @@
       "source": "archive",
       "item_count": 1888,
       "with_links": 1888,
-      "last_crawled": "2026-12-22T22:23:48.497Z",
+      "last_crawled": "2026-12-23T02:51:10.175Z",
       "stats": {
         "pages": 40,
-        "items": 1
+        "items": 0
       }
     },
     {
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-22T22:21:04.871Z",
+      "last_crawled": "2026-12-23T02:48:28.537Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -35,10 +35,10 @@
       "source": "archive",
       "item_count": 1996,
       "with_links": 1996,
-      "last_crawled": "2026-12-22T22:28:22.053Z",
+      "last_crawled": "2026-12-23T02:53:29.251Z",
       "stats": {
         "pages": 40,
-        "items": 6
+        "items": 0
       }
     },
     {
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-22T22:25:46.848Z",
+      "last_crawled": "2026-12-23T02:52:56.877Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -59,12 +59,12 @@
       "name": "Prelinger Archive",
       "url": "https://archive.org/details/prelinger",
       "source": "archive",
-      "item_count": 1991,
-      "with_links": 1991,
-      "last_crawled": "2026-12-22T22:28:57.870Z",
+      "item_count": 2010,
+      "with_links": 2010,
+      "last_crawled": "2026-12-23T02:54:17.266Z",
       "stats": {
         "pages": 40,
-        "items": 2
+        "items": 19
       }
     },
     {
@@ -74,10 +74,10 @@
       "source": "archive",
       "item_count": 2002,
       "with_links": 2002,
-      "last_crawled": "2026-12-22T22:21:02.442Z",
+      "last_crawled": "2026-12-23T02:48:23.597Z",
       "stats": {
         "pages": 40,
-        "items": 1
+        "items": 0
       }
     },
     {
@@ -87,7 +87,7 @@
       "source": "archive",
       "item_count": 945,
       "with_links": 945,
-      "last_crawled": "2026-12-22T22:22:15.457Z",
+      "last_crawled": "2026-12-23T02:49:32.577Z",
       "stats": {
         "pages": 20,
         "items": 0
@@ -98,16 +98,29 @@
       "name": "Silent Films",
       "url": "https://archive.org/details/silent_films",
       "source": "archive",
-      "item_count": 1982,
-      "with_links": 1982,
-      "last_crawled": "2026-12-22T22:21:59.846Z",
+      "item_count": 1983,
+      "with_links": 1983,
+      "last_crawled": "2026-12-23T02:49:11.413Z",
       "stats": {
         "pages": 40,
-        "items": 10
+        "items": 1
       }
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-23T02:47:51.582Z",
+      "finished_at": "2026-12-23T02:54:17.266Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 248,
+      "items_seen": 20,
+      "items_new": 20,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-22T22:20:25.378Z",
       "finished_at": "2026-12-22T22:28:57.871Z",
@@ -644,7 +657,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 11886,
-    "with_links": 11886
+    "items": 11906,
+    "with_links": 11906
   }
 }
