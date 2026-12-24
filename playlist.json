@@ -2,139 +2,211 @@
     "channels": [
         {
             "id": 1,
-            "title": "3rd ODI - 23 Dec 2026 - Fistly (Alpha)",
-            "category": "sports",
+            "title": "DYNAMITE vs DYNAMITE - TSN SPORTS AQ",
+            "category": "wwe",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/3rd_ODI_-_23_Dec_2026_-_Fistly_(Alpha).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/3rd%20ODI%20-%2023%20Dec%202026.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/DYNAMITE_vs_DYNAMITE_-_TSN_SPORTS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg"
         },
         {
             "id": 2,
-            "title": "3rd ODI - 23 Dec 2026 - Amazon (Alpha)",
-            "category": "sports",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/3rd_ODI_-_23_Dec_2026_-_Amazon_(Alpha).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/3rd%20ODI%20-%2023%20Dec%202026.jpg"
+            "title": "DYNAMITE vs DYNAMITE - WWE LIVE FHD",
+            "category": "wwe",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/DYNAMITE_vs_DYNAMITE_-_WWE_LIVE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg"
         },
         {
             "id": 3,
-            "title": "NZ-W vs BAN-W - TNT SPORTS FHD",
-            "category": "cricket",
+            "title": "DYNAMITE vs DYNAMITE - FOX SPORTS ES AQ",
+            "category": "wwe",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/NZ-W_vs_BAN-W_-_TNT_SPORTS_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/DYNAMITE_vs_DYNAMITE_-_FOX_SPORTS_ES_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg"
         },
         {
             "id": 4,
-            "title": "NZ-W vs BAN-W - SonyLiv (Asia)",
-            "category": "cricket",
-            "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/NZ-W_vs_BAN-W_-_SonyLiv_(Asia).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/NZ-W%20vs%20BAN-W.jpg"
+            "title": "DYNAMITE vs DYNAMITE - EUROSPORT - AQ",
+            "category": "wwe",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/DYNAMITE_vs_DYNAMITE_-_EUROSPORT_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg"
         },
         {
             "id": 5,
-            "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
-            "category": "others",
+            "title": "DYNAMITE vs DYNAMITE - AEW TV AQ",
+            "category": "wwe",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SKY_GOLF_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/DYNAMITE_vs_DYNAMITE_-_AEW_TV_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/DYNAMITE%20vs%20DYNAMITE.jpg"
         },
         {
             "id": 6,
-            "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
-            "category": "others",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SKY_GOLF_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+            "title": "Milwaukee Bucks vs Minnesota Timberwolves - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "https://sportsbite.org/selfhost/cdn/s-7066eec71b7411b93280.m3u8?cdn=1",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Milwaukee_Bucks_vs_Minnesota_Timberwolves_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.jpg"
         },
         {
             "id": 7,
-            "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
-            "category": "others",
-            "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+            "title": "Milwaukee Bucks vs Minnesota Timberwolves - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Milwaukee_Bucks_vs_Minnesota_Timberwolves_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milwaukee%20Bucks%20vs%20Minnesota%20Timberwolves.jpg"
         },
         {
             "id": 8,
-            "title": "Thunder vs Piston - TSN 4 FHD",
+            "title": "Memphis Grizzlies vs Toronto Raptors - TSN SPORTS - AQ",
             "category": "basketball",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Thunder_vs_Piston_-_TSN_4_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Thunder%20vs%20Piston.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Memphis_Grizzlies_vs_Toronto_Raptors_-_TSN_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg"
         },
         {
             "id": 9,
-            "title": "Thunder vs Piston - SKY TOP EVENT FHD",
+            "title": "Memphis Grizzlies vs Toronto Raptors - SM IPTV Live",
             "category": "basketball",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Thunder_vs_Piston_-_SKY_TOP_EVENT_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Thunder%20vs%20Piston.jpg"
+            "stream_url": "https://sportsbite.org/selfhost/cdn/s-33d28d801ca948126570.m3u8?cdn=1",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Memphis_Grizzlies_vs_Toronto_Raptors_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg"
         },
         {
             "id": 10,
-            "title": "Thunder vs Piston - NBA HD",
+            "title": "Memphis Grizzlies vs Toronto Raptors - HD SERVER",
             "category": "basketball",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63317/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Thunder_vs_Piston_-_NBA_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Thunder%20vs%20Piston.jpg"
+            "stream_url": "https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=e0f31c2ba6030b10ec5ce6b2fc5fbe4e&wsABSTime=1798097362",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Memphis_Grizzlies_vs_Toronto_Raptors_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg"
         },
         {
             "id": 11,
-            "title": "Warriors vs Maverick - TSN 4 FHD",
+            "title": "Memphis Grizzlies vs Toronto Raptors - HD SERVER",
             "category": "basketball",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Maverick_-_TSN_4_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Maverick.jpg"
+            "stream_url": "https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=cff06c0b5f4294c63991ddccf41c1184&wsABSTime=1798097432",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Memphis_Grizzlies_vs_Toronto_Raptors_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Memphis%20Grizzlies%20vs%20Toronto%20Raptors.jpg"
         },
         {
             "id": 12,
-            "title": "Warriors vs Maverick - SKY TOP EVENT FHD",
+            "title": "New Orleans Pelicans vs Oklahoma City Thunder - SM IPTV Live",
             "category": "basketball",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Maverick_-_SKY_TOP_EVENT_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Maverick.jpg"
+            "stream_url": "https://sportsbite.org/selfhost/cdn/s-a816b6a46acc3c18edd3.m3u8?cdn=1",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Orleans_Pelicans_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Orleans%20Pelicans%20vs%20Oklahoma%20City%20Thunder.jpg"
         },
         {
             "id": 13,
-            "title": "Warriors vs Maverick - SPORT1 CZ FHD",
+            "title": "New Orleans Pelicans vs Oklahoma City Thunder - HD SERVER",
             "category": "basketball",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Maverick_-_SPORT1_CZ_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Maverick.jpg"
+            "stream_url": "https://live1.zelvarmediatransit.com/live/channel50.flv?wsSecret=8c9ea150b41d3829e2c3dd9afdaa0456&wsABSTime=1798097385",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Orleans_Pelicans_vs_Oklahoma_City_Thunder_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Orleans%20Pelicans%20vs%20Oklahoma%20City%20Thunder.jpg"
         },
         {
             "id": 14,
-            "title": "WWE NXT vs WWE NXT - WWE NXT HD",
-            "category": "boxing",
-            "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_NXT_vs_WWE_NXT_-_WWE_NXT_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20vs%20WWE%20NXT.jpg"
+            "title": "Phoenix Suns vs Indiana Pacers - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.44/hls/KIKIKIAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Phoenix_Suns_vs_Indiana_Pacers_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Phoenix%20Suns%20vs%20Indiana%20Pacers.jpg"
         },
         {
             "id": 15,
-            "title": "WWE NXT vs WWE NXT - WWE NXT ALT",
-            "category": "boxing",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_NXT_vs_WWE_NXT_-_WWE_NXT_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20vs%20WWE%20NXT.jpg"
+            "title": "Phoenix Suns vs Indiana Pacers - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fb076728353a40b9f00c6a171232872f&wsABSTime=1798097453",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Phoenix_Suns_vs_Indiana_Pacers_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Phoenix%20Suns%20vs%20Indiana%20Pacers.jpg"
         },
         {
             "id": 16,
-            "title": "WWE NXT vs WWE NXT - WWE NXT HD",
-            "category": "boxing",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_NXT_vs_WWE_NXT_-_WWE_NXT_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20vs%20WWE%20NXT.jpg"
+            "title": "New Mexico Lobos vs Liberty Flames - SM IPTV Live",
+            "category": "american football",
+            "stream_url": "http://193.47.62.48/hls/LFFF.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/New_Mexico_Lobos_vs_Liberty_Flames_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/New%20Mexico%20Lobos%20vs%20Liberty%20Flames.jpg"
         },
         {
             "id": 17,
-            "title": "WWE NXT vs WWE NXT - HD SERVER",
-            "category": "boxing",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_NXT_vs_WWE_NXT_-_HD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20NXT%20vs%20WWE%20NXT.jpg"
+            "title": "Los Angeles Lakers vs Denver Nuggets - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.59/hls/DEDEDEAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Lakers_vs_Denver_Nuggets_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Lakers%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 18,
+            "title": "Los Angeles Lakers vs Denver Nuggets - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Lakers_vs_Denver_Nuggets_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Lakers%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 19,
+            "title": "Sacramento Kings vs Dallas Mavericks - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.50/hls/POPOPOAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sacramento_Kings_vs_Dallas_Mavericks_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacramento%20Kings%20vs%20Dallas%20Mavericks.jpg"
+        },
+        {
+            "id": 20,
+            "title": "Sacramento Kings vs Dallas Mavericks - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel25.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Sacramento_Kings_vs_Dallas_Mavericks_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sacramento%20Kings%20vs%20Dallas%20Mavericks.jpg"
+        },
+        {
+            "id": 21,
+            "title": "Los Angeles Clippers vs Golden State Warriors - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.55/hls/RRRR.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Golden_State_Warriors_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Golden%20State%20Warriors.jpg"
+        },
+        {
+            "id": 22,
+            "title": "Los Angeles Clippers vs Golden State Warriors - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Golden_State_Warriors_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Golden%20State%20Warriors.jpg"
+        },
+        {
+            "id": 23,
+            "title": "D3 Trophy T20 vs D3 Trophy T20 - T SPORTS HD",
+            "category": "cricket",
+            "stream_url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/D3_Trophy_T20_vs_D3_Trophy_T20_-_T_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg"
+        },
+        {
+            "id": 24,
+            "title": "D3 Trophy T20 vs D3 Trophy T20 - T SPORTS - AQ",
+            "category": "cricket",
+            "stream_url": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/D3_Trophy_T20_vs_D3_Trophy_T20_-_T_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg"
+        },
+        {
+            "id": 25,
+            "title": "D3 Trophy T20 vs D3 Trophy T20 - T SPORTS FHD",
+            "category": "cricket",
+            "stream_url": "http://103.209.196.22:84/feed1001/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/D3_Trophy_T20_vs_D3_Trophy_T20_-_T_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg"
+        },
+        {
+            "id": 26,
+            "title": "D3 Trophy T20 vs D3 Trophy T20 - FANCODE [IND]",
+            "category": "cricket",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/D3_Trophy_T20_vs_D3_Trophy_T20_-_FANCODE_[IND].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20Trophy%20T20%20vs%20D3%20Trophy%20T20.jpg"
         }
     ]
 }
