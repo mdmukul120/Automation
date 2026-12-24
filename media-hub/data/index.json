@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:20:31.255Z",
+  "generated_at": "2026-12-24T22:17:08.691Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -7,12 +7,12 @@
       "name": "Animation",
       "url": "https://archive.org/details/animationandcartoons",
       "source": "archive",
-      "item_count": 1888,
-      "with_links": 1888,
-      "last_crawled": "2026-12-24T17:16:29.978Z",
+      "item_count": 1889,
+      "with_links": 1889,
+      "last_crawled": "2026-12-24T22:12:58.950Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 1
       }
     },
     {
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-24T17:12:04.109Z",
+      "last_crawled": "2026-12-24T22:09:45.575Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -33,12 +33,12 @@
       "name": "Classic TV",
       "url": "https://archive.org/details/classic_tv",
       "source": "archive",
-      "item_count": 2013,
-      "with_links": 2013,
-      "last_crawled": "2026-12-24T17:19:31.879Z",
+      "item_count": 2014,
+      "with_links": 2014,
+      "last_crawled": "2026-12-24T22:16:28.081Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 1
       }
     },
     {
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-24T17:18:40.171Z",
+      "last_crawled": "2026-12-24T22:15:49.535Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -61,7 +61,7 @@
       "source": "archive",
       "item_count": 2011,
       "with_links": 2011,
-      "last_crawled": "2026-12-24T17:20:31.255Z",
+      "last_crawled": "2026-12-24T22:17:08.691Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -72,12 +72,12 @@
       "name": "Public Domain Movies",
       "url": "https://archive.org/details/feature_films",
       "source": "archive",
-      "item_count": 2004,
-      "with_links": 2004,
-      "last_crawled": "2026-12-24T17:11:56.997Z",
+      "item_count": 2008,
+      "with_links": 2008,
+      "last_crawled": "2026-12-24T22:09:41.805Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 4
       }
     },
     {
@@ -85,12 +85,12 @@
       "name": "Sci-Fi & Horror",
       "url": "https://archive.org/details/SciFi_Horror",
       "source": "archive",
-      "item_count": 945,
-      "with_links": 945,
-      "last_crawled": "2026-12-24T17:13:09.678Z",
+      "item_count": 947,
+      "with_links": 947,
+      "last_crawled": "2026-12-24T22:10:49.441Z",
       "stats": {
         "pages": 20,
-        "items": 0
+        "items": 2
       }
     },
     {
@@ -98,16 +98,29 @@
       "name": "Silent Films",
       "url": "https://archive.org/details/silent_films",
       "source": "archive",
-      "item_count": 1983,
-      "with_links": 1983,
-      "last_crawled": "2026-12-24T17:12:51.823Z",
+      "item_count": 1984,
+      "with_links": 1984,
+      "last_crawled": "2026-12-24T22:10:28.266Z",
       "stats": {
         "pages": 40,
-        "items": 0
+        "items": 1
       }
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-24T22:09:09.018Z",
+      "finished_at": "2026-12-24T22:17:08.691Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 248,
+      "items_seen": 9,
+      "items_new": 9,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-24T17:11:24.638Z",
       "finished_at": "2026-12-24T17:20:31.260Z",
@@ -735,7 +748,7 @@
   ],
   "totals": {
     "sections": 8,
-    "items": 11926,
-    "with_links": 11926
+    "items": 11935,
+    "with_links": 11935
   }
 }
