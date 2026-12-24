@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:58:50.629Z",
+  "generated_at": "2026-12-24T10:04:51.853Z",
   "base_url": "https://archive.org",
   "sections": [
     {
@@ -9,7 +9,7 @@
       "source": "archive",
       "item_count": 1888,
       "with_links": 1888,
-      "last_crawled": "2026-12-24T02:56:15.888Z",
+      "last_crawled": "2026-12-24T10:02:22.115Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -22,7 +22,7 @@
       "source": "archive",
       "item_count": 81,
       "with_links": 81,
-      "last_crawled": "2026-12-24T02:53:35.715Z",
+      "last_crawled": "2026-12-24T09:59:36.339Z",
       "stats": {
         "pages": 3,
         "items": 0
@@ -35,7 +35,7 @@
       "source": "archive",
       "item_count": 2013,
       "with_links": 2013,
-      "last_crawled": "2026-12-24T02:58:07.636Z",
+      "last_crawled": "2026-12-24T10:04:09.732Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -48,7 +48,7 @@
       "source": "archive",
       "item_count": 1001,
       "with_links": 1001,
-      "last_crawled": "2026-12-24T02:57:35.534Z",
+      "last_crawled": "2026-12-24T10:03:35.622Z",
       "stats": {
         "pages": 25,
         "items": 0
@@ -61,7 +61,7 @@
       "source": "archive",
       "item_count": 2011,
       "with_links": 2011,
-      "last_crawled": "2026-12-24T02:58:50.629Z",
+      "last_crawled": "2026-12-24T10:04:51.853Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -74,7 +74,7 @@
       "source": "archive",
       "item_count": 2004,
       "with_links": 2004,
-      "last_crawled": "2026-12-24T02:53:30.884Z",
+      "last_crawled": "2026-12-24T09:59:30.721Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -87,7 +87,7 @@
       "source": "archive",
       "item_count": 945,
       "with_links": 945,
-      "last_crawled": "2026-12-24T02:54:39.727Z",
+      "last_crawled": "2026-12-24T10:00:39.797Z",
       "stats": {
         "pages": 20,
         "items": 0
@@ -100,7 +100,7 @@
       "source": "archive",
       "item_count": 1983,
       "with_links": 1983,
-      "last_crawled": "2026-12-24T02:54:17.760Z",
+      "last_crawled": "2026-12-24T10:00:17.617Z",
       "stats": {
         "pages": 40,
         "items": 0
@@ -108,6 +108,19 @@
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-24T09:58:59.153Z",
+      "finished_at": "2026-12-24T10:04:51.857Z",
+      "base_url": "https://archive.org",
+      "sections_total": 8,
+      "sections_ok": 8,
+      "pages": 248,
+      "items_seen": 0,
+      "items_new": 0,
+      "items_updated": 0,
+      "items_unchanged": 0,
+      "errors": []
+    },
     {
       "started_at": "2026-12-24T02:52:59.211Z",
       "finished_at": "2026-12-24T02:58:50.634Z",
