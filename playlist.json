@@ -2,107 +2,259 @@
     "channels": [
         {
             "id": 1,
-            "title": "Philadelphia Eagles vs Houston Texans - TSN SPORTS - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_TSN_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - WWE LIVE FHD",
+            "category": "wwe",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_WWE_LIVE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 2,
-            "title": "Philadelphia Eagles vs Houston Texans - TSN SPORTS 3 AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_TSN_SPORTS_3_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - NETFLIX FHD",
+            "category": "wwe",
+            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_NETFLIX_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 3,
-            "title": "Philadelphia Eagles vs Houston Texans - TSN SPORTS 4 AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_TSN_SPORTS_4_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - SMACKDOWN HD",
+            "category": "wwe",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SMACKDOWN_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 4,
-            "title": "Philadelphia Eagles vs Houston Texans - TSN SPORTS 5 AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_TSN_SPORTS_5_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - NETFLIX HD",
+            "category": "wwe",
+            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_NETFLIX_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 5,
-            "title": "Philadelphia Eagles vs Houston Texans - SKY TOP EVENT",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_SKY_TOP_EVENT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - SMACKDOWN SD",
+            "category": "wwe",
+            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SMACKDOWN_SD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 6,
-            "title": "Philadelphia Eagles vs Houston Texans - SporTV BR FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_SporTV_BR_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - NETFLIX SD",
+            "category": "wwe",
+            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_NETFLIX_SD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 7,
-            "title": "Philadelphia Eagles vs Houston Texans - NFL PRIME HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63390/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_NFL_PRIME_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "SmackDown vs SmackDown - SM IPTV HD",
+            "category": "wwe",
+            "stream_url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SM_IPTV_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
         },
         {
             "id": 8,
-            "title": "Philadelphia Eagles vs Houston Texans - SERVER 1 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63386/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_SERVER_1_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "https://live-en.aisports.cc/moviebox/4766399508068590160_1_5604790670574634240/playlist.m3u8?sign=3a6123ae1d00476540141201cf47ec0e&t=1798249975",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
         },
         {
             "id": 9,
-            "title": "Philadelphia Eagles vs Houston Texans - SERVER 2 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63387/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_SERVER_2_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63413\\/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
         },
         {
             "id": 10,
-            "title": "Philadelphia Eagles vs Houston Texans - SERVER 3 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63388/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_SERVER_3_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
         },
         {
             "id": 11,
-            "title": "Philadelphia Eagles vs Houston Texans - HD QUALITY",
-            "category": "american football",
-            "stream_url": "http://193.47.62.59/hls/SZZZZX.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_HD_QUALITY.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
         },
         {
             "id": 12,
-            "title": "Philadelphia Eagles vs Houston Texans - SM IPTV Live",
+            "title": "Seattle Seahawks vs Los Angeles Rams - FOX NFL FHD",
             "category": "american football",
-            "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_NFL_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
         },
         {
             "id": 13,
-            "title": "Philadelphia Eagles vs Houston Texans - LOW QUALITY",
+            "title": "Seattle Seahawks vs Los Angeles Rams - FOX NFL (Multi-Audio)",
             "category": "american football",
-            "stream_url": "http://193.47.62.50/hls/SZZZZ.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Philadelphia_Eagles_vs_Houston_Texans_-_LOW_QUALITY.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Philadelphia%20Eagles%20vs%20Houston%20Texans.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_NFL_(Multi-Audio).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Seattle Seahawks vs Los Angeles Rams - TSN SPORTS - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_TSN_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 15,
+            "title": "Seattle Seahawks vs Los Angeles Rams - FOX STATION - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_STATION_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 16,
+            "title": "Seattle Seahawks vs Los Angeles Rams - TSN 3 SPORTS - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_TSN_3_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 17,
+            "title": "Seattle Seahawks vs Los Angeles Rams - TSN 4 SPORTS - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_TSN_4_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 18,
+            "title": "Seattle Seahawks vs Los Angeles Rams - FOX DEPORTES - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_DEPORTES_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 19,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SporTV BR - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SporTV_BR_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 20,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SM IPTV Live",
+            "category": "american football",
+            "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63409\\/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 21,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SPORTCAST - AQ",
+            "category": "american football",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SPORTCAST_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 22,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 1 HD",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63411/load-playlist-multi?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_1_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 23,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 2 HD",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63409/load-playlist-multi?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_2_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 24,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 3 HD",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63410/load-playlist-multi?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_3_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 25,
+            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 4 HD",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63412/load-playlist-multi?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_4_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 26,
+            "title": "Seattle Seahawks vs Los Angeles Rams - LOW QUALITY",
+            "category": "american football",
+            "stream_url": "http://193.47.62.50/hls/L000.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_LOW_QUALITY.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+        },
+        {
+            "id": 27,
+            "title": "Golden State Warriors vs Denver Nuggets - NBA ABC SPORTS",
+            "category": "basketball",
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__4CaQgUisrYgmJdKTgWC5tFdZpjE7/rep/playout/default/hls-clear/playlist.m3u8?",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_NBA_ABC_SPORTS.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 28,
+            "title": "Golden State Warriors vs Denver Nuggets - AQ",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 29,
+            "title": "Golden State Warriors vs Denver Nuggets - SERVER 1 HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63416/load-playlist-multi?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_SERVER_1_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 30,
+            "title": "Golden State Warriors vs Denver Nuggets - SERVER 2 HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63415/load-playlist-multi?&.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_SERVER_2_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 31,
+            "title": "Golden State Warriors vs Denver Nuggets - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+        },
+        {
+            "id": 32,
+            "title": "Golden State Warriors vs Denver Nuggets - SD STREAM",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_SD_STREAM.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
         }
     ]
 }
