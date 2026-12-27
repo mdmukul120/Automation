@@ -2,259 +2,459 @@
     "channels": [
         {
             "id": 1,
-            "title": "SmackDown vs SmackDown - WWE LIVE FHD",
-            "category": "wwe",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_WWE_LIVE_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Orlando Magic vs Toronto Raptors - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.59/hls/VRVRVRAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Orlando_Magic_vs_Toronto_Raptors_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Orlando%20Magic%20vs%20Toronto%20Raptors.jpg"
         },
         {
             "id": 2,
-            "title": "SmackDown vs SmackDown - NETFLIX FHD",
-            "category": "wwe",
-            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_NETFLIX_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Orlando Magic vs Toronto Raptors - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel31.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Orlando_Magic_vs_Toronto_Raptors_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Orlando%20Magic%20vs%20Toronto%20Raptors.jpg"
         },
         {
             "id": 3,
-            "title": "SmackDown vs SmackDown - SMACKDOWN HD",
-            "category": "wwe",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SMACKDOWN_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Carolina Hurricanes vs Pittsburgh Penguins - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63449/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Carolina_Hurricanes_vs_Pittsburgh_Penguins_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Carolina%20Hurricanes%20vs%20Pittsburgh%20Penguins.jpg"
         },
         {
             "id": 4,
-            "title": "SmackDown vs SmackDown - NETFLIX HD",
-            "category": "wwe",
-            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_NETFLIX_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Carolina Hurricanes vs Pittsburgh Penguins - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6a083743-98e3-4025-b003-07ee78004999/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Carolina_Hurricanes_vs_Pittsburgh_Penguins_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Carolina%20Hurricanes%20vs%20Pittsburgh%20Penguins.jpg"
         },
         {
             "id": 5,
-            "title": "SmackDown vs SmackDown - SMACKDOWN SD",
-            "category": "wwe",
-            "stream_url": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SMACKDOWN_SD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Nashville Predators vs Detroit Red Wings - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63451/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nashville_Predators_vs_Detroit_Red_Wings_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nashville%20Predators%20vs%20Detroit%20Red%20Wings.jpg"
         },
         {
             "id": 6,
-            "title": "SmackDown vs SmackDown - NETFLIX SD",
-            "category": "wwe",
-            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_NETFLIX_SD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Nashville Predators vs Detroit Red Wings - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Nashville_Predators_vs_Detroit_Red_Wings_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Nashville%20Predators%20vs%20Detroit%20Red%20Wings.jpg"
         },
         {
             "id": 7,
-            "title": "SmackDown vs SmackDown - SM IPTV HD",
-            "category": "wwe",
-            "stream_url": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/SmackDown_vs_SmackDown_-_SM_IPTV_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SmackDown%20vs%20SmackDown.jpg"
+            "title": "Minnesota Wild vs Winnipeg Jets - SPORTSNET AQ",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Wild_vs_Winnipeg_Jets_-_SPORTSNET_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Winnipeg%20Jets.jpg"
         },
         {
             "id": 8,
-            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - SM IPTV Live",
-            "category": "basketball",
-            "stream_url": "https://live-en.aisports.cc/moviebox/4766399508068590160_1_5604790670574634240/playlist.m3u8?sign=3a6123ae1d00476540141201cf47ec0e&t=1798249975",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
+            "title": "Minnesota Wild vs Winnipeg Jets - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63446/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Wild_vs_Winnipeg_Jets_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Winnipeg%20Jets.jpg"
         },
         {
             "id": 9,
-            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - SM IPTV Live",
-            "category": "basketball",
-            "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63413\\/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
+            "title": "Minnesota Wild vs Winnipeg Jets - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Wild_vs_Winnipeg_Jets_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Wild%20vs%20Winnipeg%20Jets.jpg"
         },
         {
             "id": 10,
-            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - SM IPTV Live",
-            "category": "basketball",
-            "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
+            "title": "Montréal Canadiens vs Toronto Maple Leafs - PREMIER SPORTS AQ",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Montréal_Canadiens_vs_Toronto_Maple_Leafs_-_PREMIER_SPORTS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg"
         },
         {
             "id": 11,
-            "title": "Minnesota Timberwolves vs Oklahoma City Thunder - HD SERVER",
-            "category": "basketball",
-            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Timberwolves_vs_Oklahoma_City_Thunder_-_HD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Timberwolves%20vs%20Oklahoma%20City%20Thunder.jpg"
+            "title": "Montréal Canadiens vs Toronto Maple Leafs - NOVA SPORT CZ AQ",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Montréal_Canadiens_vs_Toronto_Maple_Leafs_-_NOVA_SPORT_CZ_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg"
         },
         {
             "id": 12,
-            "title": "Seattle Seahawks vs Los Angeles Rams - FOX NFL FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_NFL_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Montréal Canadiens vs Toronto Maple Leafs - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63450/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Montréal_Canadiens_vs_Toronto_Maple_Leafs_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg"
         },
         {
             "id": 13,
-            "title": "Seattle Seahawks vs Los Angeles Rams - FOX NFL (Multi-Audio)",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_NFL_(Multi-Audio).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Montréal Canadiens vs Toronto Maple Leafs - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c05-668e-4de4-9761-ef1427b036f3/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Montréal_Canadiens_vs_Toronto_Maple_Leafs_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Montr%C3%A9al%20Canadiens%20vs%20Toronto%20Maple%20Leafs.jpg"
         },
         {
             "id": 14,
-            "title": "Seattle Seahawks vs Los Angeles Rams - TSN SPORTS - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_TSN_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Buffalo Sabres vs New Jersey Devils - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63447/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buffalo_Sabres_vs_New_Jersey_Devils_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Sabres%20vs%20New%20Jersey%20Devils.jpg"
         },
         {
             "id": 15,
-            "title": "Seattle Seahawks vs Los Angeles Rams - FOX STATION - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_STATION_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Buffalo Sabres vs New Jersey Devils - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100aeed-9f43-4615-a07d-c03f9a8078d7/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Buffalo_Sabres_vs_New_Jersey_Devils_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Buffalo%20Sabres%20vs%20New%20Jersey%20Devils.jpg"
         },
         {
             "id": 16,
-            "title": "Seattle Seahawks vs Los Angeles Rams - TSN 3 SPORTS - AQ",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_TSN_3_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Boston Bruins vs New York Islanders - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/739f1918-3cc6-4c85-beec-f7deff59f71e/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Boston_Bruins_vs_New_York_Islanders_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Boston%20Bruins%20vs%20New%20York%20Islanders.jpg"
         },
         {
             "id": 17,
-            "title": "Seattle Seahawks vs Los Angeles Rams - TSN 4 SPORTS - AQ",
-            "category": "american football",
+            "title": "Australia vs New Zealand - WILLOW AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_TSN_4_SPORTS_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_WILLOW_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 18,
-            "title": "Seattle Seahawks vs Los Angeles Rams - FOX DEPORTES - AQ",
-            "category": "american football",
+            "title": "Australia vs New Zealand - FANCODE AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_FOX_DEPORTES_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_FANCODE_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 19,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SporTV BR - AQ",
-            "category": "american football",
+            "title": "Australia vs New Zealand - TNT SPORTS - AQ",
+            "category": "cricket",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SporTV_BR_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_TNT_SPORTS_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 20,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SM IPTV Live",
-            "category": "american football",
-            "stream_url": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63409\\/load-playlist",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SM_IPTV_Live.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Australia vs New Zealand - AUSTRALIA TV AQ",
+            "category": "cricket",
+            "stream_url": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__ZX46WUcC7xB3NZThwaBgzcpb6YNQDuuM7jKDpUJghwveyYAAsrbHBbZPWh8vjWtijxkHGEDupA8/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=272BEE726481",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_AUSTRALIA_TV_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 21,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SPORTCAST - AQ",
-            "category": "american football",
-            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SPORTCAST_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Australia vs New Zealand - TAPMAD - AQ [50 FPS]",
+            "category": "cricket",
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_TAPMAD_-_AQ_[50_FPS].jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 22,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 1 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63411/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_1_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Australia vs New Zealand - WILLOW SPORTS AQ",
+            "category": "cricket",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_WILLOW_SPORTS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 23,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 2 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63409/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_2_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Australia vs New Zealand - TEN SPORTS HD",
+            "category": "cricket",
+            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_TEN_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 24,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 3 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63410/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_3_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Australia vs New Zealand - PTV SPORTS HD",
+            "category": "cricket",
+            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_PTV_SPORTS_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 25,
-            "title": "Seattle Seahawks vs Los Angeles Rams - SERVER 4 HD",
-            "category": "american football",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63412/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_SERVER_4_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "title": "Australia vs New Zealand - FANCODE AQ (IND)",
+            "category": "cricket",
+            "stream_url": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Australia_vs_New_Zealand_-_FANCODE_AQ_(IND).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20vs%20New%20Zealand.jpg"
         },
         {
             "id": 26,
-            "title": "Seattle Seahawks vs Los Angeles Rams - LOW QUALITY",
+            "title": "Minnesota Vikings vs Washington Commanders - TSN SPORTS AQ",
             "category": "american football",
-            "stream_url": "http://193.47.62.50/hls/L000.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Seattle_Seahawks_vs_Los_Angeles_Rams_-_LOW_QUALITY.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Seattle%20Seahawks%20vs%20Los%20Angeles%20Rams.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_vs_Washington_Commanders_-_TSN_SPORTS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20vs%20Washington%20Commanders.jpg"
         },
         {
             "id": 27,
-            "title": "Golden State Warriors vs Denver Nuggets - NBA ABC SPORTS",
-            "category": "basketball",
-            "stream_url": "https://digitalstream.nba.com/s/q/iq__4CaQgUisrYgmJdKTgWC5tFdZpjE7/rep/playout/default/hls-clear/playlist.m3u8?",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_NBA_ABC_SPORTS.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+            "title": "Minnesota Vikings vs Washington Commanders - TSN SPORTS 5 AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_vs_Washington_Commanders_-_TSN_SPORTS_5_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20vs%20Washington%20Commanders.jpg"
         },
         {
             "id": 28,
-            "title": "Golden State Warriors vs Denver Nuggets - AQ",
-            "category": "basketball",
-            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_AQ.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+            "title": "Minnesota Vikings vs Washington Commanders - ESPN DEPORTES - AQ",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_vs_Washington_Commanders_-_ESPN_DEPORTES_-_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20vs%20Washington%20Commanders.jpg"
         },
         {
             "id": 29,
-            "title": "Golden State Warriors vs Denver Nuggets - SERVER 1 HD",
-            "category": "basketball",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63416/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_SERVER_1_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+            "title": "Minnesota Vikings vs Washington Commanders - HD SERVER",
+            "category": "american football",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63455/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_vs_Washington_Commanders_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20vs%20Washington%20Commanders.jpg"
         },
         {
             "id": 30,
-            "title": "Golden State Warriors vs Denver Nuggets - SERVER 2 HD",
-            "category": "basketball",
-            "stream_url": "https://chatgpt.hereisman.net/playlist/63415/load-playlist-multi?&.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_SERVER_2_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+            "title": "Minnesota Vikings vs Washington Commanders - SM IPTV Live",
+            "category": "american football",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Minnesota_Vikings_vs_Washington_Commanders_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Minnesota%20Vikings%20vs%20Washington%20Commanders.jpg"
         },
         {
             "id": 31,
-            "title": "Golden State Warriors vs Denver Nuggets - HD SERVER",
+            "title": "Chicago Bulls vs Detroit Pistons - NBA BULLS AQ",
             "category": "basketball",
-            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_HD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chicago_Bulls_vs_Detroit_Pistons_-_NBA_BULLS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg"
         },
         {
             "id": 32,
-            "title": "Golden State Warriors vs Denver Nuggets - SD STREAM",
+            "title": "Chicago Bulls vs Detroit Pistons - NBA PISTONS AQ",
             "category": "basketball",
-            "stream_url": "http://193.47.62.55/hls/CCCC.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Golden_State_Warriors_vs_Denver_Nuggets_-_SD_STREAM.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Golden%20State%20Warriors%20vs%20Denver%20Nuggets.jpg"
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chicago_Bulls_vs_Detroit_Pistons_-_NBA_PISTONS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg"
+        },
+        {
+            "id": 33,
+            "title": "Chicago Bulls vs Detroit Pistons - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.41/hls/VRVRVRAAAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chicago_Bulls_vs_Detroit_Pistons_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg"
+        },
+        {
+            "id": 34,
+            "title": "Chicago Bulls vs Detroit Pistons - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Chicago_Bulls_vs_Detroit_Pistons_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Chicago%20Bulls%20vs%20Detroit%20Pistons.jpg"
+        },
+        {
+            "id": 35,
+            "title": "Dallas Mavericks vs Phoenix Suns - NBA SUNS AQ",
+            "category": "basketball",
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__iJgknxVZrxzM54ti24SftDujU3c/rep/playout/default/hls-clear/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Dallas_Mavericks_vs_Phoenix_Suns_-_NBA_SUNS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg"
+        },
+        {
+            "id": 36,
+            "title": "Dallas Mavericks vs Phoenix Suns - NBA MAVERICK AQ",
+            "category": "basketball",
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__3Rmzp98U5uMkmyp7PBXm75SQ5pcn/rep/playout/default/hls-clear/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Dallas_Mavericks_vs_Phoenix_Suns_-_NBA_MAVERICK_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg"
+        },
+        {
+            "id": 37,
+            "title": "Dallas Mavericks vs Phoenix Suns - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63459/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Dallas_Mavericks_vs_Phoenix_Suns_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg"
+        },
+        {
+            "id": 38,
+            "title": "Dallas Mavericks vs Phoenix Suns - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel27.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Dallas_Mavericks_vs_Phoenix_Suns_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg"
+        },
+        {
+            "id": 39,
+            "title": "Dallas Mavericks vs Phoenix Suns - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.44/hls/VRVRVRA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Dallas_Mavericks_vs_Phoenix_Suns_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg"
+        },
+        {
+            "id": 40,
+            "title": "Dallas Mavericks vs Phoenix Suns - SD STREAM",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c0529-b2a5-434c-b4b0-e3d4007330c9/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Dallas_Mavericks_vs_Phoenix_Suns_-_SD_STREAM.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Dallas%20Mavericks%20vs%20Phoenix%20Suns.jpg"
+        },
+        {
+            "id": 41,
+            "title": "Washington Capitals vs Columbus Blue Jackets - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63457/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Washington_Capitals_vs_Columbus_Blue_Jackets_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Capitals%20vs%20Columbus%20Blue%20Jackets.jpg"
+        },
+        {
+            "id": 42,
+            "title": "Washington Capitals vs Columbus Blue Jackets - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9932c02d-2a45-4d4c-8a96-c0df550c996d/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Washington_Capitals_vs_Columbus_Blue_Jackets_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Washington%20Capitals%20vs%20Columbus%20Blue%20Jackets.jpg"
+        },
+        {
+            "id": 43,
+            "title": "Los Angeles Kings vs Utah Mammoth - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63464/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Kings_vs_Utah_Mammoth_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Kings%20vs%20Utah%20Mammoth.jpg"
+        },
+        {
+            "id": 44,
+            "title": "Los Angeles Kings vs Utah Mammoth - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/80caddbb-a136-4e92-b3fb-5aab09391e09/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Kings_vs_Utah_Mammoth_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Kings%20vs%20Utah%20Mammoth.jpg"
+        },
+        {
+            "id": 45,
+            "title": "Calgary Flames vs Vancouver Canucks - PREMIER SPORTS AQ",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Calgary_Flames_vs_Vancouver_Canucks_-_PREMIER_SPORTS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg"
+        },
+        {
+            "id": 46,
+            "title": "Calgary Flames vs Vancouver Canucks - SPORTSNET AQ",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Calgary_Flames_vs_Vancouver_Canucks_-_SPORTSNET_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg"
+        },
+        {
+            "id": 47,
+            "title": "Calgary Flames vs Vancouver Canucks - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63462/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Calgary_Flames_vs_Vancouver_Canucks_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg"
+        },
+        {
+            "id": 48,
+            "title": "Calgary Flames vs Vancouver Canucks - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/28d9fc38-19e7-4857-a919-3014876edc69/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Calgary_Flames_vs_Vancouver_Canucks_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Calgary%20Flames%20vs%20Vancouver%20Canucks.jpg"
+        },
+        {
+            "id": 49,
+            "title": "San Jose Sharks vs Vegas Golden Knights - NOVA SPORT CZ AQ",
+            "category": "hockey",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/San_Jose_Sharks_vs_Vegas_Golden_Knights_-_NOVA_SPORT_CZ_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg"
+        },
+        {
+            "id": 50,
+            "title": "San Jose Sharks vs Vegas Golden Knights - HD SERVER",
+            "category": "hockey",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63463/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/San_Jose_Sharks_vs_Vegas_Golden_Knights_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg"
+        },
+        {
+            "id": 51,
+            "title": "San Jose Sharks vs Vegas Golden Knights - SM IPTV Live",
+            "category": "hockey",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/965fb5f3-269a-4f54-8b51-68d48804be2c/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/San_Jose_Sharks_vs_Vegas_Golden_Knights_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/San%20Jose%20Sharks%20vs%20Vegas%20Golden%20Knights.jpg"
+        },
+        {
+            "id": 52,
+            "title": "Los Angeles Clippers vs Memphis Grizzlies - NBA GRIZZLIES AQ",
+            "category": "basketball",
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__2FtzfnPKvqSkFV66tfXHL4Qduhzf/rep/playout/default/hls-clear/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Memphis_Grizzlies_-_NBA_GRIZZLIES_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg"
+        },
+        {
+            "id": 53,
+            "title": "Los Angeles Clippers vs Memphis Grizzlies - NBA CLIPPERS AQ",
+            "category": "basketball",
+            "stream_url": "https://digitalstream.nba.com/s/q/iq__2YB6sT4ZLLj4hzWwCd7fEWJXj1Zg/rep/playout/default/hls-clear/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Memphis_Grizzlies_-_NBA_CLIPPERS_AQ.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg"
+        },
+        {
+            "id": 54,
+            "title": "Los Angeles Clippers vs Memphis Grizzlies - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63466/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Memphis_Grizzlies_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg"
+        },
+        {
+            "id": 55,
+            "title": "Los Angeles Clippers vs Memphis Grizzlies - HD SERVER",
+            "category": "basketball",
+            "stream_url": "https://live1080.nyxelledgepipeline.com/live/channel29.flv",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Memphis_Grizzlies_-_HD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg"
+        },
+        {
+            "id": 56,
+            "title": "Los Angeles Clippers vs Memphis Grizzlies - SM IPTV Live",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.59/hls/VRVRVRAAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Memphis_Grizzlies_-_SM_IPTV_Live.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg"
+        },
+        {
+            "id": 57,
+            "title": "Los Angeles Clippers vs Memphis Grizzlies - SD STREAM",
+            "category": "basketball",
+            "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/38ae1306-ec98-4b39-bf19-6749201e1174/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Los_Angeles_Clippers_vs_Memphis_Grizzlies_-_SD_STREAM.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Los%20Angeles%20Clippers%20vs%20Memphis%20Grizzlies.jpg"
         }
     ]
 }
