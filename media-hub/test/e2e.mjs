@@ -20,6 +20,20 @@ const base = `http://127.0.0.1:${PORT}`;
 const app = `http://127.0.0.1:${APP_PORT}`;
 
 let failures = 0;
+/** Kill a spawned process together with its children. */
+const stop = (child) => {
+  if (!child || child.killed) return;
+  try {
+    process.kill(-child.pid, 'SIGKILL');
+  } catch {
+    try {
+      child.kill('SIGKILL');
+    } catch {
+      /* already gone */
+    }
+  }
+};
+
 const check = (label, cond, extra = '') => {
   if (cond) console.log(`  ✔ ${label}`);
   else {
@@ -30,7 +44,14 @@ const check = (label, cond, extra = '') => {
 
 function run(cmd, args, env = {}, waitForPort) {
   return new Promise((resolve, reject) => {
-    const child = spawn(cmd, args, { cwd: path.resolve(import.meta.dirname, '..'), env: { ...process.env, ...env } });
+    // detached: `npx next dev` spawns the real server as a child, so the whole
+    // process group has to be killed or a stale dev server stays behind and
+    // blocks the next run ("Another next dev server is already running").
+    const child = spawn(cmd, args, {
+      cwd: path.resolve(import.meta.dirname, '..'),
+      env: { ...process.env, ...env },
+      detached: true,
+    });
     let out = '';
     const onData = (d) => {
       out += d.toString();
@@ -160,8 +181,8 @@ async function main() {
   const full = JSON.parse((await get('/api/index.json?full=1')).text);
   check('full export inlines items', full.sections.every((s) => Array.isArray(s.items)));
 
-  next.child.kill('SIGKILL');
-  fixture.child.kill('SIGKILL');
+  stop(next.child);
+  stop(fixture.child);
   await fs.rm(DATA_DIR, { recursive: true, force: true });
 
   console.log(failures ? `\n${failures} check(s) failed` : '\nall checks passed');

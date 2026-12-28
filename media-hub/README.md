@@ -8,8 +8,11 @@ A small self-hosted system that walks **your own site**, section by section, and
 
 It is built for the `chinfetcher`-style layout (nav sections → listing pages → detail pages with poster + download / stream links), but every selector is generic, so it works on most listing sites.
 
-Two sources ship with it (`SOURCE`):
+Three sources ship with it (`SOURCE`):
 
+* **`library`** — **your own media files** (VPS, S3/R2, NAS). `scripts/scan-library.mjs` turns a folder tree into a
+  manifest (title, year, quality, languages, poster, subtitles, HLS playlist) and the crawler serves it as the same
+  section-wise API. No third-party site is touched — see [§6](#6-own-media-library-sourcelibrary).
 * **`archive`** (default in the deployed project) — Internet Archive collections such as `feature_films`,
   `classic_cartoons`, `film_noir`, `silent_films`, `SciFi_Horror`. Public-domain / openly licensed films with
   thumbnails, playable files, download links and subtitles straight from the official JSON API. No scraping, nothing
@@ -144,7 +147,73 @@ Classification uses: file extension → host pattern → anchor text, and an exp
 
 Nothing found is ever dropped: new items are appended, updated items keep their old links too, and a temporarily broken page leaves the old record intact.
 
-## 6. Project layout
+## 6. Own media library (`SOURCE=library`)
+
+This is the path for content **you host yourself**: the API exposes your own files, with your own download and
+streaming links. Nothing is scraped from anybody else.
+
+### 6.1 Scan the files → manifest
+
+```bash
+# on the machine that can see the files (or with the share mounted)
+npm run scan -- --root /mnt/media --base-url https://cdn.example.com/media --out data/library.json
+```
+
+Folder layout it understands (all parts optional):
+
+```
+/mnt/media/
+├─ Bangla Movies/
+│  ├─ Tandob.2026.1080p.WEB-DL.Hindi.Bangla.mkv   → item "Tandob" (2026), 1080p, Hindi+Bengali
+│  ├─ Tandob.2026.720p.WEB-DL.Hindi.Bangla.mkv    → same item, second download link
+│  ├─ Tandob.2026.jpg                             → poster
+│  ├─ Tandob.2026.en.srt  Tandob.2026.bn.srt      → subtitle links
+│  └─ Tandob.2026/index.m3u8                      → HLS stream link
+├─ Hollywood/
+│  └─ Example Film 2023 1080p.mp4                 → mp4 = download + progressive stream
+└─ Series/Inspector Nalinikanta/Season 3/S03E07.1080p.mkv   → season 3, episode 7
+```
+
+* top level folder = **section** (`Bangla Movies`, `Hollywood`, `Series`, …)
+* several files with the same cleaned title = one item with several quality downloads
+* `poster.jpg` / `folder.jpg` / `cover.jpg` in the item folder (or one level up) is used as a fallback poster
+* `--flat` puts everything in a single section, `--section-name` names it, `--max-items N` caps the scan
+
+The scan is offline and read-only; it writes `library.json` (`base_url`, `sections`, `items`). Commit it, or upload it
+next to the media so the cron job can read it over HTTPS.
+
+### 6.2 Crawl it into the API
+
+```bash
+SOURCE=library LIBRARY_INDEX=data/library.json npm run crawl
+npm run dev          # /api/index lists the sections, /api/all has everything
+```
+
+| Variable | Meaning |
+|---|---|
+| `LIBRARY_INDEX` | path or `https://` URL of the manifest (default `data/library.json`) |
+| `LIBRARY_BASE_URL` | overrides the manifest `base_url` at crawl time |
+| `LIBRARY_PROGRESSIVE_STREAM` | `false` disables mp4/webm "play" links (default `true`) |
+
+Because the manifest can live on a CDN, `/api/crawl` on Vercel can refresh the catalogue without any filesystem
+access: the daily Vercel cron and the every-30-minutes GitHub Action both work unchanged.
+
+### 6.3 Streaming
+
+`.m3u8` playlists found next to a file are served as `stream` links. If your files are plain `.mkv`, browsers cannot
+play them directly — generate HLS once per film and point the item at it:
+
+```bash
+ffmpeg -i input.mkv -c:v copy -c:a aac -f hls -hls_time 6 \
+       -hls_playlist_type vod -hls_segment_filename 'seg_%03d.ts' index.m3u8
+```
+
+Put the result in a folder named after the file (`…/Tandob.2026/index.m3u8`) and re-run `npm run scan`.
+
+> Rights check: only point this at media you actually own or are licensed to distribute. A domain or a
+> "no privacy needed" claim is not a distribution licence for somebody else's film.
+
+## 7. Project layout
 
 ```
 media-hub/
@@ -153,21 +222,24 @@ media-hub/
 │  ├─ section/[slug]   item/[id]   search   docs
 ├─ lib/
 │  ├─ crawler.mjs      section discovery, listing + detail extraction
+│  ├─ sources/         adapters: library.mjs, archive.mjs, html.mjs (+ index.mjs registry)
 │  ├─ classify.mjs     link kinds, quality/size/language/episode parsing
 │  ├─ storage.mjs      JSON driver + Supabase driver (same interface)
 │  ├─ api-data.mjs     read path used by routes and pages
 │  └─ http.mjs         retries, timeouts, robots.txt
 ├─ scripts/crawl.mjs   CLI crawler (local + GitHub Actions)
+├─ scripts/scan-library.mjs  own-files → library.json manifest
 ├─ scripts/doctor.mjs  connectivity / storage health check
 ├─ supabase/schema.sql tables for the Supabase driver
 ├─ test/               offline fixture site + end-to-end test
 └─ vercel.json         cron schedule
 ```
 
-## 7. Operating notes
+## 8. Operating notes
 
 * `npm run doctor` — checks source reachability, storage driver and index state.
 * `npm run crawl -- --section uhd --max-pages 2` — targeted refresh.
+* `SOURCE=library npm run crawl -- --section bangla-movies` — refresh one own-library section.
 * `POST /api/crawl` with `X-Crawl-Token: $CRAWL_SECRET` — on-demand refresh from a phone or another service.
 * Add your own host patterns in `lib/classify.mjs` (`DOWNLOAD_HOSTS`, `STREAM_HOSTS`) when you introduce a new file host.
 * New sources: add a module under `lib/sources/` exporting `discoverSections()` and
