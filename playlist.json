@@ -1,3 +1,164 @@
 {
-    "channels": []
+    "channels": [
+        {
+            "id": 1,
+            "title": "AEW vs AEW - TSN SPORTS FHD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AEW_vs_AEW_-_TSN_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg"
+        },
+        {
+            "id": 2,
+            "title": "AEW vs AEW - FOX SPORTS FHD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AEW_vs_AEW_-_FOX_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg"
+        },
+        {
+            "id": 3,
+            "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
+            "category": "others",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SKY_GOLF_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+        },
+        {
+            "id": 4,
+            "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
+            "category": "others",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SKY_GOLF_ALT.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+        },
+        {
+            "id": 5,
+            "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
+            "category": "others",
+            "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+        },
+        {
+            "id": 6,
+            "title": "Jazz vs Knick - NBA FHD",
+            "category": "basketball",
+            "stream_url": "https://live-ng.kinescopecdn.net/e371cc86-d91a-4979-9185-334d02510395/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Jazz_vs_Knick_-_NBA_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jazz%20vs%20Knick.jpg"
+        },
+        {
+            "id": 7,
+            "title": "Jazz vs Knick - NBA HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63712/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Jazz_vs_Knick_-_NBA_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jazz%20vs%20Knick.jpg"
+        },
+        {
+            "id": 8,
+            "title": "Jazz vs Knick - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.50/hls/QAQAQAAAAQQ.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Jazz_vs_Knick_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Jazz%20vs%20Knick.jpg"
+        },
+        {
+            "id": 9,
+            "title": "Suns vs 76er - NBA FHD",
+            "category": "basketball",
+            "stream_url": "https://live-ng.kinescopecdn.net/86ce9bd1-0714-4464-9f61-35017bb88203/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_76er_-_NBA_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg"
+        },
+        {
+            "id": 10,
+            "title": "Suns vs 76er - NBA HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63719/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_76er_-_NBA_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg"
+        },
+        {
+            "id": 11,
+            "title": "Suns vs 76er - NBA (S-2)",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63718/load-playlist",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_76er_-_NBA_(S-2).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg"
+        },
+        {
+            "id": 12,
+            "title": "Suns vs 76er - 5Sport LIVE",
+            "category": "basketball",
+            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_76er_-_5Sport_LIVE.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg"
+        },
+        {
+            "id": 13,
+            "title": "Suns vs 76er - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.59/hls/QAQAQAAAAQQQ.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_76er_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%2076er.jpg"
+        },
+        {
+            "id": 14,
+            "title": "Warriors vs Rocket - NBA FHD",
+            "category": "basketball",
+            "stream_url": "https://live-ng.kinescopecdn.net/0db50815-f3e2-4295-9689-49136e200178/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_NBA_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        },
+        {
+            "id": 15,
+            "title": "Warriors vs Rocket - NBA HD",
+            "category": "basketball",
+            "stream_url": "https://chatgpt.hereisman.net/playlist/63741/load-playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_NBA_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        },
+        {
+            "id": 16,
+            "title": "Warriors vs Rocket - NBA TV FHD",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_NBA_TV_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        },
+        {
+            "id": 17,
+            "title": "Warriors vs Rocket - NBA FHD (2)",
+            "category": "basketball",
+            "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_NBA_FHD_(2).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        },
+        {
+            "id": 18,
+            "title": "Warriors vs Rocket - 5Sport FHD",
+            "category": "basketball",
+            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_5Sport_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        },
+        {
+            "id": 19,
+            "title": "Warriors vs Rocket - 5Sport 4K",
+            "category": "basketball",
+            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_5Sport_4K.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        },
+        {
+            "id": 20,
+            "title": "Warriors vs Rocket - SD SERVER",
+            "category": "basketball",
+            "stream_url": "http://193.47.62.59/hls/QAQAQAA.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Warriors_vs_Rocket_-_SD_SERVER.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Warriors%20vs%20Rocket.jpg"
+        }
+    ]
 }
