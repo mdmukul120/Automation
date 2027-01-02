@@ -2,179 +2,243 @@
     "channels": [
         {
             "id": 1,
-            "title": "REN vs SIX - WILLOW FHD",
-            "category": "cricket",
+            "title": "AEW DYNAMIC Vs AEW DYNAMIC - TSN SPORTS FHD.",
+            "category": "boxing",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_WILLOW_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AEW_DYNAMIC_Vs_AEW_DYNAMIC_-_TSN_SPORTS_FHD..jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20DYNAMIC%20Vs%20AEW%20DYNAMIC.jpg"
         },
         {
             "id": 2,
-            "title": "REN vs SIX - FANCODE FHD",
-            "category": "cricket",
+            "title": "AEW DYNAMIC Vs AEW DYNAMIC - FOX SPORTS FHD",
+            "category": "boxing",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_FANCODE_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AEW_DYNAMIC_Vs_AEW_DYNAMIC_-_FOX_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20DYNAMIC%20Vs%20AEW%20DYNAMIC.jpg"
         },
         {
             "id": 3,
-            "title": "REN vs SIX - WILLOW ALT",
-            "category": "cricket",
+            "title": "AEW DYNAMIC Vs AEW DYNAMIC - HD QUALITY",
+            "category": "boxing",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_WILLOW_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AEW_DYNAMIC_Vs_AEW_DYNAMIC_-_HD_QUALITY.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20DYNAMIC%20Vs%20AEW%20DYNAMIC.jpg"
         },
         {
             "id": 4,
-            "title": "REN vs SIX - PTV SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_PTV_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "title": "AEW DYNAMIC Vs AEW DYNAMIC - LOW QUALITY (USE VPN)",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/AEW_DYNAMIC_Vs_AEW_DYNAMIC_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20DYNAMIC%20Vs%20AEW%20DYNAMIC.jpg"
         },
         {
             "id": 5,
-            "title": "REN vs SIX - EUROSPORT HD",
-            "category": "cricket",
-            "stream_url": "https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_EUROSPORT_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - USA TV FHD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_USA_TV_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 6,
-            "title": "REN vs SIX - TEN SPORTS HD",
-            "category": "cricket",
-            "stream_url": "https://live.msnetworks.net/ten-sports/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_TEN_SPORTS_HD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - USA NETWORK HD",
+            "category": "boxing",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_USA_NETWORK_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 7,
-            "title": "REN vs SIX - SD SERVER",
-            "category": "cricket",
-            "stream_url": "http://193.47.62.55/hls/JJJJAA.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/REN_vs_SIX_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/REN%20vs%20SIX.jpg"
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - 5Sport PLUS",
+            "category": "boxing",
+            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_5Sport_PLUS.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 8,
-            "title": "Auckland vs Adelaide United - TNT SPORTS 1",
-            "category": "football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Auckland_vs_Adelaide_United_-_TNT_SPORTS_1.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Auckland%20vs%20Adelaide%20United.jpg"
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - WWE LIVE FHD 2",
+            "category": "boxing",
+            "stream_url": "https://navidrome.fromthyheart.site/dailymotion/live/playlist/4.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_WWE_LIVE_FHD_2.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 9,
-            "title": "Bengals vs Raven - TSN 1 FHD",
-            "category": "american football",
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - WWE LIVE FHD",
+            "category": "boxing",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bengals_vs_Raven_-_TSN_1_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_WWE_LIVE_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 10,
-            "title": "Bengals vs Raven - TSN 4 FHD",
-            "category": "american football",
-            "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bengals_vs_Raven_-_TSN_4_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg"
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - WWE LIVE FHD 3",
+            "category": "boxing",
+            "stream_url": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_WWE_LIVE_FHD_3.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 11,
-            "title": "Bengals vs Raven - TSN 5 FHD",
-            "category": "american football",
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - WWE SMACK+ HD",
+            "category": "boxing",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bengals_vs_Raven_-_TSN_5_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_WWE_SMACK+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 12,
-            "title": "Bengals vs Raven - SKY TOP EVENT DE",
-            "category": "american football",
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - USA TV (US VPN)",
+            "category": "boxing",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bengals_vs_Raven_-_SKY_TOP_EVENT_DE.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_USA_TV_(US_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 13,
-            "title": "Bengals vs Raven - 5Sport LIVE",
-            "category": "american football",
-            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bengals_vs_Raven_-_5Sport_LIVE.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg"
+            "title": "WWE Friday Night SmackDown Vs WWE Friday Night SmackDown - HD QUALITY SMACK",
+            "category": "boxing",
+            "stream_url": "https://admin2.formaturamaxi.com.br/wwe.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/WWE_Friday_Night_SmackDown_Vs_WWE_Friday_Night_SmackDown_-_HD_QUALITY_SMACK.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WWE%20Friday%20Night%20SmackDown%20Vs%20WWE%20Friday%20Night%20SmackDown.jpg"
         },
         {
             "id": 14,
-            "title": "Bengals vs Raven - NFL FHD",
-            "category": "american football",
-            "stream_url": "http://193.47.62.55/hls/NNNN.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Bengals_vs_Raven_-_NFL_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bengals%20vs%20Raven.jpg"
+            "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - SKY SPORTS TENNIS - FHD",
+            "category": "other",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/TENNIS_EVENTO_Vs_TENNIS_EVENTO_-_SKY_SPORTS_TENNIS_-_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
             "id": 15,
-            "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD",
-            "category": "others",
+            "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - TENNIS FHD",
+            "category": "other",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SKY_GOLF_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/TENNIS_EVENTO_Vs_TENNIS_EVENTO_-_TENNIS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
             "id": 16,
-            "title": "GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF ALT",
-            "category": "others",
+            "title": "TENNIS | EVENTO Vs TENNIS | EVENTO - Tennis United Cup",
+            "category": "other",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SKY_GOLF_ALT.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/TENNIS_EVENTO_Vs_TENNIS_EVENTO_-_Tennis_United_Cup.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/TENNIS%20%20EVENTO%20Vs%20TENNIS%20%20EVENTO.jpg"
         },
         {
             "id": 17,
-            "title": "GOLF EVENTOS vs GOLF EVENTOS - SD SERVER",
-            "category": "others",
-            "stream_url": "http://193.47.62.59/hls/UUUU.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/GOLF_EVENTOS_vs_GOLF_EVENTOS_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg"
+            "title": "Wake Forest Demon Deacons Vs Texas Longhorns - TSN1 SPORTS FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Wake_Forest_Demon_Deacons_Vs_Texas_Longhorns_-_TSN1_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wake%20Forest%20Demon%20Deacons%20Vs%20Texas%20Longhorns.jpg"
         },
         {
             "id": 18,
-            "title": "Suns vs Knick - NBA TV FHD",
-            "category": "basketball",
+            "title": "Wake Forest Demon Deacons Vs Texas Longhorns - ESPN DEPORTES+ FHD",
+            "category": "american football",
             "stream_url": "",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_Knick_-_NBA_TV_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%20Knick.jpg"
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Wake_Forest_Demon_Deacons_Vs_Texas_Longhorns_-_ESPN_DEPORTES+_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wake%20Forest%20Demon%20Deacons%20Vs%20Texas%20Longhorns.jpg"
         },
         {
             "id": 19,
-            "title": "Suns vs Knick - NBA FHD",
-            "category": "basketball",
-            "stream_url": "https://live-ng.kinescopecdn.net/418ed5ea-bca2-4a53-9865-82371d2007dc/master.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_Knick_-_NBA_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%20Knick.jpg"
+            "title": "Wake Forest Demon Deacons Vs Texas Longhorns - TSN3 SPORTS FHD",
+            "category": "american football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Wake_Forest_Demon_Deacons_Vs_Texas_Longhorns_-_TSN3_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wake%20Forest%20Demon%20Deacons%20Vs%20Texas%20Longhorns.jpg"
         },
         {
             "id": 20,
-            "title": "Suns vs Knick - NBA FHD (2)",
+            "title": "Houston Rockets Vs Dallas Mavericks - NBA TV FHD",
             "category": "basketball",
-            "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_Knick_-_NBA_FHD_(2).jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%20Knick.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Houston_Rockets_Vs_Dallas_Mavericks_-_NBA_TV_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20Vs%20Dallas%20Mavericks.jpg"
         },
         {
             "id": 21,
-            "title": "Suns vs Knick - 5Sport FHD",
+            "title": "Houston Rockets Vs Dallas Mavericks - SERVER+ HD",
             "category": "basketball",
-            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_Knick_-_5Sport_FHD.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%20Knick.jpg"
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Houston_Rockets_Vs_Dallas_Mavericks_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20Vs%20Dallas%20Mavericks.jpg"
         },
         {
             "id": 22,
-            "title": "Suns vs Knick - SD SERVER",
+            "title": "Houston Rockets Vs Dallas Mavericks - NBA FHD (2)",
             "category": "basketball",
-            "stream_url": "http://193.47.62.41/hls/OPPPA.m3u8",
-            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Suns_vs_Knick_-_SD_SERVER.jpg",
-            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Suns%20vs%20Knick.jpg"
+            "stream_url": "https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Houston_Rockets_Vs_Dallas_Mavericks_-_NBA_FHD_(2).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20Vs%20Dallas%20Mavericks.jpg"
+        },
+        {
+            "id": 23,
+            "title": "Houston Rockets Vs Dallas Mavericks - SPORTSCAST.",
+            "category": "basketball",
+            "stream_url": "https://live-ng.kinescopecdn.net/5ee6b4b9-a6c6-4155-a5f0-eb9ac5be7e85/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Houston_Rockets_Vs_Dallas_Mavericks_-_SPORTSCAST..jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20Vs%20Dallas%20Mavericks.jpg"
+        },
+        {
+            "id": 24,
+            "title": "Houston Rockets Vs Dallas Mavericks - LOW QUALITY (USE VPN)",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Houston_Rockets_Vs_Dallas_Mavericks_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20Vs%20Dallas%20Mavericks.jpg"
+        },
+        {
+            "id": 25,
+            "title": "Houston Rockets Vs Dallas Mavericks - 5Sport FHD",
+            "category": "basketball",
+            "stream_url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Houston_Rockets_Vs_Dallas_Mavericks_-_5Sport_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Houston%20Rockets%20Vs%20Dallas%20Mavericks.jpg"
+        },
+        {
+            "id": 26,
+            "title": "Utah Jazz Vs Boston Celtics - SERVER+ HD",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Utah_Jazz_Vs_Boston_Celtics_-_SERVER+_HD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20Vs%20Boston%20Celtics.jpg"
+        },
+        {
+            "id": 27,
+            "title": "Utah Jazz Vs Boston Celtics - SERVER+ HD 2",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Utah_Jazz_Vs_Boston_Celtics_-_SERVER+_HD_2.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20Vs%20Boston%20Celtics.jpg"
+        },
+        {
+            "id": 28,
+            "title": "Utah Jazz Vs Boston Celtics - SPORTSCAST",
+            "category": "basketball",
+            "stream_url": "https://live-ng.kinescopecdn.net/ebca5768-6329-470e-afa8-8ebf3a1778d7/master.m3u8",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Utah_Jazz_Vs_Boston_Celtics_-_SPORTSCAST.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20Vs%20Boston%20Celtics.jpg"
+        },
+        {
+            "id": 29,
+            "title": "Utah Jazz Vs Boston Celtics - LOW QUALITY (USE VPN)",
+            "category": "basketball",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Utah_Jazz_Vs_Boston_Celtics_-_LOW_QUALITY_(USE_VPN).jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20Jazz%20Vs%20Boston%20Celtics.jpg"
+        },
+        {
+            "id": 30,
+            "title": "Wellington Phoenix Vs Newcastle Jets - TNT1UK SPORTS FHD",
+            "category": "football",
+            "stream_url": "",
+            "poster": "https://raw.githubusercontent.com/mdmukul120/Automation/main/bing_posters/Wellington_Phoenix_Vs_Newcastle_Jets_-_TNT1UK_SPORTS_FHD.jpg",
+            "logo": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Wellington%20Phoenix%20Vs%20Newcastle%20Jets.jpg"
         }
     ]
 }
